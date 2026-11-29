@@ -17,7 +17,7 @@
 - [ ] **Delivery charge** → `DELIVERY_CHARGE_PAISE`; serviceable PIN codes / areas; dispatch and delivery times.
 - [ ] Final **kit composition** and real product/packaging photos (replace sample images).
 - [ ] **27 tree photographs** with licences/credits (see content inventory).
-- [x] Support contact supplied by the owner (Tanmay Chavan): shreenatureofficial@gmail.com · +91 70457 57623 · Instagram @shreenatureofficial — set as defaults in `src/lib/config.ts` (env vars override). The owner is listed as grievance contact until a separate officer is named.
+- [x] Support contact supplied by the owner (Milind Chavan): shreenatureofficial@gmail.com · +91 70457 57623 · Instagram @shreenatureofficial — set as defaults in `src/lib/config.ts` (env vars override). The owner is listed as grievance contact until a separate officer is named.
 - [ ] Business identity still needed: registered/legal business name, address, GSTIN (if registered) → `NEXT_PUBLIC_*` vars.
 - [ ] Policy values marked `[TODO owner: …]` (tax statement, jurisdiction, retention periods, cancellation/damage windows, refund timeline, delivery charges) — edit `src/content/policies.ts` and have the policies **legally reviewed**.
 - [ ] Founder / brand story for About.

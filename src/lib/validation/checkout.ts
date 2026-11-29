@@ -29,6 +29,7 @@ export const addressSchema = z.object({
   addressLine1: text(120),
   addressLine2: z.string().trim().max(120).optional().or(z.literal("")),
   locality: text(80),
+  district: z.string().trim().max(60).optional().or(z.literal("")),
   city: text(60),
   state: z.enum(INDIAN_STATES),
   pinCode: z.string().trim().regex(/^[1-9]\d{5}$/, "Enter a valid 6-digit PIN code"),

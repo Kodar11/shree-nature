@@ -10,6 +10,7 @@ import { OrderActions } from "@/components/admin/order-actions";
 import { CopyButton } from "@/components/admin/client";
 import { InfoRow, OrderStatusBadge, Panel, PaymentStatusBadge, dateTime, kitCount, requestTime, timeAgo } from "@/components/admin/ui";
 import { cn } from "@/lib/utils";
+import { cityLine } from "@/lib/address";
 
 const FLOW: { status: OrderStatus; label: string }[] = [
   { status: "PAID", label: "Paid" },
@@ -54,7 +55,7 @@ export default async function AdminOrderDetail({ params }: PageProps<"/[locale]/
   if (!order) notFound();
   const now = requestTime();
   const kits = kitCount(order.items);
-  const address = [order.customerName, order.addressLine1, order.addressLine2, order.locality, `${order.city}, ${order.state} ${order.pinCode}`, "India", `Phone: +91 ${order.phone}`]
+  const address = [order.customerName, order.addressLine1, order.addressLine2, order.locality, cityLine(order), "India", `Phone: +91 ${order.phone}`]
     .filter(Boolean)
     .join("\n");
 
@@ -90,7 +91,7 @@ export default async function AdminOrderDetail({ params }: PageProps<"/[locale]/
                 {order.addressLine1}<br />
                 {order.addressLine2 ? <>{order.addressLine2}<br /></> : null}
                 {order.locality}<br />
-                {order.city}, {order.state} <strong>{order.pinCode}</strong>
+                {cityLine(order)}
               </address>
               <div className="space-y-2 text-sm">
                 <a href={`tel:+91${order.phone}`} className="flex items-center gap-2 text-forest hover:underline"><Phone className="size-4" aria-hidden /> +91 {order.phone}</a>

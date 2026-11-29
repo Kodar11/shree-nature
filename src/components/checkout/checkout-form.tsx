@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { useForm } from "react-hook-form";
+import { Controller, useForm, useWatch } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useLocale, useTranslations } from "next-intl";
@@ -11,7 +11,9 @@ import { useCart } from "@/components/cart/cart-provider";
 import { OrderSummaryTotals, useCartTotals } from "@/components/cart/cart-view";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { Card, Callout } from "@/components/ui/primitives";
-import { Field, Input, Select } from "@/components/ui/form";
+import { Field, Input } from "@/components/ui/form";
+import { Combobox } from "@/components/ui/combobox";
+import { DISTRICTS_BY_STATE } from "@/data/india-districts";
 import type { CalcNakshatra } from "@/components/calculator/types";
 import { INDIAN_STATES } from "@/lib/validation/checkout";
 import { formatInr } from "@/lib/pricing";
@@ -45,6 +47,17 @@ function loadRazorpay(): Promise<boolean> {
   });
 }
 
+/** Map India Post's district spelling (e.g. "Ahmed Nagar") onto our list ("Ahilyanagar (Ahmednagar)"). */
+function matchDistrict(state: string, raw: string): string {
+  const key = (s: string) => s.toLowerCase().replace(/[^a-z]/g, "");
+  const target = key(raw);
+  for (const d of DISTRICTS_BY_STATE[state] ?? []) {
+    const names = [d, ...(d.match(/\(([^)]+)\)/)?.slice(1) ?? []), d.replace(/\s*\(.*\)$/, "")];
+    if (names.some((n) => key(n) === target)) return d;
+  }
+  return raw;
+}
+
 async function postJson(url: string, body: unknown) {
   const res = await fetch(url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) });
   const data = await res.json().catch(() => ({}));
@@ -73,15 +86,65 @@ export function CheckoutForm({ nakshatras, isDemo }: { nakshatras: CalcNakshatra
         addressLine1: z.string().trim().min(1, required).max(120),
         addressLine2: z.string().trim().max(120).optional(),
         locality: z.string().trim().min(1, required).max(80),
+        district: z.string().trim().min(1, required).max(60),
         city: z.string().trim().min(1, required).max(60),
-        state: z.enum(INDIAN_STATES, { message: required }),
+        state: z.enum(INDIAN_STATES, { message: locale === "mr" ? "यादीतून राज्य निवडा" : "Choose a state from the list" }),
         pinCode: z.string().trim().regex(/^[1-9]\d{5}$/, locale === "mr" ? "योग्य ६ अंकी पिन कोड भरा" : "Enter a valid 6-digit PIN code"),
         acceptTerms: z.literal(true, { message: locale === "mr" ? "पुढे जाण्यासाठी अटी मान्य करा" : "Please accept the terms to continue" }),
       }),
     [locale, required],
   );
   type FormValues = z.infer<typeof schema>;
-  const { register, handleSubmit, formState: { errors } } = useForm<FormValues>({ resolver: zodResolver(schema), mode: "onBlur" });
+  const { register, handleSubmit, control, setValue, formState: { errors } } = useForm<FormValues>({
+    resolver: zodResolver(schema),
+    mode: "onBlur",
+    defaultValues: { state: "Maharashtra", district: "", city: "", locality: "" },
+  });
+
+  // ── PIN code → state / district / city ────────────────────────────────
+  const [pin, setPin] = React.useState<{ status: "idle" | "loading" | "filled" | "notfound" | "error"; places: string[]; city: string | null; district: string | null }>(
+    { status: "idle", places: [], city: null, district: null },
+  );
+  // Lets the handler drop responses for a PIN that was since changed.
+  const lastPinRef = React.useRef("");
+  const pinField = register("pinCode");
+  const stateValue = useWatch({ control, name: "state" }) as string;
+
+  async function lookupPin(raw: string) {
+    const value = raw.trim();
+    if (!/^[1-9]\d{5}$/.test(value) || value === lastPinRef.current) return;
+    lastPinRef.current = value;
+    setPin((p) => ({ ...p, status: "loading" }));
+    try {
+      const res = await fetch(`/api/pincode/${value}`);
+      if (lastPinRef.current !== value) return; // a newer PIN was typed meanwhile
+      if (res.status === 404) return setPin({ status: "notfound", places: [], city: null, district: null });
+      if (!res.ok) return setPin({ status: "error", places: [], city: null, district: null });
+      const data = (await res.json()) as { state: string | null; district: string | null; city: string | null; places: string[] };
+      const opts = { shouldValidate: true, shouldDirty: true } as const;
+      if (data.state) setValue("state", data.state as FormValues["state"], opts);
+      const district = data.district ? matchDistrict(data.state ?? "", data.district) : null;
+      if (district) setValue("district", district, opts);
+      if (data.city) setValue("city", data.city, opts);
+      if (data.places.length === 1) setValue("locality", data.places[0], opts);
+      setPin({ status: "filled", places: data.places, city: data.city, district });
+    } catch {
+      if (lastPinRef.current === value) setPin({ status: "error", places: [], city: null, district: null });
+    }
+  }
+
+  const districtOptions = React.useMemo(() => {
+    const list = DISTRICTS_BY_STATE[stateValue] ?? [];
+    return pin.district && !list.includes(pin.district) ? [...list, pin.district] : list;
+  }, [stateValue, pin.district]);
+  const cityOptions = React.useMemo(() => [...new Set([pin.city, pin.district].filter((v): v is string => Boolean(v)))], [pin.city, pin.district]);
+  const pinHint = {
+    idle: t("pinHint"),
+    loading: t("pinLooking"),
+    filled: t("pinFilled"),
+    notfound: t("pinNotFound"),
+    error: t("pinUnavailable"),
+  }[pin.status];
 
   function openCheckout(order: CreatedOrder) {
     if (!window.Razorpay) {
@@ -142,6 +205,7 @@ export function CheckoutForm({ nakshatras, isDemo }: { nakshatras: CalcNakshatra
         addressLine1: values.addressLine1,
         addressLine2: values.addressLine2 ?? "",
         locality: values.locality,
+        district: values.district,
         city: values.city,
         state: values.state,
         pinCode: values.pinCode,
@@ -208,20 +272,120 @@ export function CheckoutForm({ nakshatras, isDemo }: { nakshatras: CalcNakshatra
             <Field label={t("address2")} htmlFor="addressLine2" className="sm:col-span-2">
               <Input id="addressLine2" autoComplete="address-line2" {...register("addressLine2")} />
             </Field>
-            <Field label={t("locality")} htmlFor="locality" error={err("locality")}>
-              <Input id="locality" autoComplete="address-level3" aria-invalid={!!errors.locality} {...register("locality")} />
-            </Field>
-            <Field label={t("city")} htmlFor="city" error={err("city")}>
-              <Input id="city" autoComplete="address-level2" aria-invalid={!!errors.city} {...register("city")} />
+            <Field
+              label={t("pin")}
+              htmlFor="pinCode"
+              error={err("pinCode")}
+              className="sm:col-span-2"
+              hint={
+                <span aria-live="polite" className={pin.status === "filled" ? "text-forest" : pin.status === "notfound" || pin.status === "error" ? "text-gold-700" : undefined}>
+                  {pin.status === "loading" ? <Loader2 className="mr-1 inline size-3.5 animate-spin align-[-2px]" aria-hidden /> : null}
+                  {pinHint}
+                </span>
+              }
+            >
+              <Input
+                id="pinCode"
+                inputMode="numeric"
+                maxLength={6}
+                autoComplete="postal-code"
+                placeholder="e.g. 411001"
+                className="sm:max-w-56"
+                aria-invalid={!!errors.pinCode}
+                {...pinField}
+                onChange={(e) => {
+                  void pinField.onChange(e);
+                  void lookupPin(e.target.value);
+                }}
+              />
             </Field>
             <Field label={t("state")} htmlFor="state" error={err("state")}>
-              <Select id="state" autoComplete="address-level1" defaultValue="Maharashtra" aria-invalid={!!errors.state} {...register("state")}>
-                <option value="">{t("selectState")}</option>
-                {INDIAN_STATES.map((s) => <option key={s} value={s}>{s}</option>)}
-              </Select>
+              <Controller
+                control={control}
+                name="state"
+                render={({ field }) => (
+                  <Combobox
+                    id="state"
+                    ref={field.ref}
+                    name={field.name}
+                    value={(field.value as string) ?? ""}
+                    onChange={field.onChange}
+                    onBlur={field.onBlur}
+                    options={INDIAN_STATES}
+                    allowCustom={false}
+                    autoComplete="address-level1"
+                    placeholder={t("statePlaceholder")}
+                    emptyText={t("noStateMatch")}
+                    toggleLabel={t("showAll")}
+                    invalid={!!errors.state}
+                  />
+                )}
+              />
             </Field>
-            <Field label={t("pin")} htmlFor="pinCode" error={err("pinCode")}>
-              <Input id="pinCode" inputMode="numeric" maxLength={6} autoComplete="postal-code" aria-invalid={!!errors.pinCode} {...register("pinCode")} />
+            <Field label={t("district")} htmlFor="district" error={err("district")}>
+              <Controller
+                control={control}
+                name="district"
+                render={({ field }) => (
+                  <Combobox
+                    id="district"
+                    ref={field.ref}
+                    name={field.name}
+                    value={field.value ?? ""}
+                    onChange={field.onChange}
+                    onBlur={field.onBlur}
+                    options={districtOptions}
+                    placeholder={t("districtPlaceholder")}
+                    emptyText={t("noMatches")}
+                    toggleLabel={t("showAll")}
+                    invalid={!!errors.district}
+                  />
+                )}
+              />
+            </Field>
+            <Field label={t("city")} htmlFor="city" error={err("city")}>
+              <Controller
+                control={control}
+                name="city"
+                render={({ field }) => (
+                  <Combobox
+                    id="city"
+                    ref={field.ref}
+                    name={field.name}
+                    value={field.value ?? ""}
+                    onChange={field.onChange}
+                    onBlur={field.onBlur}
+                    options={cityOptions}
+                    autoComplete="address-level2"
+                    placeholder={t("cityPlaceholder")}
+                    emptyText={t("noMatches")}
+                    toggleLabel={t("showAll")}
+                    invalid={!!errors.city}
+                  />
+                )}
+              />
+            </Field>
+            <Field label={t("locality")} htmlFor="locality" error={err("locality")}>
+              <Controller
+                control={control}
+                name="locality"
+                render={({ field }) => (
+                  <Combobox
+                    id="locality"
+                    ref={field.ref}
+                    name={field.name}
+                    value={field.value ?? ""}
+                    onChange={field.onChange}
+                    onBlur={field.onBlur}
+                    options={pin.places}
+                    autoComplete="address-level3"
+                    placeholder={t("localityPlaceholder")}
+                    emptyText={t("noMatches")}
+                    toggleLabel={t("showAll")}
+                    invalid={!!errors.locality}
+                  />
+                )}
+              />
             </Field>
             <Field label={t("country")} htmlFor="country" className="sm:col-span-2">
               <Input id="country" value={t("india")} readOnly disabled />

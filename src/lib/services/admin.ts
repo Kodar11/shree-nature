@@ -185,12 +185,12 @@ export async function exportOrdersCsv(query: OrderListQuery): Promise<string> {
   const orders = await db().order.findMany({ where: orderWhere(query), orderBy: { createdAt: "desc" }, include: { items: true }, take: 5000 });
   const header = [
     "order_number", "created_at", "mode", "status", "payment_status", "customer_name", "email", "phone",
-    "address_line1", "address_line2", "locality", "city", "state", "pin_code", "kits", "trees", "total_inr",
+    "address_line1", "address_line2", "locality", "district", "city", "state", "pin_code", "kits", "trees", "total_inr",
     "courier", "tracking_number",
   ];
   const rows = orders.map((o) => [
     o.orderNumber, o.createdAt.toISOString(), o.mode, o.status, o.paymentStatus, o.customerName, o.email, o.phone,
-    o.addressLine1, o.addressLine2, o.locality, o.city, o.state, o.pinCode,
+    o.addressLine1, o.addressLine2, o.locality, o.district, o.city, o.state, o.pinCode,
     o.items.reduce((s, i) => s + i.quantity, 0),
     o.items.map((i) => `${i.treeName} (${i.nakshatraName})${i.recipientName ? ` for ${i.recipientName}` : ""} x${i.quantity}`).join("; "),
     (o.totalPaise / 100).toFixed(2), o.courierName, o.trackingNumber,

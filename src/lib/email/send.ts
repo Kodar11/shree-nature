@@ -9,6 +9,7 @@ import { formatInr } from "@/lib/pricing";
 import OrderEmail, { orderEmailSubject, type OrderEmailTemplate } from "@/emails/order-email";
 import InquiryEmail, { inquirySubject } from "@/emails/inquiry-email";
 import { orderStatusLabel } from "@/lib/orders/labels";
+import { cityLine } from "@/lib/address";
 
 export interface EmailResult {
   status: "SENT" | "FAILED" | "SKIPPED";
@@ -31,11 +32,20 @@ async function deliver(params: { to: string; subject: string; html: string; text
     const { data, error } = await resend.emails.send({
       from: env.EMAIL_FROM,
       to: params.to,
+      // Customer replies go to the shop's inbox, not to the sending address.
+      ...(siteConfig.supportEmail ? { replyTo: siteConfig.supportEmail } : {}),
       subject: params.subject,
       html: params.html,
       text: params.text,
     });
-    if (error || !data?.id) return { status: "FAILED", error: error?.message ?? "No message id returned" };
+    if (error || !data?.id) {
+      const message = error?.message ?? "No message id returned";
+      // The two common setup mistakes, explained in the admin email log.
+      const hint = /domain is not verified|only send testing emails/i.test(message)
+        ? " — verify your own domain at resend.com/domains and set EMAIL_FROM to an address on it (Gmail addresses cannot be used as the sender)."
+        : "";
+      return { status: "FAILED", error: `${message}${hint}`.slice(0, 500) };
+    }
     return { status: "SENT", providerMessageId: data.id };
   } catch (e) {
     return { status: "FAILED", error: e instanceof Error ? e.message.slice(0, 300) : "Unknown error" };
@@ -63,7 +73,15 @@ export async function sendOrderEmail(orderId: string, template: OrderEmailTempla
       quantity: i.quantity,
       lineTotal: formatInr(i.lineTotalPaise, locale),
     })),
+    subtotal: formatInr(order.subtotalPaise, locale),
+    delivery: order.deliveryPaise === 0 ? (locale === "mr" ? "मोफत" : "Free") : formatInr(order.deliveryPaise, locale),
     total: formatInr(order.totalPaise, locale),
+    placedAt: new Intl.DateTimeFormat(locale === "mr" ? "mr-IN" : "en-IN", { dateStyle: "medium", timeStyle: "short", timeZone: "Asia/Kolkata" }).format(order.createdAt),
+    address: {
+      lines: [order.addressLine1, order.addressLine2, order.locality, cityLine(order)].filter((l): l is string => Boolean(l)),
+      phone: `+91 ${order.phone}`,
+    },
+    status: order.status,
     statusLabel: orderStatusLabel(order.status, locale),
     courierName: order.courierName,
     trackingNumber: order.trackingNumber,
@@ -71,6 +89,8 @@ export async function sendOrderEmail(orderId: string, template: OrderEmailTempla
     refundAmount: order.refundAmountPaise != null ? formatInr(order.refundAmountPaise, locale) : null,
     refundReference: order.refundReference,
     supportEmail: siteConfig.supportEmail,
+    supportPhone: siteConfig.supportPhone,
+    instagramUrl: siteConfig.instagram.url,
     isDemo,
   });
 

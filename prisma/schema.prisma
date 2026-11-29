@@ -120,6 +120,7 @@ model Order {
   addressLine1  String
   addressLine2  String?
   locality      String
+  district      String?
   city          String
   state         String
   pinCode       String

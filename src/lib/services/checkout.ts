@@ -59,6 +59,7 @@ export async function createCheckout(input: CheckoutInput, deps: CheckoutDeps = 
       addressLine1: input.address.addressLine1,
       addressLine2: input.address.addressLine2 || null,
       locality: input.address.locality,
+      district: input.address.district || null,
       city: input.address.city,
       state: input.address.state,
       pinCode: input.address.pinCode,
@@ -113,7 +114,8 @@ export async function createCheckout(input: CheckoutInput, deps: CheckoutDeps = 
     deps.db.orderActivity.create({ data: { orderId: order.id, kind: "PAYMENT", message: `Razorpay order ${gatewayOrder.id} created` } }),
   ]);
 
-  await deps.sendEmail(order.id, "order_received");
+  // No email yet: the customer's confirmation ("payment_confirmed") is sent
+  // once the payment is verified, so abandoned checkouts never get mail.
 
   return {
     orderNumber,

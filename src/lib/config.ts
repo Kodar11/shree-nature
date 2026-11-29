@@ -21,7 +21,7 @@ export const siteConfig = {
   demoMode: flag(process.env.NEXT_PUBLIC_DEMO_MODE, true),
   /** Search-engine indexing. Defaults to OFF so demo/staging deploys stay private. */
   allowIndexing: flag(process.env.NEXT_PUBLIC_ALLOW_INDEXING, false),
-  /** Support contact — supplied by the owner (Tanmay Chavan); env vars can override. */
+  /** Support contact — supplied by the owner (Milind Chavan); env vars can override. */
   supportEmail: process.env.NEXT_PUBLIC_SUPPORT_EMAIL || "shreenatureofficial@gmail.com",
   supportPhone: process.env.NEXT_PUBLIC_SUPPORT_PHONE || "+91 70457 57623",
   instagram: { handle: "shreenatureofficial", url: "https://www.instagram.com/shreenatureofficial/" },
@@ -35,12 +35,12 @@ export const siteConfig = {
  */
 export const businessIdentity = {
   /** Owner / founder as supplied by the owner. */
-  ownerName: "Tanmay Chavan",
+  ownerName: "Milind Chavan",
   legalName: process.env.NEXT_PUBLIC_BUSINESS_LEGAL_NAME || null,
   address: process.env.NEXT_PUBLIC_BUSINESS_ADDRESS || null,
   gstin: process.env.NEXT_PUBLIC_BUSINESS_GSTIN || null,
   // The owner handles grievances until a separate officer is named.
-  grievanceOfficer: process.env.NEXT_PUBLIC_GRIEVANCE_OFFICER || "Tanmay Chavan",
+  grievanceOfficer: process.env.NEXT_PUBLIC_GRIEVANCE_OFFICER || "Milind Chavan",
   grievanceEmail: process.env.NEXT_PUBLIC_GRIEVANCE_EMAIL || "shreenatureofficial@gmail.com",
 } as const;
 
