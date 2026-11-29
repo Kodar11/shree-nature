@@ -28,8 +28,8 @@ const contactSection = {
     ],
     mr: [
       "विक्रेता: {{OWNER:legalName}}, {{OWNER:address}}. GSTIN: {{OWNER:gstin}}.",
-      "ग्राहक सहाय्य: {{OWNER:supportEmail}} · {{OWNER:supportPhone}}.",
-      "तक्रार निवारण अधिकारी: {{OWNER:grievanceOfficer}} ({{OWNER:grievanceEmail}}). तक्रारींची पोच ४८ तासांत दिली जाते आणि एका महिन्याच्या आत निवारणाचा प्रयत्न केला जातो.",
+      "ग्राहक मदत: {{OWNER:supportEmail}} · {{OWNER:supportPhone}}.",
+      "तक्रार निवारण अधिकारी: {{OWNER:grievanceOfficer}} ({{OWNER:grievanceEmail}}). तक्रार मिळाल्याची पोच ४८ तासांत दिली जाते, आणि एका महिन्याच्या आत तक्रार सोडवण्याचा आमचा प्रयत्न असतो.",
     ],
   },
 };
@@ -38,13 +38,13 @@ export const policies: Policy[] = [
   {
     slug: "terms",
     title: { en: "Terms & Conditions", mr: "अटी व शर्ती" },
-    description: { en: "The terms that apply when you use the Shree Nature website and order from us.", mr: "श्री नेचर वेबसाइट वापरताना व ऑर्डर करताना लागू होणाऱ्या अटी." },
+    description: { en: "The terms that apply when you use the Shree Nature website and order from us.", mr: "श्री नेचरची वेबसाइट वापरताना आणि आमच्याकडे ऑर्डर देताना लागू होणाऱ्या अटी." },
     sections: [
       {
         heading: { en: "About these terms", mr: "या अटींविषयी" },
         body: {
           en: ["By using this website or placing an order you agree to these terms. Please also read our Privacy Policy, Cancellation & Refund Policy and Shipping & Delivery Policy, which form part of these terms."],
-          mr: ["ही वेबसाइट वापरून किंवा ऑर्डर देऊन तुम्ही या अटी मान्य करता. कृपया आमचे गोपनीयता धोरण, रद्दीकरण व परतावा धोरण आणि शिपिंग व डिलिव्हरी धोरणही वाचा — ते या अटींचा भाग आहेत."],
+          mr: ["ही वेबसाइट वापरून किंवा ऑर्डर देऊन तुम्ही या अटी मान्य करता. आमचे गोपनीयता धोरण, रद्दीकरण व परतावा धोरण आणि शिपिंग व डिलिव्हरी धोरण हेही या अटींचाच भाग आहेत, त्यामुळे तेही जरूर वाचा."],
         },
       },
       {
@@ -56,14 +56,14 @@ export const policies: Policy[] = [
             "The Nakshatra calculator gives a result based on the information you enter and a documented astronomical method. Near a Nakshatra boundary results can differ between Panchangs; please confirm important decisions with a Panchang.",
           ],
           mr: [
-            "नक्षत्र–वृक्ष जोडणी सांस्कृतिक परंपरा म्हणून दिली आहे. कोणताही वृक्ष आरोग्य, संपत्ती, भाग्य किंवा विशिष्ट फल देतो असा दावा आम्ही करत नाही.",
-            "वनस्पतींचे पारंपरिक उपयोग केवळ सांस्कृतिक माहितीसाठी नोंदवले आहेत; हा वैद्यकीय सल्ला नाही. काही वनस्पती विषारी आहेत; प्रत्येक वृक्ष पानावरील सुरक्षितता सूचना पाळा.",
-            "नक्षत्र गणक तुम्ही भरलेल्या माहितीवर व नोंदवलेल्या खगोलशास्त्रीय पद्धतीवर आधारित निकाल देते. नक्षत्र बदलाच्या वेळेजवळ पंचांगांनुसार निकाल वेगळा असू शकतो; महत्त्वाच्या निर्णयांसाठी पंचांगाशी खात्री करा.",
+            "नक्षत्र आणि वृक्ष यांची जोडणी सांस्कृतिक परंपरा म्हणून मांडली आहे. कोणताही वृक्ष आरोग्य, संपत्ती, भाग्य किंवा आयुष्यात एखादा ठरावीक परिणाम घडवतो, असा दावा आम्ही करत नाही.",
+            "वनस्पतींचे पारंपरिक उपयोग फक्त सांस्कृतिक माहिती म्हणून दिले आहेत; हा वैद्यकीय सल्ला नाही. काही वनस्पती विषारी असतात; प्रत्येक वृक्षाच्या पानावरील सुरक्षिततेच्या सूचना पाळा.",
+            "नक्षत्र शोधक तुम्ही भरलेल्या माहितीवरून आणि जाहीर केलेल्या खगोलशास्त्रीय पद्धतीनुसार निकाल देतो. जन्मवेळ नक्षत्र बदलण्याच्या वेळेजवळ असेल, तर वेगवेगळ्या पंचांगांत निकाल वेगळा येऊ शकतो; महत्त्वाच्या निर्णयांसाठी पंचांग पाहून खात्री करून घ्या.",
           ],
         },
       },
       {
-        heading: { en: "Orders and prices", mr: "ऑर्डर व किंमती" },
+        heading: { en: "Orders and prices", mr: "ऑर्डर आणि किमती" },
         body: {
           en: [
             "Prices are in Indian Rupees and include applicable taxes unless stated otherwise. {{OWNER:taxStatement}}",
@@ -71,9 +71,9 @@ export const policies: Policy[] = [
             "While the website shows the “Demo store” notice, prices are samples and payments are test transactions — no real order is fulfilled.",
           ],
           mr: [
-            "किंमती भारतीय रुपयांत आहेत आणि अन्यथा नमूद केल्याशिवाय लागू कर समाविष्ट आहेत. {{OWNER:taxStatement}}",
-            "पेमेंट पडताळल्यानंतरच ऑर्डर निश्चित होते. वृक्ष उपलब्ध नसल्यास, पत्त्यावर सेवा देता येत नसल्यास किंवा किंमतीत चूक झाल्यास आम्ही ऑर्डर रद्द करून पूर्ण परतावा देऊ शकतो.",
-            "वेबसाइटवर “डेमो स्टोअर” सूचना दिसत असताना किंमती नमुना असतात व पेमेंट चाचणी स्वरूपाचे असते — कोणतीही प्रत्यक्ष ऑर्डर पूर्ण केली जात नाही.",
+            "सर्व किमती भारतीय रुपयांत आहेत आणि वेगळे नमूद केले नसेल तर त्यात लागू कर समाविष्ट आहेत. {{OWNER:taxStatement}}",
+            "पेमेंटची खात्री झाल्यानंतरच ऑर्डर निश्चित होते. वृक्ष उपलब्ध नसेल, तुमच्या पत्त्यावर डिलिव्हरी शक्य नसेल किंवा किमतीत चूक झाली असेल, तर आम्ही ऑर्डर रद्द करून पूर्ण पैसे परत करू शकतो.",
+            "वेबसाइटवर “डेमो स्टोअर” ही सूचना दिसत आहे तोपर्यंत किमती नमुना म्हणून आहेत आणि पेमेंट फक्त चाचणीसाठी आहे — कोणतीही खरी ऑर्डर पूर्ण केली जात नाही.",
           ],
         },
       },
@@ -81,21 +81,21 @@ export const policies: Policy[] = [
         heading: { en: "Live plants", mr: "जिवंत रोपे" },
         body: {
           en: ["Plants are living things: size, shape and leaf count vary from the photographs, and a plant may shed some leaves after travel. Follow the care guide in the kit for the first weeks."],
-          mr: ["रोपे जिवंत असतात: आकार, ठेवण व पानांची संख्या छायाचित्रांपेक्षा वेगळी असू शकते, आणि प्रवासानंतर काही पाने गळू शकतात. सुरुवातीच्या आठवड्यांत किटमधील मार्गदर्शिका पाळा."],
+          mr: ["रोप हा जिवंत जीव आहे: त्याचा आकार, ठेवण आणि पानांची संख्या फोटोपेक्षा वेगळी असू शकते, आणि प्रवासानंतर काही पाने गळू शकतात. पहिल्या काही आठवड्यांत किटमधील मार्गदर्शिकेनुसार काळजी घ्या."],
         },
       },
       {
         heading: { en: "Payments", mr: "पेमेंट" },
         body: {
           en: ["Payments are processed by Razorpay. We do not receive or store your card, UPI or bank credentials."],
-          mr: ["पेमेंट Razorpay द्वारे होते. तुमचे कार्ड, UPI किंवा बँक तपशील आम्हाला मिळत नाहीत व आम्ही ते साठवत नाही."],
+          mr: ["पेमेंट Razorpay मार्फत होते. तुमच्या कार्डचे, UPI चे किंवा बँकेचे तपशील आमच्यापर्यंत येत नाहीत आणि आम्ही ते साठवत नाही."],
         },
       },
       {
         heading: { en: "Governing law", mr: "लागू कायदा" },
         body: {
           en: ["These terms are governed by the laws of India. Courts at {{OWNER:jurisdiction}} have jurisdiction."],
-          mr: ["या अटींना भारतीय कायदे लागू आहेत. {{OWNER:jurisdiction}} येथील न्यायालयांना अधिकारक्षेत्र आहे."],
+          mr: ["या अटींना भारतीय कायदे लागू आहेत. यासंबंधीचे अधिकारक्षेत्र {{OWNER:jurisdiction}} येथील न्यायालयांकडे आहे."],
         },
       },
       contactSection,
@@ -104,13 +104,13 @@ export const policies: Policy[] = [
   {
     slug: "privacy",
     title: { en: "Privacy Policy", mr: "गोपनीयता धोरण" },
-    description: { en: "What personal information Shree Nature collects, why, and how long we keep it.", mr: "श्री नेचर कोणती वैयक्तिक माहिती घेते, का, आणि किती काळ ठेवते." },
+    description: { en: "What personal information Shree Nature collects, why, and how long we keep it.", mr: "श्री नेचर तुमची कोणती वैयक्तिक माहिती घेते, कशासाठी घेते आणि ती किती काळ ठेवते." },
     sections: [
       {
         heading: { en: "Birth details stay with you", mr: "जन्मतपशील तुमच्याकडेच राहतात" },
         body: {
           en: ["The Nakshatra calculator runs entirely in your browser. Your date, time and place of birth are not sent to our servers, not stored, not logged and not shared with analytics or advertisers."],
-          mr: ["नक्षत्र गणक पूर्णपणे तुमच्या ब्राउझरमध्ये चालते. तुमची जन्मतारीख, वेळ व स्थान आमच्या सर्व्हरवर पाठवले जात नाहीत, साठवले जात नाहीत, नोंदवले जात नाहीत आणि विश्लेषण किंवा जाहिरातदारांना दिले जात नाहीत."],
+          mr: ["नक्षत्राची गणना पूर्णपणे तुमच्या ब्राउझरमध्येच होते. तुमची जन्मतारीख, वेळ आणि ठिकाण आमच्या सर्व्हरवर पाठवले जात नाही, साठवले जात नाही, कुठेही नोंदवले जात नाही, आणि विश्लेषण सेवांना किंवा जाहिरातदारांना दिले जात नाही."],
         },
       },
       {
@@ -124,40 +124,40 @@ export const policies: Policy[] = [
             "Your cart is saved in your own browser's local storage so it survives a page refresh. It contains no birth details.",
           ],
           mr: [
-            "ऑर्डर करताना: तुमचे नाव, ईमेल, मोबाइल क्रमांक व डिलिव्हरी पत्ता; निवडलेली किट, प्रत्येक किटचे नक्षत्र व वृक्ष, आणि वृक्ष कार्डसाठी ऐच्छिक नाव.",
-            "Razorpay कडून पेमेंट नोंदी: ऑर्डर व पेमेंट आयडी, रक्कम, स्थिती आणि पेमेंट पद्धतीचा प्रकार. कार्ड क्रमांक किंवा UPI PIN आम्हाला कधीच मिळत नाही.",
-            "संपर्क करताना: तुमचे नाव, ईमेल, ऐच्छिक फोन व ऑर्डर क्रमांक, आणि तुमचा संदेश.",
-            "तांत्रिक माहिती: सुरक्षितता व मर्यादा-नियंत्रणासाठी आमचा होस्टिंग प्रदाता सामान्य विनंती माहिती (उदा. IP पत्ता) हाताळतो. मर्यादा-नियंत्रण नोंदीत तुमचा IP नव्हे, तर त्याचा एकतर्फी hash साठवला जातो.",
-            "पान रिफ्रेश केल्यावरही राहावे म्हणून तुमचे कार्ट तुमच्याच ब्राउझरच्या local storage मध्ये जतन होते. त्यात जन्मतपशील नसतात.",
+            "ऑर्डर देताना: तुमचे नाव, ईमेल, मोबाइल नंबर आणि डिलिव्हरीचा पत्ता; तुम्ही निवडलेली किट, प्रत्येक किटचे नक्षत्र व वृक्ष, आणि (दिल्यास) वृक्ष कार्डवर छापायचे नाव.",
+            "Razorpay कडून मिळणाऱ्या पेमेंटच्या नोंदी: ऑर्डर व पेमेंट आयडी, रक्कम, स्थिती आणि पेमेंट कोणत्या प्रकारे केले ते. कार्ड नंबर किंवा UPI PIN आम्हाला कधीच मिळत नाही.",
+            "आमच्याशी संपर्क साधताना: तुमचे नाव, ईमेल, (दिल्यास) फोन व ऑर्डर क्रमांक, आणि तुमचा संदेश.",
+            "तांत्रिक माहिती: वेबसाइट सुरक्षित ठेवण्यासाठी आणि अतिवापर रोखण्यासाठी आमचा होस्टिंग प्रदाता नेहमीची तांत्रिक माहिती (उदा. IP पत्ता) हाताळतो. अतिवापर रोखण्याच्या नोंदींमध्ये तुमचा IP पत्ता नाही, तर त्याचा परत उलगडता न येणारा hash साठवला जातो.",
+            "पान रिफ्रेश केले तरी कार्ट तसेच राहावे म्हणून ते तुमच्याच ब्राउझरच्या local storage मध्ये जतन होते. त्यात जन्मतपशील नसतात.",
           ],
         },
       },
       {
-        heading: { en: "How we use it", mr: "माहितीचा वापर" },
+        heading: { en: "How we use it", mr: "ही माहिती कशासाठी वापरतो" },
         body: {
           en: ["Only to process, deliver and support your order, to reply to your messages, to meet legal and tax obligations, and to keep the website secure. We do not sell your data."],
-          mr: ["फक्त तुमची ऑर्डर प्रक्रिया करणे, पोहोचवणे व सहाय्य करणे, तुमच्या संदेशांना उत्तर देणे, कायदेशीर व कर बंधने पाळणे, आणि वेबसाइट सुरक्षित ठेवणे यासाठी. आम्ही तुमची माहिती विकत नाही."],
+          mr: ["फक्त तुमची ऑर्डर पूर्ण करणे, ती तुमच्यापर्यंत पोहोचवणे आणि त्यासंबंधी मदत करणे, तुमच्या संदेशांना उत्तर देणे, कायदेशीर व कराच्या जबाबदाऱ्या पाळणे आणि वेबसाइट सुरक्षित ठेवणे — एवढ्याचसाठी. तुमची माहिती आम्ही कोणालाही विकत नाही."],
         },
       },
       {
-        heading: { en: "Who processes it for us", mr: "आमच्यासाठी माहिती हाताळणारे" },
+        heading: { en: "Who processes it for us", mr: "आमच्या वतीने माहिती हाताळणाऱ्या सेवा" },
         body: {
           en: ["Razorpay (payments), Supabase (database hosting in Mumbai, India), Vercel (website hosting) and Resend (transactional email). They process data only to provide their service to us."],
-          mr: ["Razorpay (पेमेंट), Supabase (मुंबई, भारत येथे डेटाबेस होस्टिंग), Vercel (वेबसाइट होस्टिंग) आणि Resend (व्यवहार ईमेल). ते फक्त आम्हाला सेवा देण्यासाठी माहिती हाताळतात."],
+          mr: ["Razorpay (पेमेंट), Supabase (मुंबई, भारत येथे डेटाबेस होस्टिंग), Vercel (वेबसाइट होस्टिंग) आणि Resend (ऑर्डर व संपर्कासंबंधी ईमेल). या सेवा फक्त आम्हाला त्यांची सेवा देण्यापुरतीच माहिती हाताळतात."],
         },
       },
       {
-        heading: { en: "How long we keep it", mr: "माहिती किती काळ ठेवतो" },
+        heading: { en: "How long we keep it", mr: "माहिती किती काळ ठेवली जाते" },
         body: {
           en: ["Order and payment records are kept for as long as tax and accounting law requires {{OWNER:retentionPeriod}}. Contact messages are kept for up to {{OWNER:inquiryRetention}} after they are resolved. Test (demo) data can be deleted at any time."],
-          mr: ["ऑर्डर व पेमेंट नोंदी कर व लेखा कायद्यानुसार आवश्यक तितका काळ ठेवल्या जातात {{OWNER:retentionPeriod}}. संपर्क संदेश निवारणानंतर {{OWNER:inquiryRetention}} पर्यंत ठेवले जातात. चाचणी (डेमो) माहिती केव्हाही हटवली जाऊ शकते."],
+          mr: ["ऑर्डर आणि पेमेंटच्या नोंदी कर व लेखा कायद्यानुसार आवश्यक तितका काळ ठेवल्या जातात {{OWNER:retentionPeriod}}. संपर्क संदेश त्यावर उत्तर देऊन झाल्यानंतर {{OWNER:inquiryRetention}} पर्यंत ठेवले जातात. चाचणी (डेमो) माहिती केव्हाही हटवली जाऊ शकते."],
         },
       },
       {
         heading: { en: "Your choices", mr: "तुमचे अधिकार" },
         body: {
           en: ["You can ask us to access, correct or delete your personal data, or withdraw consent, by contacting us. Some records must be kept for legal reasons; we will tell you if so."],
-          mr: ["तुमची वैयक्तिक माहिती पाहणे, दुरुस्त करणे किंवा हटवणे, किंवा संमती मागे घेणे यासाठी आमच्याशी संपर्क साधा. काही नोंदी कायदेशीर कारणांसाठी ठेवाव्या लागतात; तसे असल्यास आम्ही कळवू."],
+          mr: ["तुमची वैयक्तिक माहिती पाहायची असेल, दुरुस्त करायची असेल किंवा हटवायची असेल, किंवा दिलेली संमती मागे घ्यायची असेल, तर आमच्याशी संपर्क साधा. काही नोंदी कायद्यानुसार ठेवाव्याच लागतात; तसे असल्यास आम्ही तुम्हाला स्पष्ट सांगू."],
         },
       },
       contactSection,
@@ -166,34 +166,34 @@ export const policies: Policy[] = [
   {
     slug: "cancellation-refund",
     title: { en: "Cancellation & Refund Policy", mr: "रद्दीकरण व परतावा धोरण" },
-    description: { en: "How to cancel an order and how refunds work for our planting kits.", mr: "ऑर्डर कशी रद्द करावी आणि आमच्या लागवड किटसाठी परतावा कसा मिळतो." },
+    description: { en: "How to cancel an order and how refunds work for our planting kits.", mr: "ऑर्डर कशी रद्द करायची आणि आमच्या लागवड किटसाठी पैसे परत कसे मिळतात." },
     sections: [
       {
         heading: { en: "Cancelling an order", mr: "ऑर्डर रद्द करणे" },
         body: {
           en: ["You can cancel free of charge until your order is dispatched — contact us with your order number. Once a live plant has been dispatched, the order cannot be cancelled. {{OWNER:cancellationWindow}}"],
-          mr: ["ऑर्डर रवाना होईपर्यंत तुम्ही ती विनामूल्य रद्द करू शकता — ऑर्डर क्रमांकासह संपर्क साधा. जिवंत रोप रवाना झाल्यानंतर ऑर्डर रद्द करता येत नाही. {{OWNER:cancellationWindow}}"],
+          mr: ["ऑर्डर रवाना होईपर्यंत तुम्ही ती कोणतेही शुल्क न देता रद्द करू शकता — त्यासाठी ऑर्डर क्रमांकासह आमच्याशी संपर्क साधा. जिवंत रोप एकदा रवाना झाले की ऑर्डर रद्द करता येत नाही. {{OWNER:cancellationWindow}}"],
         },
       },
       {
-        heading: { en: "Damaged or unhealthy plants", mr: "खराब किंवा अस्वस्थ रोपे" },
+        heading: { en: "Damaged or unhealthy plants", mr: "खराब झालेली किंवा आजारी रोपे" },
         body: {
           en: ["If your plant arrives damaged, dead or clearly unhealthy, tell us within {{OWNER:damageReportWindow}} of delivery with photos of the plant and packaging. We will send a replacement or refund the affected kit."],
-          mr: ["रोप खराब, मृत किंवा स्पष्टपणे अस्वस्थ स्थितीत पोहोचल्यास, डिलिव्हरीनंतर {{OWNER:damageReportWindow}} आत रोप व पॅकेजिंगच्या छायाचित्रांसह कळवा. आम्ही बदली किट पाठवू किंवा संबंधित किटचा परतावा देऊ."],
+          mr: ["रोप खराब झालेले, सुकून गेलेले किंवा स्पष्टपणे आजारी अवस्थेत पोहोचले, तर डिलिव्हरीनंतर {{OWNER:damageReportWindow}} आत रोप आणि पॅकेजिंगचे फोटो पाठवून आम्हाला कळवा. आम्ही त्याऐवजी दुसरे किट पाठवू किंवा त्या किटचे पैसे परत करू."],
         },
       },
       {
-        heading: { en: "How refunds are paid", mr: "परतावा कसा मिळतो" },
+        heading: { en: "How refunds are paid", mr: "पैसे परत कसे मिळतात" },
         body: {
           en: ["Approved refunds are made to the original payment method through Razorpay. Banks usually take 5–7 working days to show the credit after we initiate it. {{OWNER:refundTimeline}}"],
-          mr: ["मंजूर परतावा Razorpay मार्फत मूळ पेमेंट पद्धतीवर दिला जातो. आम्ही परतावा सुरू केल्यानंतर बँकांना ती रक्कम दिसायला साधारण ५–७ कामकाजाचे दिवस लागतात. {{OWNER:refundTimeline}}"],
+          mr: ["मंजूर झालेला परतावा Razorpay मार्फत, तुम्ही ज्या पद्धतीने पेमेंट केले होते त्याच पद्धतीत परत जमा होतो. आम्ही परतावा सुरू केल्यानंतर ती रक्कम तुमच्या खात्यात दिसायला साधारण ५–७ कामकाजाचे दिवस लागतात. {{OWNER:refundTimeline}}"],
         },
       },
       {
-        heading: { en: "What we can't refund", mr: "कशाचा परतावा देता येत नाही" },
+        heading: { en: "What we can't refund", mr: "कोणत्या परिस्थितीत पैसे परत मिळत नाहीत" },
         body: {
           en: ["Plants that were healthy on delivery but later declined due to care or growing conditions, and orders refused at delivery without a valid reason."],
-          mr: ["डिलिव्हरीच्या वेळी निरोगी असलेली पण नंतर संगोपन किंवा वाढीच्या परिस्थितीमुळे खालावलेली रोपे, आणि योग्य कारणाशिवाय डिलिव्हरीच्या वेळी नाकारलेल्या ऑर्डर."],
+          mr: ["डिलिव्हरीच्या वेळी निरोगी असलेले पण नंतर निगा किंवा वाढीच्या परिस्थितीमुळे खालावलेले रोप, आणि कोणत्याही योग्य कारणाशिवाय डिलिव्हरीच्या वेळी नाकारलेली ऑर्डर."],
         },
       },
       contactSection,
@@ -202,34 +202,34 @@ export const policies: Policy[] = [
   {
     slug: "shipping-delivery",
     title: { en: "Shipping & Delivery Policy", mr: "शिपिंग व डिलिव्हरी धोरण" },
-    description: { en: "Where we deliver, delivery charges and how live plants are shipped.", mr: "आम्ही कुठे डिलिव्हरी करतो, डिलिव्हरी शुल्क आणि जिवंत रोपे कशी पाठवली जातात." },
+    description: { en: "Where we deliver, delivery charges and how live plants are shipped.", mr: "आम्ही कुठे डिलिव्हरी करतो, त्याचे शुल्क आणि जिवंत रोपे कशी पाठवली जातात." },
     sections: [
       {
         heading: { en: "Where we deliver", mr: "आम्ही कुठे डिलिव्हरी करतो" },
         body: {
           en: ["We deliver within India, starting with Maharashtra. Some PIN codes may not be serviceable for live plants; if yours isn't, we will contact you before dispatch and refund in full if needed. {{OWNER:serviceableAreas}}"],
-          mr: ["आम्ही भारतात — सुरुवातीला महाराष्ट्रात — डिलिव्हरी करतो. काही पिन कोडवर जिवंत रोपांची सेवा उपलब्ध नसू शकते; तसे असल्यास रवाना करण्यापूर्वी आम्ही संपर्क करू आणि गरज पडल्यास पूर्ण परतावा देऊ. {{OWNER:serviceableAreas}}"],
+          mr: ["आम्ही भारतात डिलिव्हरी करतो, आणि सुरुवात महाराष्ट्रापासून होत आहे. काही पिन कोडवर जिवंत रोपे पोहोचवणे शक्य नसू शकते; तसे असल्यास किट रवाना करण्याआधी आम्ही तुमच्याशी संपर्क साधू आणि गरज पडल्यास पूर्ण पैसे परत करू. {{OWNER:serviceableAreas}}"],
         },
       },
       {
-        heading: { en: "Dispatch and delivery times", mr: "रवानगी व डिलिव्हरी कालावधी" },
+        heading: { en: "Dispatch and delivery times", mr: "रवाना करण्याचा आणि डिलिव्हरीचा कालावधी" },
         body: {
           en: ["Orders are prepared and dispatched within {{OWNER:dispatchTime}}. Courier delivery usually takes {{OWNER:deliveryTime}} depending on location. We share tracking details by email when your kit is dispatched. These are estimates, not guarantees."],
-          mr: ["ऑर्डर {{OWNER:dispatchTime}} आत तयार करून रवाना केल्या जातात. स्थानानुसार कुरिअर डिलिव्हरीला साधारण {{OWNER:deliveryTime}} लागतात. किट रवाना झाल्यावर ट्रॅकिंग तपशील ईमेलने कळवले जातात. हे अंदाज आहेत, हमी नाही."],
+          mr: ["ऑर्डर {{OWNER:dispatchTime}} आत तयार करून रवाना केल्या जातात. ठिकाणानुसार कुरिअरने पोहोचायला साधारण {{OWNER:deliveryTime}} लागतात. किट रवाना होताच ट्रॅकिंगची माहिती ईमेलने पाठवली जाते. हा अंदाजे कालावधी आहे, हमी नाही."],
         },
       },
       {
         heading: { en: "Delivery charges", mr: "डिलिव्हरी शुल्क" },
         body: {
           en: ["Any delivery charge is shown at checkout before you pay. {{OWNER:deliveryCharges}}"],
-          mr: ["कोणतेही डिलिव्हरी शुल्क पेमेंटपूर्वी चेकआउटमध्ये दाखवले जाते. {{OWNER:deliveryCharges}}"],
+          mr: ["डिलिव्हरी शुल्क असल्यास ते पेमेंट करण्याआधी चेकआउटमध्येच दाखवले जाते. {{OWNER:deliveryCharges}}"],
         },
       },
       {
         heading: { en: "Receiving a live plant", mr: "जिवंत रोप स्वीकारताना" },
         body: {
           en: ["Open the box soon after delivery, water the plant if the soil is dry and keep it in bright shade for a few days before moving it to its final spot. If anything looks wrong, see our Cancellation & Refund Policy."],
-          mr: ["डिलिव्हरीनंतर लवकर बॉक्स उघडा, माती कोरडी असल्यास पाणी द्या आणि अंतिम जागी हलवण्यापूर्वी काही दिवस उजेडाच्या सावलीत ठेवा. काही चुकीचे वाटल्यास आमचे रद्दीकरण व परतावा धोरण पाहा."],
+          mr: ["किट हातात आल्यावर लगेच बॉक्स उघडा, माती कोरडी असेल तर पाणी द्या, आणि रोप कायमच्या जागी हलवण्याआधी काही दिवस उजेड असलेल्या पण सावलीच्या जागी ठेवा. काही बिघडलेले वाटले, तर आमचे रद्दीकरण व परतावा धोरण पाहा."],
         },
       },
       contactSection,

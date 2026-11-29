@@ -34,7 +34,7 @@ export default async function PolicyPage({ params }: PageProps<"/[locale]/polici
       <div className="prose-sn mx-auto">
         <Callout tone="gold" icon={<FileWarning />} className="mb-6">
           {locale === "mr"
-            ? "हा मसुदा आहे. सुरुवातीपूर्वी मालकाकडून (व कायदेशीर सल्लागाराकडून) पुनरावलोकन आवश्यक. हा कायदेशीर सल्ला नाही."
+            ? "हा अजून मसुदा आहे. वेबसाइट प्रत्यक्ष सुरू होण्याआधी मालकाने (आणि शक्य असल्यास वकिलाने) तो तपासणे आवश्यक आहे. हा कायदेशीर सल्ला नाही."
             : "This is a draft. It must be reviewed with the owner (and ideally a lawyer) before the live launch. It is not legal advice."}
         </Callout>
         {policy.sections.map((s) => (

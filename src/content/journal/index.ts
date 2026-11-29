@@ -35,7 +35,7 @@ export const articles: Article[] = [
     title: { en: "What are Nakshatra trees?", mr: "नक्षत्र वृक्ष म्हणजे काय?" },
     description: {
       en: "The 27 Nakshatras, the tradition of linking each with a tree, and how we checked which tree belongs to which Nakshatra.",
-      mr: "२७ नक्षत्रे, प्रत्येक नक्षत्राशी वृक्ष जोडण्याची परंपरा, आणि कोणता वृक्ष कोणत्या नक्षत्राचा हे आम्ही कसे तपासले.",
+      mr: "२७ नक्षत्रे कोणती, प्रत्येक नक्षत्राचा एक वृक्ष मानण्याची परंपरा कशी आहे, आणि कोणता वृक्ष कोणत्या नक्षत्राचा हे आम्ही कसे पडताळले.",
     },
     published: "2026-11-29",
     author: "Shree Nature editorial team",
@@ -54,10 +54,10 @@ export const articles: Article[] = [
   {
     slug: "how-to-find-your-birth-nakshatra",
     category: "nakshatra",
-    title: { en: "How to find your birth Nakshatra", mr: "तुमचे जन्मनक्षत्र कसे शोधावे" },
+    title: { en: "How to find your birth Nakshatra", mr: "तुमचे जन्मनक्षत्र कसे शोधायचे?" },
     description: {
       en: "What you need (date and time of birth), how the calculation works, why the birth time matters, and what to do near a Nakshatra boundary.",
-      mr: "काय लागते (जन्मतारीख व वेळ), गणना कशी होते, जन्मवेळ का महत्त्वाची, आणि नक्षत्र बदलाच्या वेळेजवळ काय करावे.",
+      mr: "त्यासाठी काय लागते (जन्मतारीख आणि वेळ), गणना कशी होते, जन्मवेळ इतकी महत्त्वाची का, आणि जन्म नक्षत्र बदलण्याच्या वेळेजवळ असेल तर काय करायचे.",
     },
     published: "2026-11-29",
     author: "Shree Nature editorial team",
@@ -76,10 +76,10 @@ export const articles: Article[] = [
   {
     slug: "caring-for-a-young-sapling",
     category: "gardening",
-    title: { en: "Caring for a young sapling: the first year", mr: "लहान रोपाची काळजी: पहिले वर्ष" },
+    title: { en: "Caring for a young sapling: the first year", mr: "छोट्या रोपाची काळजी: पहिले वर्ष" },
     description: {
       en: "Practical, tree-agnostic basics for the first twelve months — where to place the pot, watering, when to transplant, and what not to do.",
-      mr: "पहिल्या बारा महिन्यांसाठी व्यावहारिक मूलभूत गोष्टी — कुंडी कुठे ठेवावी, पाणी, केव्हा पुनर्लागवड करावी आणि काय टाळावे.",
+      mr: "पहिल्या बारा महिन्यांतल्या महत्त्वाच्या गोष्टी — कुंडी कुठे ठेवायची, पाणी किती द्यायचे, रोप जमिनीत कधी लावायचे आणि काय टाळायचे.",
     },
     published: "2026-11-29",
     author: "Shree Nature editorial team",

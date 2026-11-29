@@ -14,7 +14,7 @@ export async function generateMetadata(): Promise<Metadata> {
     locale,
     path: "/faq",
     title: t("faqTitle"),
-    description: locale === "mr" ? "नक्षत्रे, नक्षत्र वृक्ष, गणक, किट, डिलिव्हरी आणि पेमेंट याबद्दलची उत्तरे." : "Answers about Nakshatras, Nakshatra trees, the calculator, the kit, delivery and payment.",
+    description: locale === "mr" ? "नक्षत्रे, नक्षत्र वृक्ष, नक्षत्र शोधक, किट, डिलिव्हरी आणि पेमेंट — तुमच्या नेहमीच्या प्रश्नांची उत्तरे." : "Answers about Nakshatras, Nakshatra trees, the calculator, the kit, delivery and payment.",
   });
 }
 
