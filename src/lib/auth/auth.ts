@@ -17,6 +17,7 @@ function createAuth() {
       // `npm run admin:create` (scripts/create-admin.ts).
       disableSignUp: true,
       minPasswordLength: 12,
+      maxPasswordLength: 128,
     },
     session: {
       expiresIn: 60 * 60 * 8, // 8 hours
@@ -25,7 +26,16 @@ function createAuth() {
     advanced: {
       useSecureCookies: process.env.NODE_ENV === "production",
     },
-    rateLimit: { enabled: true, window: 60, max: 10 },
+    // Only our own origin may call the auth endpoints (CSRF defence).
+    trustedOrigins: [new URL(env.BETTER_AUTH_URL).origin],
+    // First line of defence (per instance). The durable, cross-instance
+    // sign-in limit lives in src/app/api/auth/[...all]/route.ts.
+    rateLimit: {
+      enabled: true,
+      window: 60,
+      max: 10,
+      customRules: { "/sign-in/email": { window: 60, max: 5 } },
+    },
     databaseHooks: {
       user: {
         create: {

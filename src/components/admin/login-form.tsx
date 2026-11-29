@@ -15,7 +15,8 @@ export function LoginForm() {
 
   async function submit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    const form = new FormData(e.currentTarget);
+    const el = e.currentTarget;
+    const form = new FormData(el);
     setBusy(true);
     setError(null);
     const { error } = await authClient.signIn.email({
@@ -24,7 +25,9 @@ export function LoginForm() {
     });
     setBusy(false);
     if (error) {
-      setError(error.status === 429 ? "Too many attempts. Wait a minute and try again." : "Email or password is incorrect.");
+      const pw = el.elements.namedItem("password");
+      if (pw instanceof HTMLInputElement) pw.value = "";
+      setError(error.status === 429 ? "Too many sign-in attempts. Please wait 15 minutes and try again." : "Email or password is incorrect.");
       return;
     }
     router.replace("/admin");

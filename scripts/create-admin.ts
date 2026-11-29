@@ -17,9 +17,16 @@ import { PrismaClient } from "../src/generated/prisma/client";
 
 async function readPassword(): Promise<string> {
   if (process.env.ADMIN_PASSWORD) return process.env.ADMIN_PASSWORD;
-  const rl = createInterface({ input: process.stdin, output: process.stdout });
-  const pw = await rl.question("Password (min 12 chars): ");
+  const prompt = "Password (min 12 chars, hidden): ";
+  const rl = createInterface({ input: process.stdin, output: process.stdout, terminal: true });
+  // Don't echo the password (or shoulder-surfable asterisks) to the terminal.
+  const out = rl as unknown as { _writeToOutput?: (s: string) => void };
+  out._writeToOutput = (s: string) => {
+    if (s.startsWith(prompt) || s === "\r\n" || s === "\n") process.stdout.write(s.startsWith(prompt) ? prompt : s);
+  };
+  const pw = await rl.question(prompt);
   rl.close();
+  process.stdout.write("\n");
   return pw;
 }
 

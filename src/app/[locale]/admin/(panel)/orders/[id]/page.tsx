@@ -1,134 +1,195 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArrowLeft, Check, Mail, Phone } from "lucide-react";
 import { requireAdminPage } from "@/lib/auth/page-guard";
 import { getOrderDetail } from "@/lib/services/admin";
-import { allowedAdminTransitions } from "@/lib/orders/status";
+import { allowedAdminTransitions, type OrderStatus } from "@/lib/orders/status";
 import { formatInr } from "@/lib/pricing";
-import { Badge, Card } from "@/components/ui/primitives";
+import { Badge } from "@/components/ui/primitives";
 import { OrderActions } from "@/components/admin/order-actions";
-import { OrderStatusBadge, PaymentStatusBadge, dateTime } from "@/components/admin/ui";
+import { CopyButton } from "@/components/admin/client";
+import { InfoRow, OrderStatusBadge, Panel, PaymentStatusBadge, dateTime, kitCount, requestTime, timeAgo } from "@/components/admin/ui";
+import { cn } from "@/lib/utils";
+
+const FLOW: { status: OrderStatus; label: string }[] = [
+  { status: "PAID", label: "Paid" },
+  { status: "PROCESSING", label: "Packing" },
+  { status: "DISPATCHED", label: "Dispatched" },
+  { status: "DELIVERED", label: "Delivered" },
+];
+
+function Progress({ status }: { status: OrderStatus }) {
+  const index = FLOW.findIndex((f) => f.status === status);
+  if (index === -1) {
+    const ended = status === "CANCELLED" || status === "REFUNDED" || status === "PARTIALLY_REFUNDED";
+    return (
+      <p className={cn("rounded-xl px-4 py-2.5 text-sm", ended ? "bg-danger-50 text-danger" : "bg-cream-200 text-charcoal")}>
+        {ended ? "This order is closed — no further fulfilment." : "Waiting for the customer to complete payment. Nothing to ship yet."}
+      </p>
+    );
+  }
+  return (
+    <ol className="grid grid-cols-4 gap-2" aria-label="Fulfilment progress">
+      {FLOW.map((f, i) => {
+        const done = i < index;
+        const current = i === index;
+        return (
+          <li key={f.status} aria-current={current ? "step" : undefined} className="flex flex-col gap-1.5">
+            <span className={cn("h-1.5 rounded-full", i <= index ? "bg-forest" : "bg-cream-200")} />
+            <span className={cn("flex items-center gap-1 text-xs font-semibold sm:text-sm", current ? "text-forest" : done ? "text-charcoal/70" : "text-muted/70")}>
+              {done ? <Check className="size-3.5" aria-hidden /> : null}
+              {f.label}
+            </span>
+          </li>
+        );
+      })}
+    </ol>
+  );
+}
 
 export default async function AdminOrderDetail({ params }: PageProps<"/[locale]/admin/orders/[id]">) {
   await requireAdminPage();
   const { id } = await params;
   const order = await getOrderDetail(id);
   if (!order) notFound();
-  const kits = order.items.reduce((s, i) => s + i.quantity, 0);
+  const now = requestTime();
+  const kits = kitCount(order.items);
+  const address = [order.customerName, order.addressLine1, order.addressLine2, order.locality, `${order.city}, ${order.state} ${order.pinCode}`, "India", `Phone: +91 ${order.phone}`]
+    .filter(Boolean)
+    .join("\n");
 
   return (
-    <div className="space-y-6">
-      <Link href={`/admin/orders?mode=${order.mode}`} className="text-sm text-forest underline">← All orders</Link>
-      <div className="flex flex-wrap items-center gap-3">
-        <h1 className="text-3xl">{order.orderNumber}</h1>
-        <OrderStatusBadge status={order.status} />
-        <PaymentStatusBadge status={order.paymentStatus} />
-        <Badge tone="outline">{order.mode}</Badge>
+    <div className="space-y-5">
+      <Link href={`/admin/orders?mode=${order.mode}`} className="inline-flex items-center gap-1 text-sm font-semibold text-forest hover:underline">
+        <ArrowLeft className="size-4" aria-hidden /> All orders
+      </Link>
+
+      <div className="flex flex-wrap items-start justify-between gap-4">
+        <div>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <h1 className="text-[1.75rem] leading-tight">{order.orderNumber}</h1>
+            <OrderStatusBadge status={order.status} />
+            <PaymentStatusBadge status={order.paymentStatus} />
+            {order.mode === "TEST" ? <Badge tone="gold">Test</Badge> : <Badge tone="outline">Live</Badge>}
+          </div>
+          <p className="mt-1 text-sm text-muted">
+            Placed {dateTime.format(order.createdAt)} ({timeAgo(order.createdAt, now)}) · {kits} kit{kits === 1 ? "" : "s"} · {formatInr(order.totalPaise)}
+          </p>
+        </div>
+        <CopyButton value={order.orderNumber} label="Copy order no." />
       </div>
-      <p className="text-sm text-muted">Placed {dateTime.format(order.createdAt)} · updated {dateTime.format(order.updatedAt)} · language {order.locale}</p>
 
-      <div className="grid gap-6 lg:grid-cols-[1fr_22rem]">
-        <div className="space-y-6">
-          <Card className="p-5">
-            <h2 className="mb-3 text-lg">Items · {kits} kit(s)</h2>
-            <table className="w-full text-left text-sm">
-              <thead className="text-muted"><tr><th className="py-2">Tree / Nakshatra</th><th className="py-2">For</th><th className="py-2">Qty</th><th className="py-2 text-right">Line</th></tr></thead>
-              <tbody className="divide-y divide-line">
-                {order.items.map((i) => (
-                  <tr key={i.id}>
-                    <td className="py-2">
-                      <span className="font-semibold">{i.treeName}</span> <span className="text-muted" lang="mr">({i.treeNameMr})</span><br />
-                      {i.nakshatraName} #{i.nakshatraNumber} · <i>{i.botanicalName}</i><br />
-                      <span className="text-xs text-muted">{i.sku}</span>
-                    </td>
-                    <td className="py-2">{i.recipientName ?? <span className="text-muted">—</span>}</td>
-                    <td className="py-2">{i.quantity}</td>
-                    <td className="py-2 text-right">{formatInr(i.lineTotalPaise)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-            <dl className="mt-4 space-y-1 border-t border-line pt-3 text-sm">
-              <div className="flex justify-between"><dt>Subtotal</dt><dd>{formatInr(order.subtotalPaise)}</dd></div>
-              <div className="flex justify-between"><dt>Delivery</dt><dd>{formatInr(order.deliveryPaise)}</dd></div>
-              <div className="flex justify-between font-semibold"><dt>Total</dt><dd>{formatInr(order.totalPaise)}</dd></div>
-              {order.refundAmountPaise != null ? <div className="flex justify-between text-danger"><dt>Refunded ({order.refundReference})</dt><dd>{formatInr(order.refundAmountPaise)}</dd></div> : null}
-            </dl>
-          </Card>
+      <div className="rounded-2xl border border-line bg-white p-4"><Progress status={order.status} /></div>
 
-          <div className="grid gap-6 sm:grid-cols-2">
-            <Card className="p-5 text-sm">
-              <h2 className="mb-2 text-lg">Customer</h2>
-              <p className="font-semibold">{order.customerName}</p>
-              <p><a href={`mailto:${order.email}`} className="text-forest underline">{order.email}</a></p>
-              <p><a href={`tel:+91${order.phone}`} className="text-forest underline">+91 {order.phone}</a></p>
-              <p className="mt-2 text-muted">Terms accepted {dateTime.format(order.termsAcceptedAt)}</p>
-            </Card>
-            <Card className="p-5 text-sm">
-              <h2 className="mb-2 text-lg">Delivery address</h2>
-              <address className="not-italic">
+      <div className="grid gap-5 lg:grid-cols-[1fr_21rem]">
+        <div className="min-w-0 space-y-5">
+          <Panel title="Ship to" action={<CopyButton value={address} label="Copy address" />}>
+            <div className="grid gap-5 sm:grid-cols-2">
+              <address className="not-italic leading-relaxed">
+                <span className="font-semibold text-charcoal">{order.customerName}</span><br />
                 {order.addressLine1}<br />
                 {order.addressLine2 ? <>{order.addressLine2}<br /></> : null}
                 {order.locality}<br />
-                {order.city}, {order.state} {order.pinCode}<br />India
+                {order.city}, {order.state} <strong>{order.pinCode}</strong>
               </address>
-              {order.trackingNumber ? <p className="mt-2">Tracking: {order.courierName} · {order.trackingNumber}</p> : null}
-            </Card>
-          </div>
-
-          <Card className="p-5">
-            <h2 className="mb-3 text-lg">Payments</h2>
-            {order.payments.length === 0 ? <p className="text-sm text-muted">No payment records.</p> : (
-              <div className="overflow-x-auto">
-                <table className="w-full min-w-[36rem] text-left text-sm">
-                  <thead className="text-muted"><tr><th className="py-2">Gateway order</th><th className="py-2">Payment</th><th className="py-2">Amount</th><th className="py-2">Status</th><th className="py-2">Signature</th></tr></thead>
-                  <tbody className="divide-y divide-line">
-                    {order.payments.map((p) => (
-                      <tr key={p.id}>
-                        <td className="py-2 font-mono text-xs">{p.gatewayOrderId}</td>
-                        <td className="py-2 font-mono text-xs">{p.gatewayPaymentId ?? "—"}{p.method ? <span className="block font-sans text-muted">{p.method}</span> : null}</td>
-                        <td className="py-2">{formatInr(p.amountPaise)}</td>
-                        <td className="py-2"><PaymentStatusBadge status={p.status} />{p.errorDescription ? <span className="mt-1 block text-xs text-danger">{p.errorCode}: {p.errorDescription}</span> : null}</td>
-                        <td className="py-2">{p.signatureVerified ? "Verified" : "—"}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
+              <div className="space-y-2 text-sm">
+                <a href={`tel:+91${order.phone}`} className="flex items-center gap-2 text-forest hover:underline"><Phone className="size-4" aria-hidden /> +91 {order.phone}</a>
+                <a href={`mailto:${order.email}`} className="flex items-center gap-2 break-all text-forest hover:underline"><Mail className="size-4 shrink-0" aria-hidden /> {order.email}</a>
+                {order.trackingNumber ? (
+                  <p className="rounded-xl bg-sage-100 px-3 py-2 text-charcoal">
+                    {order.courierName} · <span className="font-mono">{order.trackingNumber}</span>
+                    {order.trackingUrl ? <> · <a href={order.trackingUrl} target="_blank" rel="noopener noreferrer" className="text-forest underline">Track</a></> : null}
+                  </p>
+                ) : <p className="text-muted">No tracking yet</p>}
               </div>
-            )}
-          </Card>
+            </div>
+          </Panel>
 
-          <Card className="p-5">
-            <h2 className="mb-3 text-lg">Activity</h2>
-            <ol className="space-y-3 text-sm">
-              {order.activities.map((a) => (
-                <li key={a.id} className="border-l-2 border-sage pl-3">
-                  <p><Badge tone="neutral" className="mr-2">{a.kind}</Badge>{a.message}</p>
-                  <p className="text-xs text-muted">{dateTime.format(a.createdAt)}{a.actorEmail ? ` · ${a.actorEmail}` : ""}</p>
+          <Panel title={`Kits to pack (${kits})`} bodyClassName="p-0">
+            <ul className="divide-y divide-line/70">
+              {order.items.map((i) => (
+                <li key={i.id} className="flex items-start gap-4 px-5 py-3.5">
+                  <span className="grid size-9 shrink-0 place-items-center rounded-full bg-sage-100 font-semibold text-forest tabular-nums">{i.quantity}×</span>
+                  <div className="min-w-0 flex-1">
+                    <p className="font-semibold text-charcoal">{i.treeName} <span className="font-normal text-muted" lang="mr">({i.treeNameMr})</span></p>
+                    <p className="text-sm text-muted">{i.nakshatraName} #{i.nakshatraNumber} · <i>{i.botanicalName}</i></p>
+                    {i.recipientName ? <p className="mt-0.5 text-sm">For <strong>{i.recipientName}</strong></p> : null}
+                    <p className="text-xs text-muted">{i.sku}</p>
+                  </div>
+                  <span className="text-sm tabular-nums">{formatInr(i.lineTotalPaise)}</span>
                 </li>
               ))}
-            </ol>
-          </Card>
+            </ul>
+            <dl className="space-y-1 border-t border-line px-5 py-3 text-sm">
+              <div className="flex justify-between"><dt className="text-muted">Subtotal</dt><dd className="tabular-nums">{formatInr(order.subtotalPaise)}</dd></div>
+              <div className="flex justify-between"><dt className="text-muted">Delivery</dt><dd className="tabular-nums">{formatInr(order.deliveryPaise)}</dd></div>
+              <div className="flex justify-between font-semibold"><dt>Total</dt><dd className="tabular-nums">{formatInr(order.totalPaise)}</dd></div>
+              {order.refundAmountPaise != null ? (
+                <div className="flex justify-between text-danger"><dt>Refunded ({order.refundReference})</dt><dd className="tabular-nums">−{formatInr(order.refundAmountPaise)}</dd></div>
+              ) : null}
+            </dl>
+          </Panel>
 
-          <Card className="p-5">
-            <h2 className="mb-3 text-lg">Email log</h2>
-            {order.emails.length === 0 ? <p className="text-sm text-muted">No emails attempted.</p> : (
-              <ul className="space-y-2 text-sm">
-                {order.emails.map((e) => (
-                  <li key={e.id} className="flex flex-wrap gap-2">
-                    <Badge tone={e.status === "SENT" ? "forest" : e.status === "FAILED" ? "danger" : "neutral"}>{e.status}</Badge>
-                    <span>{e.template}</span>
-                    <span className="text-muted">{dateTime.format(e.createdAt)}</span>
-                    {e.error ? <span className="w-full text-xs text-danger">{e.error}</span> : null}
+          <Panel title="History" bodyClassName="p-0">
+            {order.activities.length === 0 ? <p className="p-5 text-sm text-muted">No activity yet.</p> : (
+              <ol className="space-y-0 px-5 py-4">
+                {order.activities.map((a) => (
+                  <li key={a.id} className="relative border-l-2 border-sage-300 pb-4 pl-4 last:pb-0">
+                    <span className="absolute -left-[5px] top-1.5 size-2 rounded-full bg-sage" aria-hidden />
+                    <p className="text-sm"><span className="mr-2 text-xs font-semibold uppercase tracking-wide text-muted">{a.kind.replace("_", " ").toLowerCase()}</span>{a.message}</p>
+                    <p className="text-xs text-muted">{dateTime.format(a.createdAt)}{a.actorEmail ? ` · ${a.actorEmail}` : ""}</p>
                   </li>
                 ))}
-              </ul>
+              </ol>
             )}
-          </Card>
+          </Panel>
+
+          <div className="grid gap-5 xl:grid-cols-2">
+            <Panel title="Payments" bodyClassName="p-0">
+              {order.payments.length === 0 ? <p className="p-5 text-sm text-muted">No payment records.</p> : (
+                <ul className="divide-y divide-line/70">
+                  {order.payments.map((p) => (
+                    <li key={p.id} className="px-5 py-3">
+                      <dl>
+                        <InfoRow label="Status"><PaymentStatusBadge status={p.status} />{p.signatureVerified ? <span className="ml-2 text-xs text-forest">Signature verified</span> : null}</InfoRow>
+                        <InfoRow label="Amount">{formatInr(p.amountPaise)}{p.method ? ` · ${p.method}` : ""}</InfoRow>
+                        <InfoRow label="Payment ID"><span className="font-mono text-xs">{p.gatewayPaymentId ?? "—"}</span></InfoRow>
+                        <InfoRow label="Gateway order"><span className="font-mono text-xs">{p.gatewayOrderId}</span></InfoRow>
+                        {p.errorDescription ? <InfoRow label="Error"><span className="text-danger">{p.errorCode}: {p.errorDescription}</span></InfoRow> : null}
+                      </dl>
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </Panel>
+
+            <Panel title="Emails sent" bodyClassName="p-0">
+              {order.emails.length === 0 ? <p className="p-5 text-sm text-muted">No emails attempted.</p> : (
+                <ul className="divide-y divide-line/70 text-sm">
+                  {order.emails.map((e) => (
+                    <li key={e.id} className="px-5 py-2.5">
+                      <div className="flex items-center justify-between gap-2">
+                        <span className="font-mono text-xs">{e.template}</span>
+                        <Badge tone={e.status === "SENT" ? "forest" : e.status === "FAILED" ? "danger" : "neutral"}>{e.status}</Badge>
+                      </div>
+                      <p className="text-xs text-muted">{dateTime.format(e.createdAt)}</p>
+                      {e.error ? <p className="text-xs text-danger">{e.error}</p> : null}
+                    </li>
+                  ))}
+                </ul>
+              )}
+            </Panel>
+          </div>
+
+          <p className="text-xs text-muted">
+            Updated {dateTime.format(order.updatedAt)} · customer language {order.locale} · terms accepted {dateTime.format(order.termsAcceptedAt)}
+          </p>
         </div>
 
-        <aside>
+        <aside className="order-first lg:order-none">
           <OrderActions
             orderId={order.id}
+            status={order.status}
             allowed={allowedAdminTransitions(order.status)}
             totalPaise={order.totalPaise}
             tracking={{ courierName: order.courierName, trackingNumber: order.trackingNumber, trackingUrl: order.trackingUrl }}

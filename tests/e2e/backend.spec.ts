@@ -89,15 +89,14 @@ test.describe("backend journeys (test mode)", () => {
     await page.goto(`/admin/orders?q=${order.orderNumber}`);
     await page.getByRole("link", { name: order.orderNumber }).click();
 
-    await page.getByLabel("New status").selectOption("PROCESSING");
-    await page.getByRole("button", { name: "Update" }).click();
+    await page.getByRole("button", { name: "Start packing" }).click();
     await expect(page.getByText("PAID → PROCESSING")).toBeVisible();
 
     await page.getByLabel("Courier").fill("India Post");
     await page.getByLabel("Tracking number").fill("EE123456789IN");
     await page.getByRole("button", { name: "Save tracking" }).click();
-    await page.getByLabel("New status").selectOption("DISPATCHED");
-    await page.getByRole("button", { name: "Update" }).click();
+    await expect(page.getByText("Tracking set: India Post EE123456789IN")).toBeVisible();
+    await page.getByRole("button", { name: "Mark as dispatched" }).click();
     await expect(page.getByText("PROCESSING → DISPATCHED")).toBeVisible();
     // An email attempt is logged with the provider's real result (SENT, FAILED or SKIPPED).
     await expect(page.getByText(/order_dispatched/).first()).toBeVisible();

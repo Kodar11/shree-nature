@@ -10,20 +10,33 @@ import type { AdminSession } from "@/lib/auth/guard";
 export type ModeFilter = "TEST" | "LIVE";
 
 export async function getDashboardMetrics(mode: ModeFilter) {
-  const [byStatus, collected, total] = await Promise.all([
+  const [byStatus, collected, total, refunded] = await Promise.all([
     db().order.groupBy({ by: ["status"], where: { mode }, _count: { _all: true } }),
     db().payment.aggregate({ where: { mode, status: { in: ["CAPTURED", "PARTIALLY_REFUNDED"] } }, _sum: { amountPaise: true } }),
     db().order.count({ where: { mode } }),
+    db().order.aggregate({ where: { mode, refundAmountPaise: { not: null } }, _sum: { refundAmountPaise: true } }),
   ]);
   const counts = Object.fromEntries(ORDER_STATUSES.map((s) => [s, 0])) as Record<OrderStatus, number>;
   for (const row of byStatus) counts[row.status] = row._count._all;
-  const refunded = await db().order.aggregate({ where: { mode, refundAmountPaise: { not: null } }, _sum: { refundAmountPaise: true } });
   return {
     total,
     counts,
     collectedPaise: collected._sum.amountPaise ?? 0,
     refundedPaise: refunded._sum.refundAmountPaise ?? 0,
   };
+}
+
+/** Paid orders that still need packing or dispatching — oldest first, so nothing waits too long. */
+export async function listOrdersNeedingAction(mode: ModeFilter, take = 8) {
+  return db().order.findMany({
+    where: { mode, status: { in: ["PAID", "PROCESSING"] } },
+    orderBy: { createdAt: "asc" },
+    take,
+    select: {
+      id: true, orderNumber: true, customerName: true, city: true, pinCode: true, status: true, totalPaise: true, createdAt: true,
+      items: { select: { quantity: true } },
+    },
+  });
 }
 
 export const orderListQuery = z.object({
@@ -135,18 +148,22 @@ export const refundSchema = z.object({
 export async function recordRefund(orderId: string, input: z.infer<typeof refundSchema>, admin: AdminSession) {
   const order = await db().order.findUniqueOrThrow({ where: { id: orderId } });
   if (input.amountPaise > order.totalPaise) throw new Error("Refund cannot exceed the order total");
-  const target: OrderStatus = input.partial ? "PARTIALLY_REFUNDED" : "REFUNDED";
+  // The client's `partial` flag is advisory only: the server decides from the amount.
+  const target: OrderStatus = input.amountPaise < order.totalPaise ? "PARTIALLY_REFUNDED" : "REFUNDED";
   assertTransition(order.status, target, "admin");
-  await db().$transaction([
-    db().order.update({
-      where: { id: orderId },
+  await db().$transaction(async (tx) => {
+    // Optimistic concurrency: two admins recording the same refund at once
+    // must not both succeed.
+    const updated = await tx.order.updateMany({
+      where: { id: orderId, status: order.status },
       data: { status: target, paymentStatus: target, refundAmountPaise: input.amountPaise, refundReference: input.reference },
-    }),
-    db().payment.updateMany({ where: { orderId, status: { in: ["CAPTURED", "PARTIALLY_REFUNDED"] } }, data: { status: target } }),
-    db().orderActivity.create({
-      data: { orderId, kind: "REFUND", message: `Refund recorded: ${input.amountPaise} paise, ref ${input.reference} (${target})`, actorEmail: admin.email },
-    }),
-  ]);
+    });
+    if (updated.count !== 1) throw new Error("Order was modified by someone else — reload and try again");
+    await tx.payment.updateMany({ where: { orderId, status: { in: ["CAPTURED", "PARTIALLY_REFUNDED"] } }, data: { status: target } });
+    await tx.orderActivity.create({
+      data: { orderId, kind: "REFUND", message: `Refund recorded: ₹${(input.amountPaise / 100).toFixed(2)}, ref ${input.reference} (${target})`, actorEmail: admin.email },
+    });
+  });
   await sendOrderEmail(orderId, "refund_recorded");
 }
 
@@ -183,14 +200,45 @@ export async function exportOrdersCsv(query: OrderListQuery): Promise<string> {
 
 // ─────────────────────────────── Inquiries ───────────────────────────────
 
-export const inquiryStatusSchema = z.object({ status: z.enum(["OPEN", "IN_PROGRESS", "RESOLVED"]) });
+export const INQUIRY_STATUSES = ["OPEN", "IN_PROGRESS", "RESOLVED"] as const;
+export type InquiryStatusName = (typeof INQUIRY_STATUSES)[number];
+export const inquiryStatusSchema = z.object({ status: z.enum(INQUIRY_STATUSES) });
 
-export async function listInquiries(status?: "OPEN" | "IN_PROGRESS" | "RESOLVED") {
+export async function listInquiries(status?: InquiryStatusName, q?: string) {
+  const where: Prisma.ContactInquiryWhereInput = {};
+  if (status) where.status = status;
+  const term = q?.trim().slice(0, 100);
+  if (term) {
+    where.OR = [
+      { name: { contains: term, mode: "insensitive" } },
+      { email: { contains: term, mode: "insensitive" } },
+      { subject: { contains: term, mode: "insensitive" } },
+      { orderNumber: { contains: term, mode: "insensitive" } },
+      { phone: { contains: term } },
+    ];
+  }
   return db().contactInquiry.findMany({
-    where: status ? { status } : undefined,
+    where,
     orderBy: { createdAt: "desc" },
     take: 200,
     include: { _count: { select: { notes: true } } },
+  });
+}
+
+export async function getInquiryCounts(): Promise<Record<InquiryStatusName, number>> {
+  const rows = await db().contactInquiry.groupBy({ by: ["status"], _count: { _all: true } });
+  const counts = { OPEN: 0, IN_PROGRESS: 0, RESOLVED: 0 } as Record<InquiryStatusName, number>;
+  for (const r of rows) counts[r.status] = r._count._all;
+  return counts;
+}
+
+/** Unresolved inquiries, newest first (dashboard preview). */
+export async function listRecentOpenInquiries(take = 6) {
+  return db().contactInquiry.findMany({
+    where: { status: { in: ["OPEN", "IN_PROGRESS"] } },
+    orderBy: { createdAt: "desc" },
+    take,
+    select: { id: true, name: true, subject: true, message: true, status: true, createdAt: true, orderNumber: true },
   });
 }
 
