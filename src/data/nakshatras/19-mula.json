@@ -1,0 +1,76 @@
+{
+  "slug": "mula",
+  "number": 19,
+  "notionPageId": "420b127745aa817faf3ad05cd66dbc06",
+  "name": { "mr": "मूळ", "en": "Mula" },
+  "rashi": { "mr": "धनु", "en": "Dhanu (Sagittarius)" },
+  "deity": { "mr": "निऋती", "en": "Nirriti" },
+  "tree": {
+    "mr": "राळ / साल",
+    "en": "Sal tree",
+    "sanskrit": "शाल",
+    "botanicalName": "Shorea robusta",
+    "family": "Dipterocarpaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: देवबाभूळ · दाते: देवबाभूळ", "en": "Dev-babhul — book and Date table agree" },
+  "kshemkarTree": "रुई",
+  "dharyaushadhi": "रुई",
+  "bookPages": "५६–५७",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: राळ (साल) · दाते: राळ · वेबसाइट: राळ — सहमत", "en": "Book: Ral (Sal) · Date table: Ral · Website: Ral — all agree" },
+  "summary": {
+    "intro": { "mr": "मूळ हे एकोणिसावे नक्षत्र; 'मुळाशी/पायाशी'. रास धनु; देवता निऋती.", "en": "Mula is the nineteenth Nakshatra — 'the root'. Rashi: Dhanu; deity: Nirriti." },
+    "tree": { "mr": "राळ / साल (*Shorea robusta*). उंच, सरळ खोड आणि मोठी, चकचकीत पाने; खोडातून मिळणारी 'राळ'.", "en": "Sal (*Shorea robusta*). A tall, straight trunk and large glossy leaves; the trunk yields a resin ('ral')." },
+    "tradition": { "mr": "पुस्तकात राळ/साल मूळ नक्षत्रासाठी; सालई व देवबाभूळ यांचीही माहिती/छायाचित्रे.", "en": "The book names Sal for Mula, and also describes Salai and Dev-babhul." },
+    "ecology": { "mr": "मध्य व पूर्व भारतातील विशाल 'सालवनां'चा मुख्य वृक्ष. बिया अतिशय लवकर उगवणक्षमता गमावतात — ताज्या पेराव्या लागतात.", "en": "The dominant tree of the vast sal forests of central and eastern India. Its seeds lose viability very fast and must be sown fresh." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** मूळ — 'मुळ, पाया'.", "en": "**Name:** Mula — 'root, foundation'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** धनु · निऋती (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Dhanu · Nirriti (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वृश्चिक तारकासमूहाच्या शेपटीकडील λ व υ Scorpii सह तारे.", "en": "**In the sky:** stars including λ and υ Scorpii at the tail of Scorpius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** राळ, साल · **संस्कृत:** शाल · **हिंदी:** साल, सखुआ", "en": "**Marathi name:** Ral, Sal · **Sanskrit:** Shala · **Hindi:** Sal, Sakhua" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Shorea robusta* C.F.Gaertn. · Dipterocarpaceae", "en": "**Botanical name / family:** *Shorea robusta* C.F.Gaertn. · Dipterocarpaceae" },
+      { "mr": "**प्रकार:** उंच वृक्ष; उन्हाळ्याच्या सुरुवातीला अल्पकाळ पानगळ", "en": "**Type:** tall tree with a brief leaf-fall in early summer", "tag": "researching" },
+      { "mr": "**ओळख:** मोठी, अंडाकृती चकचकीत पाने; फिकट पिवळी लहान फुले; पंखयुक्त फळे.", "en": "**Identification:** large, ovate, glossy leaves; small pale yellow flowers; winged fruits." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ५६–५७): मूळ नक्षत्राच्या विभागात राळ/साल वृक्ष; **सालई** (*Boswellia serrata*) व **देवबाभूळ** (*Vachellia nilotica*) यांचीही माहिती/छायाचित्रे.", "en": "**Book entry** (original book, pp. 56–57): the Mula section covers Sal, and also **Salai** (*Boswellia serrata*) and **Dev-babhul** (*Vachellia nilotica*).", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत एकोणिसाव्या क्रमांकावर 'राळ' — एकमत.", "en": "**Website:** 'Ral' is listed nineteenth — consistent." },
+      { "mr": "'देवबाभूळ' हे स्थानिक नाव कोणत्या प्रजातीसाठी वापरले जाते हे मूळ पुस्तकात पडताळावे.", "en": "Which species the local name 'Dev-babhul' refers to should be checked in the original book.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**वितरण:** प्रामुख्याने मध्य व पूर्व भारत, हिमालयाची पायथा; कोकणात नैसर्गिकरीत्या आढळत नाही.", "en": "**Distribution:** mainly central and eastern India and the Himalayan foothills; not native to the Konkan.", "tag": "researching" },
+      { "mr": "**उंची:** ३०–३५ मीटरपर्यंत.", "en": "**Height:** up to 30–35 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळे:** उन्हाळा; फळे पावसाळ्यापूर्वी.", "en": "**Flowering / fruit:** summer; fruit before the monsoon.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**महत्त्वाचे:** साल कोकणातील जांभा दगडावर व अतिपावसात यशस्वी होईलच असे नाही — लहान प्रयोगाने सुरुवात करा.", "en": "**Important:** Sal may not succeed on Konkan laterite and very heavy rain — start with a small trial." },
+      { "mr": "**साल:** खोल, निचऱ्याची जमीन; पूर्ण सूर्यप्रकाश. बिया फार कमी काळ (सुमारे काही दिवस) जिवंत राहतात — गोळा केल्यावर लगेच पेरा.", "en": "**Sal:** deep, well-drained soil; full sun. Seeds stay viable only a few days — sow immediately after collection.", "tag": "researching" },
+      { "mr": "**सालई (पर्याय):** उबदार, कोरडे व चांगला निचरा असलेले ठिकाण (पुस्तिकेनुसार).", "en": "**Salai (alternative):** a warm, dry, well-drained site (per booklet)." },
+      { "mr": "**देवबाभूळ (पर्याय):** कोरडे हवामान सहन करतो (पुस्तिकेनुसार); काटेरी.", "en": "**Dev-babhul (alternative):** drought-tolerant (per booklet); thorny." },
+      { "mr": "**कुंडी:** तिन्ही वृक्ष कुंडीसाठी योग्य नाहीत.", "en": "**Pot:** none of the three suits a pot." },
+      { "mr": "**कीड-रोग:** सालावर खोड पोखरणाऱ्या अळीचा प्रादुर्भाव नोंदवला जातो.", "en": "**Pests:** heartwood borer infestations are recorded on Sal.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "सालाचे लाकूड टिकाऊ (पुस्तिकेनुसार); राळ धूपासाठी; पाने पत्रावळीसाठी.", "en": "Durable Sal timber (per booklet); resin for incense; leaves for leaf plates.", "tag": "researching" },
+      { "mr": "सालईपासून डिंक/राळ — पारंपरिक धूप (पुस्तिकेनुसार).", "en": "Gum-resin from Salai — traditional incense (per booklet).", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "सालवने अनेक वन्यजीवांचा अधिवास; आदिवासी उपजीविकेशी निगडित.", "en": "Sal forests are home to many wild species and tied to tribal livelihoods.", "tag": "researching" },
+      { "mr": "कोकणातील वनीकरणासाठी स्थानिक प्रजाती अधिक योग्य ठरू शकतात.", "en": "Local native species may be better choices for Konkan reforestation." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ५६–५७ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 56–57 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "सालई, देवबाभूळ व कोकण अनुकूलता सूचना", "en": "Salai, Dev-babhul and Konkan suitability notes" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/raal.html", "detail": { "mr": "राळ पान (२२ नोव्हेंबर २०२६)", "en": "Ral page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

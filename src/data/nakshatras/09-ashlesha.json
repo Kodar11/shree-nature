@@ -1,0 +1,81 @@
+{
+  "slug": "ashlesha",
+  "number": 9,
+  "notionPageId": "420b127745aa8110a13ce637a9d87bfe",
+  "name": { "mr": "आश्लेषा", "en": "Ashlesha" },
+  "rashi": { "mr": "कर्क", "en": "Karka (Cancer)" },
+  "deity": { "mr": "नाग", "en": "Naga" },
+  "tree": {
+    "mr": "नागचाफा / नागकेशर",
+    "en": "Ceylon ironwood, Cobra saffron",
+    "sanskrit": "नागकेशर",
+    "botanicalName": "Mesua ferrea",
+    "botanicalNote": { "mr": "कुळ, प्रकार व ओळख NParks वरून पडताळलेली. 'नागचाफा' नाव इतर वनस्पतींसाठीही वापरले जाते — रोप घेताना शास्त्रीय नाव तपासा.", "en": "Family, habit and identification verified against NParks. The name 'Nagchapha' is also used for other plants — check the botanical name when buying a sapling." },
+    "family": "Calophyllaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "alternativeTrees": { "mr": "उंडल / पुन्नाग — Calophyllum inophyllum (पुस्तक); उंडल-सुरंगी (दाते)", "en": "Undal / Punnag — *Calophyllum inophyllum* (book); Undal-Surangi (Date table)" },
+  "kshemkarTree": "पायरी",
+  "dharyaushadhi": "कडू पडवळ",
+  "bookPages": "३६–३७",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: नागकेशर किंवा नागचाफा = Mesua ferrea · दाते: नागचाफा · वेबसाइट: नागकेशर — सहमत (पुस्तक दोन्ही नावे एकाच वृक्षाची असल्याचे स्पष्ट करते).", "en": "Book: Nagkeshar or Nagchapha = Mesua ferrea · Date table: Nagchapha · Website: Nagkeshar — agree (the book clarifies both names refer to the same tree)." },
+  "summary": {
+    "intro": { "mr": "आश्लेषा हे नववे नक्षत्र; 'आलिंगन/वेटोळे'. रास कर्क; देवता नाग.", "en": "Ashlesha is the ninth Nakshatra — 'embrace / coil'. Rashi: Karka; deity: Naga." },
+    "tree": { "mr": "नागचाफा / नागकेशर (*Mesua ferrea*). पांढरी सुगंधी फुले, मध्यभागी असंख्य पिवळे पुंकेसर; कोवळी पालवी लाल.", "en": "Nagchapha / Nagkeshar (*Mesua ferrea*). Fragrant white flowers with a mass of yellow stamens; new leaves flush red." },
+    "tradition": { "mr": "पुस्तकात नागचाफा/नागकेशर आश्लेषेचा वृक्ष; कोकणातील पर्याय म्हणून उंडल दाखवला आहे.", "en": "The book names Nagchapha / Nagkeshar as the tree of Ashlesha, with Undal shown as an alternative for the Konkan." },
+    "ecology": { "mr": "अतिशय कठीण व जड लाकडामुळे 'Ironwood' नाव. हळू वाढणारा, दाट शंकूसारख्या छत्राचा सदाहरित वृक्ष.", "en": "Called 'ironwood' for its extremely hard, heavy timber. A slow-growing evergreen with a dense, conical crown." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** आश्लेषा — 'आलिंगन, वेटोळे'.", "en": "**Name:** Ashlesha — 'embrace, coil'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कर्क · नाग (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Karka · Naga (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वासुकी (Hydra) तारकासमूहाचे डोके — δ, ε, η, ρ, σ Hydrae.", "en": "**In the sky:** the head of Hydra — δ, ε, η, ρ, σ Hydrae.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नावे:** नागचाफा, नागकेशर · **संस्कृत:** नागकेशर", "en": "**Marathi names:** Nagchapha, Nagkeshar · **Sanskrit:** Nagakeshara" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Mesua ferrea* L. · Calophyllaceae (जुन्या वर्गीकरणात Clusiaceae)", "en": "**Botanical name / family:** *Mesua ferrea* L. · Calophyllaceae (formerly Clusiaceae)", "tag": "verified" },
+      { "mr": "**प्रकार:** सदाहरित वृक्ष; सुमारे ३० मीटरपर्यंत.", "en": "**Type:** evergreen tree, up to about 30 m.", "tag": "verified" },
+      { "mr": "**ओळख:** समोरासमोर, अरुंद लांबट पाने, खालून करडसर; कोवळी पालवी लाल; पांढरी फुले व असंख्य पिवळे पुंकेसर.", "en": "**Identification:** opposite, narrow, elongated leaves, greyish beneath; red new growth; white flowers with numerous yellow stamens.", "tag": "verified" },
+      { "mr": "**नावाची सूचना:** 'नागचाफा' नाव काही ठिकाणी इतर वनस्पतींसाठीही वापरले जाते — रोप घेताना शास्त्रीय नाव तपासा.", "en": "**Name caution:** 'Nagchapha' is used for other plants in some places — check the botanical name when buying.", "tag": "researching" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ३६–३७): नागचाफा/नागकेशर आश्लेषेचा वृक्ष; सुगंधी फुले व सदाहरित पाने; **उंडल** (*Calophyllum inophyllum*) पर्याय — कोकणातील स्थानिक पर्याय म्हणून पडताळणी आवश्यक.", "en": "**Book entry** (original book, pp. 36–37): Nagchapha / Nagkeshar is the tree of Ashlesha; fragrant flowers and evergreen leaves; **Undal** (*Calophyllum inophyllum*) as an alternative — its suitability as a Konkan substitute needs checking.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत नवव्या क्रमांकावर 'नागकेशर' — नाव वेगळे, प्रजाती बहुधा तीच.", "en": "**Website:** lists 'Nagkeshar' ninth — a different name, most likely the same species.", "tag": "researching" },
+      { "mr": "श्रीलंकेचा राष्ट्रीय वृक्ष.", "en": "The national tree of Sri Lanka.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**वितरण:** इंडो-मलायन प्रदेश; भारतात पूर्व हिमालय व पश्चिम घाटात सुमारे १५०० मीटर उंचीपर्यंत.", "en": "**Distribution:** Indo-Malayan region; in India, the eastern Himalaya and Western Ghats up to about 1,500 m.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** पश्चिम घाटातील सदाहरित जंगले; लागवडही होते.", "en": "**Maharashtra / Konkan:** evergreen forests of the Western Ghats; also cultivated.", "tag": "researching" },
+      { "mr": "**वाढ:** हळू वाढणारा.", "en": "**Growth:** slow.", "tag": "researching" },
+      { "mr": "**फुलोरा:** माहिती उपलब्ध नाही (स्थानिक नोंदी घ्याव्यात)", "en": "**Flowering:** no information available yet (local observations needed).", "tag": "unavailable" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** दमट उष्ण; लहानपणी अर्धसावली सहन करतो, मोठेपणी सूर्यप्रकाश.", "en": "**Climate / light:** warm and humid; tolerates partial shade when young, full sun when mature." },
+      { "mr": "**माती / पाणी:** सुपीक, ओलसर पण निचऱ्याची जमीन (पुस्तिकेनुसार); उन्हाळ्यात नियमित पाणी.", "en": "**Soil / water:** fertile, moist but well-drained soil (per booklet); water regularly in summer." },
+      { "mr": "**बिया:** ताज्या बिया पेराव्यात.", "en": "**Seeds:** sow fresh seed.", "tag": "researching" },
+      { "mr": "**कुंडी:** लहान वयात मोठ्या कुंडीत; कायमस्वरूपी जमिनीत.", "en": "**Pot:** a large pot when young; permanently in the ground." },
+      { "mr": "**उंडल (पर्याय):** किनारी, क्षारयुक्त वाऱ्याच्या परिस्थितीत चांगला वाढू शकतो (पुस्तिकेनुसार).", "en": "**Undal (alternative):** can grow well in coastal, salt-laden wind conditions (per booklet)." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "सुगंधी फुले — शोभा व सुगंध.", "en": "Fragrant flowers — ornamental and aromatic." },
+      { "mr": "अतिशय कठीण लाकूड; बियांपासून तेल.", "en": "Very hard timber; oil from the seeds.", "tag": "researching" },
+      { "mr": "फुले/पुंकेसर यांचे पारंपरिक औषधी उल्लेख — वैद्यकीय सल्ला नाही.", "en": "Flowers and stamens appear in traditional medicine — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "पश्चिम घाटातील सदाहरित वनांचा स्थानिक वृक्ष; देवराई संवर्धनासाठी योग्य.", "en": "A native tree of Western Ghats evergreen forests; suitable for sacred-grove (devrai) conservation.", "tag": "researching" },
+      { "mr": "फुले मधमाशा व कीटकांना आकर्षित करतात.", "en": "Flowers attract bees and other insects.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ३६–३७ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 36–37 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "उंडल पर्याय", "en": "Undal alternative" } },
+    { "sourceId": "nparks-mesua", "url": "https://www.nparks.gov.sg/florafaunaweb/flora/3/0/3023", "detail": { "mr": "कुळ, सदाहरित, उंची, फुलांची ओळख (२२ नोव्हेंबर २०२६)", "en": "Family, evergreen habit, height, flower identification (22 Nov 2026)" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/nagkesar.html", "detail": { "mr": "नागकेशर पान", "en": "Nagkeshar page" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

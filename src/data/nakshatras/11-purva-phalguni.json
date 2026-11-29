@@ -1,0 +1,78 @@
+{
+  "slug": "purva-phalguni",
+  "number": 11,
+  "notionPageId": "420b127745aa819a9e3bfadb4a90d8e8",
+  "name": { "mr": "पूर्वाफाल्गुनी", "en": "Purva Phalguni" },
+  "rashi": { "mr": "सिंह", "en": "Simha (Leo)" },
+  "deity": { "mr": "भग", "en": "Bhaga" },
+  "tree": {
+    "mr": "पळस",
+    "en": "Flame of the forest",
+    "sanskrit": "पलाश, किंशुक",
+    "botanicalName": "Butea monosperma",
+    "family": "Fabaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "kshemkarTree": "बेल, निरगुडी",
+  "dharyaushadhi": "रिंगणी",
+  "bookPages": "४०–४१",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: पळस · दाते: पळस · वेबसाइट: पळस — सहमत", "en": "Book: Palas · Date table: Palas · Website: Palas — all agree" },
+  "summary": {
+    "intro": { "mr": "पूर्वाफाल्गुनी हे अकरावे नक्षत्र. रास सिंह; देवता भग.", "en": "Purva Phalguni is the eleventh Nakshatra. Rashi: Simha; deity: Bhaga." },
+    "tree": { "mr": "पळस (*Butea monosperma*). त्रिपर्णी पाने; पाने गळलेल्या फांद्यांवर केशरी-लाल पोपटासारखी फुले.", "en": "Palas (*Butea monosperma*). Three-part leaves; parrot-beak orange-red flowers on bare branches." },
+    "tradition": { "mr": "पुस्तकात पळस पूर्वाफाल्गुनीचा वृक्ष; 'जंगलाची ज्वाळा' असे वर्णन.", "en": "The book names Palas as the tree of Purva Phalguni, describing it as 'the flame of the forest'." },
+    "ecology": { "mr": "फुले मधुरसाने भरलेली असल्याने उन्हाळ्यात पक्ष्यांचे अन्नस्थान; लाख किडीचा यजमान वृक्ष. बी 'एकच' — म्हणून *monosperma*.", "en": "Nectar-rich flowers make it a summer feeding station for birds; host tree for the lac insect. One seed per pod — hence *monosperma*." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** पूर्वाफाल्गुनी — फाल्गुनी जोडीतील पहिले (पूर्व).", "en": "**Name:** Purva Phalguni — the first ('purva') of the Phalguni pair.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** सिंह · भग (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Simha · Bhaga (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** सिंह तारकासमूहातील δ व θ Leonis.", "en": "**In the sky:** δ and θ Leonis in Leo.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** पळस · **संस्कृत:** पलाश, किंशुक · **हिंदी:** टेसू, ढाक", "en": "**Marathi name:** Palas · **Sanskrit:** Palasha, Kimshuka · **Hindi:** Tesu, Dhak" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Butea monosperma* (Lam.) Taub. · Fabaceae", "en": "**Botanical name / family:** *Butea monosperma* (Lam.) Taub. · Fabaceae" },
+      { "mr": "**प्रकार:** मध्यम आकाराचा पानगळी वृक्ष; वाकडे-तिकडे खोड", "en": "**Type:** medium-sized deciduous tree with a crooked trunk" },
+      { "mr": "**ओळख:** तीन रुंद पर्णिकांचे पान; गडद केशरी फुले काळ्या मखमली देठांवर; चपट्या शेंगेत एकच बी.", "en": "**Identification:** leaves of three broad leaflets; deep orange flowers on black velvety stalks; a single seed in each flat pod." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ४०–४१): पळस पूर्वाफाल्गुनीचा वृक्ष; केशरी-लाल फुलांमुळे 'जंगलाची ज्वाळा'; कोरड्या पानझडी जंगलात आढळतो.", "en": "**Book entry** (original book, pp. 40–41): Palas is the tree of Purva Phalguni; called 'flame of the forest' for its orange-red flowers; found in dry deciduous forests.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत अकराव्या क्रमांकावर पळस — एकमत.", "en": "**Website:** Palas is listed eleventh — consistent." },
+      { "mr": "पळसाच्या फुलांपासून नैसर्गिक रंग — होळीच्या पारंपरिक रंगांशी संबंध.", "en": "Natural dye from Palas flowers — linked to the traditional colours of Holi.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व आग्नेय आशिया.", "en": "**Native range:** Indian subcontinent and South-East Asia.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र:** राज्यभरच्या पानगळी जंगलांत सामान्य.", "en": "**Maharashtra:** common in deciduous forests across the state.", "tag": "researching" },
+      { "mr": "**उंची:** १०–१५ मीटर.", "en": "**Height:** 10–15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा:** फेब्रुवारी–एप्रिल, पाने गळलेल्या अवस्थेत; शेंगा उन्हाळ्यात.", "en": "**Flowering:** February–April while leafless; pods in summer.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण, कोरडे ते मध्यम; पूर्ण सूर्यप्रकाश.", "en": "**Climate / light:** warm, dry to moderate; full sun." },
+      { "mr": "**माती / पाणी:** निचऱ्याची जमीन; स्थापन झाल्यावर कोरडे हवामान सहन करतो (पुस्तिकेनुसार).", "en": "**Soil / water:** well-drained soil; drought-tolerant once established (per booklet)." },
+      { "mr": "**बिया:** शेंगेतून बी काढून पेरणीपूर्वी सुमारे २४ तास पाण्यात भिजवा.", "en": "**Seeds:** remove seed from the pod and soak about 24 hours before sowing.", "tag": "researching" },
+      { "mr": "**कुंडी:** रोपवाटिकेत पिशवीत; कायमस्वरूपी जमिनीत.", "en": "**Pot:** nursery bag only; permanently in the ground." },
+      { "mr": "**वाढ:** मंद ते मध्यम.", "en": "**Growth:** slow to moderate.", "tag": "researching" },
+      { "mr": "**उपयुक्तता:** उद्यान, रस्त्याकडेचा हरितपट्टा व वनरोपण (पुस्तिकेनुसार).", "en": "**Good for:** parks, roadside green belts and reforestation (per booklet)." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "फुलांपासून नैसर्गिक रंग; पाने पत्रावळी-दोन्यांसाठी (पुस्तिकेनुसार).", "en": "Natural dye from flowers; leaves for leaf plates and bowls (per booklet)." },
+      { "mr": "लाख (lac) उत्पादनासाठी लाख किडीचा यजमान वृक्ष.", "en": "Host tree for the lac insect in lac production." },
+      { "mr": "पारंपरिक औषधी उल्लेख — बिया स्वतःहून सेवन करू नयेत.", "en": "Traditional medicinal mentions — do not consume the seeds on your own.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "उन्हाळ्याच्या सुरुवातीला सूर्यपक्षी, मैना, पोपट अशा अनेक पक्ष्यांना मधुरस.", "en": "In early summer its nectar feeds sunbirds, mynas, parakeets and many other birds.", "tag": "researching" },
+      { "mr": "शिंबावर्गीय; कोरड्या जमिनीच्या वनीकरणास उपयुक्त.", "en": "A legume; useful for afforesting dry land." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ४०–४१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 40–41 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/palash.html", "detail": { "mr": "पळस पान (२२ नोव्हेंबर २०२६)", "en": "Palas page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

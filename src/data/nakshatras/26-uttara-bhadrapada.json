@@ -1,0 +1,76 @@
+{
+  "slug": "uttara-bhadrapada",
+  "number": 26,
+  "notionPageId": "420b127745aa81e5b4e1d4c31a2dd5cb",
+  "name": { "mr": "उत्तराभाद्रपदा", "en": "Uttara Bhadrapada" },
+  "rashi": { "mr": "मीन", "en": "Meena (Pisces)" },
+  "deity": { "mr": "अहिर्बुध्न्य", "en": "Ahir Budhnya" },
+  "tree": {
+    "mr": "कडुलिंब",
+    "en": "Neem",
+    "sanskrit": "निंब",
+    "botanicalName": "Azadirachta indica",
+    "family": "Meliaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "आवळी",
+  "dharyaushadhi": "पिंपळ",
+  "bookPages": "७०–७१",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: कडुलिंब · दाते: कडुलिंब · वेबसाइट: कडुनिंब — सहमत", "en": "Book: Kadulimb · Date table: Kadulimb · Website: Kadunimb — all agree" },
+  "summary": {
+    "intro": { "mr": "उत्तराभाद्रपदा हे सव्विसावे नक्षत्र. रास मीन; देवता अहिर्बुध्न्य.", "en": "Uttara Bhadrapada is the twenty-sixth Nakshatra. Rashi: Meena; deity: Ahir Budhnya." },
+    "tree": { "mr": "कडुलिंब (*Azadirachta indica*). कडसे दातेरी पर्णिकांची संयुक्त पाने, कडू चव आणि लहान पांढऱ्या सुगंधी फुलांचे घोस.", "en": "Neem (*Azadirachta indica*). Compound leaves with toothed leaflets, a bitter taste and sprays of small fragrant white flowers." },
+    "tradition": { "mr": "पुस्तकात कडुलिंब उत्तराभाद्रपदेचा वृक्ष; पाने, बिया, तेल व पारंपरिक उपयोगांचा उल्लेख. गुढीपाडव्याला कडुलिंबाची पाने खाण्याची परंपरा.", "en": "The book names Neem as the tree of Uttara Bhadrapada and mentions its leaves, seeds, oil and traditional uses. Neem leaves are traditionally eaten at Gudi Padwa." },
+    "ecology": { "mr": "कोरड्या हवामानात तग धरणारा सावलीचा वृक्ष; बियांतील अझाडिरेक्टिनमुळे नैसर्गिक कीटकनाशक म्हणून शेतीत वापर.", "en": "A drought-hardy shade tree; azadirachtin in its seeds is used in farming as a natural pest control." }
+  },
+  "safety": { "mr": "कडुलिंबाचे तेल किंवा अर्क पिणे/औषध म्हणून वापरणे धोकादायक असू शकते — विशेषतः लहान मुलांसाठी. मुलांपासून दूर ठेवा; तज्ञांच्या सल्ल्याशिवाय औषधी वापर नको.", "en": "Drinking neem oil or extract, or using it as medicine, can be dangerous — especially for young children. Keep it away from children; no medicinal use without expert advice." },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** उत्तराभाद्रपदा — भाद्रपदा जोडीतील दुसरे.", "en": "**Name:** Uttara Bhadrapada — the second of the Bhadrapada pair.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मीन · अहिर्बुध्न्य (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Meena · Ahir Budhnya (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** γ Pegasi व α Andromedae.", "en": "**In the sky:** γ Pegasi and α Andromedae.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** कडुलिंब, कडुनिंब, निंब · **संस्कृत:** निंब", "en": "**Marathi name:** Kadulimb, Kadunimb, Nimb · **Sanskrit:** Nimba" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Azadirachta indica* A.Juss. · Meliaceae", "en": "**Botanical name / family:** *Azadirachta indica* A.Juss. · Meliaceae" },
+      { "mr": "**प्रकार:** सदाहरित वृक्ष (तीव्र दुष्काळात अंशतः पानगळ)", "en": "**Type:** evergreen tree (partly deciduous in severe drought)", "tag": "researching" },
+      { "mr": "**ओळख:** संयुक्त पाने, वाकड्या दातेरी पर्णिका; लहान पांढरी सुगंधी फुले; पिकल्यावर पिवळी लहान फळे (निंबोळ्या).", "en": "**Identification:** compound leaves with curved, toothed leaflets; small fragrant white flowers; small fruits (nimboli) that turn yellow when ripe." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ७०–७१): कडुलिंब उत्तराभाद्रपदेसाठी; पाने, बिया, तेल व पारंपरिक उपयोग.", "en": "**Book entry** (original book, pp. 70–71): Neem for Uttara Bhadrapada; leaves, seeds, oil and traditional uses.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत सव्विसाव्या क्रमांकावर 'कडुनिंब' — एकमत.", "en": "**Website:** 'Kadunimb' is listed twenty-sixth — consistent." },
+      { "mr": "गुढीपाडव्याला कडुलिंबाची पाने/फुले खाण्याची महाराष्ट्रीय परंपरा.", "en": "The Maharashtrian custom of eating neem leaves and flowers at Gudi Padwa.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व म्यानमार.", "en": "**Native range:** Indian subcontinent and Myanmar.", "tag": "researching" },
+      { "mr": "**उंची:** १५–२० मीटर.", "en": "**Height:** 15–20 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळे:** फुले मार्च–मे; फळे जून–ऑगस्ट.", "en": "**Flowering / fruit:** flowers March–May; fruit June–August.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण व कोरडे सहन करतो; पूर्ण सूर्यप्रकाश (पुस्तिकेनुसार).", "en": "**Climate / light:** tolerates heat and drought; full sun (per booklet)." },
+      { "mr": "**माती / निचरा:** चांगला निचरा आवश्यक (पुस्तिकेनुसार); पाणी साचणारी जमीन टाळा.", "en": "**Soil / drainage:** good drainage is essential (per booklet); avoid waterlogged ground." },
+      { "mr": "**पाणी:** रोप स्थिर होईपर्यंत; नंतर कमी (पुस्तिकेनुसार).", "en": "**Watering:** until established; little afterwards (per booklet)." },
+      { "mr": "**बिया:** बिया लवकर उगवणक्षमता गमावतात — पिकलेल्या निंबोळ्यांचा गर काढून काही आठवड्यांत पेराव्यात. उगवण साधारण १–३ आठवडे.", "en": "**Seeds:** lose viability fast — de-pulp ripe nimboli and sow within a few weeks. Germination about 1–3 weeks.", "tag": "researching" },
+      { "mr": "**कुंडी:** कायमस्वरूपी जमिनीत.", "en": "**Pot:** plant permanently in the ground." },
+      { "mr": "**कीड-रोग:** काही भागांत ढेकूण (tea mosquito bug) व खवले कीड आढळतात.", "en": "**Pests:** tea mosquito bug and scale insects in some areas.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "बियांपासून तेल; पाने व इतर भाग पारंपरिकरीत्या वापरले जातात (पुस्तिकेनुसार).", "en": "Oil from the seeds; leaves and other parts have traditional uses (per booklet).", "tag": "traditional" },
+      { "mr": "शेती: निंबोळी अर्क / निंब पेंड — काही कीटक व्यवस्थापनात उपयोग (पुस्तिकेनुसार).", "en": "Farming: neem-seed extract and neem cake are used in some pest management (per booklet)." }
+    ],
+    "ecology": [
+      { "mr": "बागेत सावली व जैवविविधता (पुस्तिकेनुसार); फुले मधमाशांना, फळे पक्ष्यांना.", "en": "Shade and biodiversity in gardens (per booklet); flowers feed bees and fruit feeds birds.", "tag": "researching" },
+      { "mr": "दुष्काळी भागातील वनीकरण व रस्त्यांकडेच्या लागवडीसाठी उपयुक्त.", "en": "Useful for afforestation in drought-prone areas and for roadside planting." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ७०–७१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 70–71 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "सुरक्षितता नोंद", "en": "Safety note" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/nimb.html", "detail": { "mr": "कडुनिंब पान (२२ नोव्हेंबर २०२६)", "en": "Kadunimb page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

@@ -1,0 +1,78 @@
+{
+  "slug": "chitra",
+  "number": 14,
+  "notionPageId": "420b127745aa819d902af4364473fedb",
+  "name": { "mr": "चित्रा", "en": "Chitra" },
+  "rashi": { "mr": "कन्या / तूळ", "en": "Kanya / Tula (Virgo / Libra)" },
+  "deity": { "mr": "त्वष्टा / विश्वकर्मा", "en": "Tvashtr / Vishvakarma" },
+  "tree": {
+    "mr": "बेल",
+    "en": "Bael, Wood apple",
+    "sanskrit": "बिल्व",
+    "botanicalName": "Aegle marmelos",
+    "family": "Rutaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: निरगुडी · दाते: निरगुडी", "en": "Nirgudi (*Vitex negundo*) — book and Date table agree" },
+  "kshemkarTree": "नागकेशर, बकुळ, केवडा",
+  "dharyaushadhi": "गेळफळ",
+  "bookPages": "४६–४७",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: बेल · दाते: बेल · वेबसाइट: बेल — सहमत", "en": "Book: Bel · Date table: Bel · Website: Bel — all agree" },
+  "summary": {
+    "intro": { "mr": "चित्रा हे चौदावे नक्षत्र; 'तेजस्वी'. रास कन्या/तूळ; देवता त्वष्टा/विश्वकर्मा.", "en": "Chitra is the fourteenth Nakshatra — 'the brilliant'. Rashi: Kanya/Tula; deity: Tvashtr / Vishvakarma." },
+    "tree": { "mr": "बेल (*Aegle marmelos*). तीन पर्णिकांची सुगंधी पाने, फांद्यांवर काटे आणि कठीण कवचाची गोल फळे.", "en": "Bael (*Aegle marmelos*). Aromatic three-part leaves, thorny branches and round, hard-shelled fruit." },
+    "tradition": { "mr": "पुस्तकात बेल चित्रेचा वृक्ष; निरगुडी पर्याय. बेलपत्र शिवपूजेत वापरले जाते.", "en": "The book names Bael as the tree of Chitra, with Nirgudi as an alternative. Bael leaves are offered in Shiva worship." },
+    "ecology": { "mr": "उष्ण व कोरड्या हवामानात तग धरणारा फळवृक्ष; लिंबूवर्गीय कुळातील असल्याने काही फुलपाखरांच्या अळ्यांचे खाद्य.", "en": "A fruit tree that copes with hot, dry weather; as a citrus-family tree it feeds the caterpillars of some butterflies." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** चित्रा — 'तेजस्वी, सुंदर'.", "en": "**Name:** Chitra — 'brilliant, beautiful'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कन्या / तूळ · त्वष्टा / विश्वकर्मा (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Kanya / Tula · Tvashtr / Vishvakarma (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** कन्या तारकासमूहातील चित्रा तारा (Spica).", "en": "**In the sky:** the star Spica in Virgo.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** बेल · **संस्कृत:** बिल्व", "en": "**Marathi name:** Bel · **Sanskrit:** Bilva" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Aegle marmelos* (L.) Corrêa · Rutaceae", "en": "**Botanical name / family:** *Aegle marmelos* (L.) Corrêa · Rutaceae" },
+      { "mr": "**प्रकार:** मध्यम आकाराचा पानगळी वृक्ष", "en": "**Type:** medium-sized deciduous tree" },
+      { "mr": "**ओळख:** त्रिपर्णी, चुरगळल्यास सुगंध येणारी पाने; सरळ काटे; हिरवट-पांढरी सुगंधी फुले; कठीण कवचाचे गोल फळ, आत सुगंधी गर.", "en": "**Identification:** three-part leaves, aromatic when crushed; straight thorns; fragrant greenish-white flowers; a round, hard-shelled fruit with fragrant pulp." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ४६–४७): बेल चित्रेसाठी; फळे, पाने व धार्मिक-सांस्कृतिक महत्त्व; **निरगुडी** (*Vitex negundo*) पर्याय.", "en": "**Book entry** (original book, pp. 46–47): Bael for Chitra; fruit, leaves and religious-cultural importance; **Nirgudi** (*Vitex negundo*) as an alternative.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत चौदाव्या क्रमांकावर बेल — एकमत.", "en": "**Website:** Bael is listed fourteenth — consistent." },
+      { "mr": "बेलपत्र शिवपूजेत अर्पण करण्याची परंपरा.", "en": "The tradition of offering Bael leaves (belpatra) in Shiva worship.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व आग्नेय आशिया; कोरडी पानगळी जंगले.", "en": "**Native range:** Indian subcontinent and South-East Asia; dry deciduous forests.", "tag": "researching" },
+      { "mr": "**उंची:** ८–१५ मीटर.", "en": "**Height:** 8–15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळे:** फुले उन्हाळा-पावसाळ्याच्या सुरुवातीला; फळे पुढील वर्षी उन्हाळ्यात पिकतात.", "en": "**Flowering / fruit:** flowers in summer to early monsoon; fruit ripens the following summer.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण व तुलनेने कोरडे; पूर्ण सूर्यप्रकाश (पुस्तिकेनुसार).", "en": "**Climate / light:** hot and relatively dry; full sun (per booklet)." },
+      { "mr": "**माती / निचरा:** निचऱ्याची जमीन; पाणी साचू नये.", "en": "**Soil / drainage:** well-drained soil; no waterlogging." },
+      { "mr": "**बिया:** पिकलेल्या फळातून काढलेल्या ताज्या बिया धुवून पेराव्यात.", "en": "**Seeds:** wash and sow fresh seeds taken from ripe fruit.", "tag": "researching" },
+      { "mr": "**अभिवृद्धी:** बी, मुळांवरील फुटवे किंवा कलम (डोळा भरणे).", "en": "**Propagation:** seed, root suckers or budding.", "tag": "researching" },
+      { "mr": "**कुंडी:** लहानपणी कुंडीत; फळधारणेसाठी जमिनीत.", "en": "**Pot:** in a pot when young; in the ground for fruiting." },
+      { "mr": "**निरगुडी (पर्याय):** सूर्यप्रकाश, मध्यम पाणी; कुंपण/उद्यानासाठी उपयुक्त (पुस्तिकेनुसार); छाटकलमांनी सहज लागते.", "en": "**Nirgudi (alternative):** sun, moderate water; good for hedges and gardens (per booklet); roots easily from cuttings." },
+      { "mr": "**कीड-रोग:** माहिती उपलब्ध नाही", "en": "**Pests:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** पिकलेल्या फळाचा गर — सरबत, मुरंबा.", "en": "**Food:** pulp of ripe fruit — sherbet, murabba." },
+      { "mr": "**धार्मिक:** बेलपत्र.", "en": "**Religious:** belpatra (Bael leaves).", "tag": "traditional" },
+      { "mr": "**पारंपरिक औषधी:** फळ व पानांचे उल्लेख — वैद्यकीय सल्ला नाही.", "en": "**Traditional medicine:** fruit and leaves are mentioned — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "लिंबूवर्गीय (Rutaceae) वृक्ष असल्याने Lime Butterfly सारख्या फुलपाखरांची यजमान वनस्पती.", "en": "As a citrus-family (Rutaceae) tree, it hosts butterflies such as the Lime Butterfly.", "tag": "researching" },
+      { "mr": "फुले मधमाशा व कीटकांना.", "en": "Flowers feed bees and insects.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ४६–४७ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 46–47 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/bel.html", "detail": { "mr": "बेल पान (२२ नोव्हेंबर २०२६)", "en": "Bel page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

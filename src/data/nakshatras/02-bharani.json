@@ -1,0 +1,80 @@
+{
+  "slug": "bharani",
+  "number": 2,
+  "notionPageId": "420b127745aa81ba8638c3ef53ab7654",
+  "name": { "mr": "भरणी", "en": "Bharani" },
+  "rashi": { "mr": "मेष", "en": "Mesha (Aries)" },
+  "deity": { "mr": "यम", "en": "Yama" },
+  "tree": {
+    "mr": "आवळा",
+    "en": "Indian gooseberry, Amla",
+    "sanskrit": "आमलकी",
+    "botanicalName": "Phyllanthus emblica",
+    "botanicalNote": { "mr": "syn. Emblica officinalis", "en": "syn. Emblica officinalis" },
+    "family": "Phyllanthaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "kshemkarTree": "खैर",
+  "dharyaushadhi": "हदगा",
+  "bookPages": "२२–२३",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: आवळा · दाते: आवळी · वेबसाइट: आवळा — सहमत", "en": "Book: Avla · Date table: Avli · Website: Avla — all agree" },
+  "summary": {
+    "intro": { "mr": "भरणी हे दुसरे नक्षत्र. रास मेष; देवता यम.", "en": "Bharani is the second Nakshatra. Rashi: Mesha; deity: Yama." },
+    "tree": { "mr": "आवळा (*Phyllanthus emblica*). पिसांसारख्या दिसणाऱ्या बारीक पानांच्या फांद्या आणि फिकट हिरवी, सहा रेषांची गोल फळे.", "en": "Amla (*Phyllanthus emblica*). Feathery-looking branchlets of tiny leaves and pale green, round fruits marked with six faint lines." },
+    "tradition": { "mr": "पुस्तकात आवळा हा भरणीचा आराध्यवृक्ष; फळांचा आहार व आरोग्यपरंपरेत मोठा उल्लेख आहे.", "en": "The book names Amla as the tree of Bharani; its fruit features widely in Indian food and wellness traditions." },
+    "ecology": { "mr": "त्रिफळा मिश्रणातील तीन फळांपैकी एक. फळे व्हिटॅमिन C चा चांगला स्रोत मानली जातात; कोरड्या जमिनीतही तग धरणारे फळझाड.", "en": "One of the three fruits of the traditional Triphala blend. The fruit is considered a good source of vitamin C, and the tree tolerates dry land." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** भरणी — 'धारण करणारी' असा प्रचलित अर्थ.", "en": "**Name:** Bharani — commonly understood as 'the one who bears'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मेष · यम (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Mesha · Yama (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** प्रचलित ओळखीनुसार मेष तारकासमूहातील ३५, ३९ व ४१ Arietis.", "en": "**In the sky:** commonly identified with 35, 39 and 41 Arietis in Aries.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** आवळा · **संस्कृत:** आमलकी", "en": "**Marathi name:** Avla · **Sanskrit:** Amalaki" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Phyllanthus emblica* L. (syn. *Emblica officinalis* Gaertn.) · Phyllanthaceae", "en": "**Botanical name / family:** *Phyllanthus emblica* L. (syn. *Emblica officinalis* Gaertn.) · Phyllanthaceae" },
+      { "mr": "**प्रकार:** लहान ते मध्यम पानगळी वृक्ष", "en": "**Type:** small to medium deciduous tree" },
+      { "mr": "**ओळख:** लहान, दोन रांगांतील पानांमुळे फांदी संयुक्त पानासारखी दिसते; लहान हिरवट-पिवळी फुले; फिकट हिरवी, कठीण, सहा फिकट रेषांची गोल फळे.", "en": "**Identification:** small leaves in two rows make each twig look like a compound leaf; small greenish-yellow flowers; pale green, hard, round fruits with six faint lines." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने २२–२३): आवळा भरणीचा आराध्यवृक्ष; फळांचा आहार व पारंपरिक आरोग्यपरंपरेत उल्लेख.", "en": "**Book entry** (original book, pp. 22–23): Amla is the revered tree of Bharani; its fruit is mentioned in food and traditional wellness practices.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत दुसऱ्या क्रमांकावर आवळा — एकमत.", "en": "**Website:** Amla is listed second — consistent." },
+      { "mr": "काही भागांत कार्तिक महिन्यात आवळ्याखाली भोजनाची परंपरा.", "en": "In some regions there is a custom of sharing a meal under an Amla tree in the month of Kartik.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड ते दक्षिण-पूर्व आशिया; पानगळी जंगले.", "en": "**Native range:** Indian subcontinent to South-East Asia; deciduous forests.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र:** राज्यभर जंगलात व लागवडीत आढळतो.", "en": "**Maharashtra:** found across the state in forests and cultivation.", "tag": "researching" },
+      { "mr": "**उंची:** साधारण ८–१५ मीटर.", "en": "**Height:** roughly 8–15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळधारणा:** उन्हाळ्यात लहान फुले; फळे हिवाळ्यात (नोव्हेंबर–फेब्रुवारी) तयार.", "en": "**Flowering / fruiting:** small flowers in summer; fruit ready in winter (November–February).", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / सूर्यप्रकाश:** उष्ण; पूर्ण सूर्यप्रकाश आवश्यक.", "en": "**Climate / sunlight:** warm; needs full sun." },
+      { "mr": "**माती / निचरा:** हलकी ते मध्यम, निचऱ्याची जमीन; मुरमाड जमिनीतही वाढतो.", "en": "**Soil / drainage:** light to medium, well-drained soil; grows even in gravelly (murum) soil." },
+      { "mr": "**पाणी:** पहिली २–३ वर्षे उन्हाळ्यात नियमित; नंतर कमी पाण्यात तग धरतो.", "en": "**Watering:** regular summer watering for the first 2–3 years; tolerates little water afterwards." },
+      { "mr": "**बिया:** पिकलेली फळे उन्हात वाळवून बिया काढा; पेरणीपूर्वी १२–२४ तास पाण्यात भिजवा.", "en": "**Seeds:** sun-dry ripe fruit to extract seeds; soak 12–24 hours before sowing.", "tag": "researching" },
+      { "mr": "**अभिवृद्धी:** फळांच्या दर्जासाठी **कलमी (डोळा भरलेली) रोपे** श्रेयस्कर — बीजरोपांची फळे लहान व गुणधर्म बदलू शकतात.", "en": "**Propagation:** **budded / grafted plants** are preferred for fruit quality — seedlings may bear smaller, variable fruit." },
+      { "mr": "**कुंडी की जमीन:** मोठ्या कुंडीत काही वर्षे वाढू शकतो; चांगल्या फळधारणेसाठी जमिनीत लावा.", "en": "**Pot or ground:** can grow in a large pot for a few years; plant in the ground for good fruiting." },
+      { "mr": "**कीड-रोग:** खोड पोखरणारी अळी, फळकूज.", "en": "**Pests / diseases:** stem borer, fruit rot.", "tag": "researching" },
+      { "mr": "**छाटणी:** सुरुवातीला आकार देण्यासाठी हलकी छाटणी.", "en": "**Pruning:** light formative pruning in the early years." }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** लोणचे, मुरंबा, सरबत, सुपारी, चूर्ण.", "en": "**Food:** pickle, murabba (preserve), sherbet, mouth-freshener, powder." },
+      { "mr": "**पारंपरिक:** त्रिफळेतील घटक (आवळा, बेहडा, हिरडा).", "en": "**Traditional:** an ingredient of Triphala (Amla, Behda, Hirda).", "tag": "traditional" },
+      { "mr": "**सावधानता:** पूरक/औषधी सेवनापूर्वी आरोग्यतज्ज्ञांचा सल्ला घ्या (पुस्तिकेतील सूचना).", "en": "**Caution:** consult a qualified health professional before using it as a supplement or medicine (booklet guidance)." }
+    ],
+    "ecology": [
+      { "mr": "कोरड्या, निकृष्ट जमिनीच्या वनीकरणासाठी उपयुक्त.", "en": "Useful for afforestation of dry, degraded land." },
+      { "mr": "फुले लहान कीटकांना, फळे काही पक्षी-प्राण्यांना अन्न.", "en": "Flowers feed small insects; fruit feeds some birds and animals.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने २२–२३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 22–23 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "Botanical Name, उपयोग", "en": "Botanical name, uses" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/amla.html", "detail": { "mr": "आवळा पान (२२ नोव्हेंबर २०२६)", "en": "Amla page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

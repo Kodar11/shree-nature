@@ -1,36 +1,57 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shree Nature
 
-## Getting Started
+Website and order system for **Shree Nature**: discover the tree traditionally connected to your birth Nakshatra, learn about it, and order a Complete Nakshatra Tree Kit — for yourself or the whole family. English and Marathi.
 
-First, run the development server:
+> **Demo mode is on by default:** sample product images, a placeholder price and Razorpay **test** payments. No real order is fulfilled.
+
+## Quick start
+
+Requires Node.js 20.9+ (developed on 24).
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install            # also generates the Prisma client
+cp .env.example .env   # fill in what you have — see below
+npm run dev            # http://localhost:3000  (Marathi: /mr)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The public site (home, calculator, 27 tree pages, product, family builder, cart, journal, policies) runs **without any credentials**. These need configuration:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Feature | Needs |
+|---|---|
+| Placing orders, order status, contact form, admin | `DATABASE_URL`, `DIRECT_URL` (Supabase, Mumbai) + `npm run db:migrate` |
+| Admin login | `BETTER_AUTH_SECRET`, `BETTER_AUTH_URL`, `ADMIN_EMAILS`, then `npm run admin:create -- you@example.com "Name"` |
+| Payments | `NEXT_PUBLIC_RAZORPAY_KEY_ID` (`rzp_test_…`), `RAZORPAY_KEY_SECRET`, `RAZORPAY_WEBHOOK_SECRET` |
+| Emails | `RESEND_API_KEY`, `EMAIL_FROM` (verified domain) — otherwise attempts are logged as SKIPPED |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Without them the affected API returns `503 service_not_configured` (never a fake success).
 
-## Learn More
+## Scripts
 
-To learn more about Next.js, take a look at the following resources:
+| Command | |
+|---|---|
+| `npm run dev` / `build` / `start` | Next.js |
+| `npm run typecheck`, `npm run lint` | TypeScript, ESLint |
+| `npm test` | Vitest unit tests (calculator, pricing, state machine, signatures, webhook idempotency) |
+| `npm run test:e2e` | Playwright on desktop + mobile. Backend journeys: `E2E_BACKEND=1 E2E_ADMIN_EMAIL=… E2E_ADMIN_PASSWORD=… npm run test:e2e` |
+| `npm run db:migrate` | Apply migrations (Supabase direct URL) |
+| `npm run admin:create -- <email> "<name>"` | Create an admin or reset their password |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Editing content
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+| What | Where |
+|---|---|
+| Kit name, price, images, contents | `src/data/products.ts` |
+| A Nakshatra / tree | `src/data/nakshatras/NN-slug.json` (schema-validated; source: Notion) |
+| Tree photo | `public/images/trees/<slug>.jpg` + `image` in its JSON |
+| Journal article | `src/content/journal/index.ts` + `src/content/journal/{en,mr}/<slug>.mdx` |
+| FAQ / policies | `src/content/faq.ts`, `src/content/policies.ts` |
+| UI text | `src/messages/en.json`, `src/messages/mr.json` |
 
-## Deploy on Vercel
+## Docs
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [`CLAUDE.md`](CLAUDE.md) — project memory & rules
+- [`docs/architecture.md`](docs/architecture.md) · [`docs/website-sitemap.md`](docs/website-sitemap.md) · [`docs/data-model.md`](docs/data-model.md)
+- [`docs/payment-flow.md`](docs/payment-flow.md) · [`docs/calculator.md`](docs/calculator.md)
+- [`docs/content-inventory.md`](docs/content-inventory.md) — Notion export status & missing content
+- [`docs/deployment-checklist.md`](docs/deployment-checklist.md) — demo deploy, owner inputs, go-live switch
+- [`docs/implementation-plan.md`](docs/implementation-plan.md)

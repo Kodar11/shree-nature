@@ -1,0 +1,78 @@
+{
+  "slug": "rohini",
+  "number": 4,
+  "notionPageId": "420b127745aa81bbb6c5f65c592df2e4",
+  "name": { "mr": "रोहिणी", "en": "Rohini" },
+  "rashi": { "mr": "वृषभ", "en": "Vrishabha (Taurus)" },
+  "deity": { "mr": "ब्रह्मा / प्रजापती", "en": "Brahma / Prajapati" },
+  "tree": {
+    "mr": "जांभूळ",
+    "en": "Java plum, Jamun",
+    "sanskrit": "जंबू",
+    "botanicalName": "Syzygium cumini",
+    "family": "Myrtaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "वेळू",
+  "dharyaushadhi": "आघाडा",
+  "bookPages": "२६–२७",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: जांभूळ · दाते: जांभळी · वेबसाइट: जांभूळ — सहमत", "en": "Book: Jambhul · Date table: Jambhli · Website: Jambhul — all agree" },
+  "summary": {
+    "intro": { "mr": "रोहिणी हे चौथे नक्षत्र. रास वृषभ; देवता ब्रह्मा / प्रजापती.", "en": "Rohini is the fourth Nakshatra. Rashi: Vrishabha; deity: Brahma / Prajapati." },
+    "tree": { "mr": "जांभूळ (*Syzygium cumini*). चकचकीत समोरासमोर पाने आणि पावसाळ्याच्या सुरुवातीला येणारी गडद जांभळी फळे.", "en": "Jamun (*Syzygium cumini*). Glossy opposite leaves and deep purple fruit that ripens at the start of the monsoon." },
+    "tradition": { "mr": "पुस्तकात जांभूळ हा रोहिणीचा आराध्यवृक्ष; दाट सावली व खाद्य फळे देणारा वृक्ष म्हणून वर्णन.", "en": "The book names Jamun as the tree of Rohini, describing it as a tree of dense shade and edible fruit." },
+    "ecology": { "mr": "फळे माणसे, पक्षी व वटवाघळांसाठी अन्न. बिया लवकर उगवण्याची क्षमता गमावतात, म्हणून ताज्या बिया पेरणे महत्त्वाचे.", "en": "Its fruit feeds people, birds and bats. Seeds lose viability quickly, so sowing them fresh matters." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** रोहिणी — 'लालसर / वाढणारी' असा प्रचलित अर्थ.", "en": "**Name:** Rohini — commonly understood as 'reddish' or 'the one who grows'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** वृषभ · ब्रह्मा / प्रजापती (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Vrishabha · Brahma / Prajapati (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वृषभ तारकासमूहातील रोहिणी तारा (Aldebaran).", "en": "**In the sky:** the star Aldebaran in Taurus.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** जांभूळ · **संस्कृत:** जंबू", "en": "**Marathi name:** Jambhul · **Sanskrit:** Jambu" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Syzygium cumini* (L.) Skeels · Myrtaceae", "en": "**Botanical name / family:** *Syzygium cumini* (L.) Skeels · Myrtaceae" },
+      { "mr": "**प्रकार:** मोठा सदाहरित वृक्ष", "en": "**Type:** large evergreen tree" },
+      { "mr": "**ओळख:** समोरासमोर, चकचकीत, चुरगळल्यास सुगंध येणारी पाने; लहान पांढरट सुगंधी फुले; गडद जांभळी, लंबगोल रसाळ फळे.", "en": "**Identification:** opposite, glossy leaves that smell aromatic when crushed; small whitish fragrant flowers; deep purple, oval, juicy fruit." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने २६–२७): जांभूळ रोहिणीचा आराध्यवृक्ष; सदाहरित ते अर्धसदाहरित, दाट सावली व खाद्य फळे.", "en": "**Book entry** (original book, pp. 26–27): Jamun is the revered tree of Rohini; evergreen to semi-evergreen, with dense shade and edible fruit.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत चौथ्या क्रमांकावर जांभूळ — एकमत.", "en": "**Website:** Jamun is listed fourth — consistent." },
+      { "mr": "'जंबुद्वीप' या प्राचीन नावाचा जांभळाशी संबंध सांगितला जातो.", "en": "The ancient name 'Jambudvipa' is often said to be connected with the Jamun tree.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड ते दक्षिण-पूर्व आशिया.", "en": "**Native range:** Indian subcontinent to South-East Asia.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** पश्चिम घाट व कोकणात नैसर्गिकरीत्या व लागवडीत सामान्य.", "en": "**Maharashtra / Konkan:** common in the wild and in cultivation in the Western Ghats and Konkan.", "tag": "researching" },
+      { "mr": "**उंची:** २०–३० मीटरपर्यंत.", "en": "**Height:** up to 20–30 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळधारणा:** फुले मार्च–एप्रिल; फळे जून–जुलै.", "en": "**Flowering / fruiting:** flowers March–April; fruit June–July.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / सूर्यप्रकाश:** उष्ण-दमट; पूर्ण सूर्यप्रकाश.", "en": "**Climate / sunlight:** warm and humid; full sun." },
+      { "mr": "**माती / निचरा:** खोल, सुपीक, ओलावा धरणारी पण निचऱ्याची जमीन; पाणथळ भागही सहन करतो.", "en": "**Soil / drainage:** deep, fertile, moisture-retentive but well-drained soil; tolerates wet ground." },
+      { "mr": "**पाणी:** रोप स्थिर होईपर्यंत नियमित; उन्हाळ्यात आधार पाणी.", "en": "**Watering:** regular until established; supplementary watering in summer." },
+      { "mr": "**बिया:** पिकलेल्या फळातून गर काढून **ताज्या बिया लगेच पेरा** — बिया साठवणुकीत लवकर निकामी होतात. उगवण साधारण २–४ आठवडे.", "en": "**Seeds:** remove the pulp and **sow fresh seeds immediately** — they lose viability quickly in storage. Germination takes about 2–4 weeks.", "tag": "researching" },
+      { "mr": "**अभिवृद्धी:** बी किंवा मोठ्या फळांच्या जातींसाठी कलम.", "en": "**Propagation:** from seed, or grafting for large-fruited varieties." },
+      { "mr": "**कुंडी की जमीन:** मोठा वृक्ष — जमिनीतच; कुंडी फक्त रोपवाटिका अवस्थेत.", "en": "**Pot or ground:** a large tree — plant in the ground; pots only at the nursery stage." },
+      { "mr": "**कीड-रोग:** फळमाशी, पाने खाणाऱ्या अळ्या.", "en": "**Pests:** fruit fly, leaf-eating caterpillars.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** ताजी फळे, सरबत, जॅम.", "en": "**Food:** fresh fruit, sherbet, jam." },
+      { "mr": "**पारंपरिक:** बिया व सालीचे पारंपरिक औषधी उल्लेख — वैद्यकीय सल्ल्याशिवाय वापरू नये.", "en": "**Traditional:** seeds and bark are mentioned in traditional medicine — do not use without medical advice.", "tag": "traditional" },
+      { "mr": "लाकूड टिकाऊ; पाण्याशी संबंधित कामांसाठी पारंपरिक वापर.", "en": "Durable timber, traditionally used for water-related work.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "फुले मधमाश्यांना; फळे पक्षी, वटवाघळे व माकडांना.", "en": "Flowers feed bees; fruit feeds birds, bats and monkeys.", "tag": "researching" },
+      { "mr": "सदाहरित सावली; शाळा, उद्याने, रस्त्यांकडील लागवडीस योग्य (फळांच्या डागांचा विचार करावा).", "en": "Evergreen shade; suits schools, parks and roadsides (mind the fruit stains)." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने २६–२७ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 26–27 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "Botanical Name, लागवड नोंदी", "en": "Botanical name, cultivation notes" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/jamun.html", "detail": { "mr": "जांभूळ पान (२२ नोव्हेंबर २०२६)", "en": "Jamun page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

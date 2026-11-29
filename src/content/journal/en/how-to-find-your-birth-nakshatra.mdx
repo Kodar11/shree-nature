@@ -1,0 +1,27 @@
+Your birth Nakshatra is simply **where the Moon was in the sky when you were born**, measured against the fixed stars. Finding it needs only two things: your **date of birth** and, ideally, your **time of birth**.
+
+## What the calculation does
+
+1. **Convert your birth time to universal time.** Within India everyone uses Indian Standard Time (UTC + 5:30, with no daylight saving), so the town you were born in doesn't change the result.
+2. **Find the Moon's position.** An astronomical model gives the Moon's longitude along the ecliptic — the Sun's apparent path, which the Moon stays close to. We use *Astronomy Engine*, an open-source library whose Moon positions are accurate to well under an arcminute.
+3. **Switch to the sidereal (star-fixed) zodiac.** Because Earth's axis slowly wobbles, the seasonal zodiac drifts against the stars by about 50 arcseconds a year. Indian Panchangs correct for this with an *ayanāṁśa*; we use the **Lahiri (Chitrapaksha)** ayanamsa, the official standard of the Indian Astronomical Ephemeris and the one most Panchangs follow.
+4. **Divide the circle by 27.** Each Nakshatra is an equal slice of 13° 20′, starting from Ashwini at 0°. Each slice is split again into four *padas* of 3° 20′.
+
+We compared our results with an independent, widely used Panchang. The moments at which the Moon moves from one Nakshatra to the next matched to within a minute.
+
+## Why the birth time matters
+
+The Moon moves about **half a degree every hour**, so it spends roughly a day in each Nakshatra. On most dates that means the Nakshatra changes at some point during the day.
+
+- **If you know your birth time,** we can tell you your Nakshatra and pada.
+- **If you don't,** we check the whole of your birth date. If the Moon stayed in one Nakshatra all day, the answer is clear. If it moved, we show both Nakshatras with the hours each one covered — so a family member who remembers "early morning" or "after lunch" can help you choose. We never pick one for you.
+
+## Close to a boundary
+
+If your birth time falls within about **15 minutes** of a change, we'll tell you. Birth times are often rounded, and different Panchangs can differ by a minute or two at the boundary, so it's worth confirming with a Panchang or a trusted astrologer in that case.
+
+## Your details stay private
+
+The whole calculation runs **inside your browser**. Your date, time and place of birth are not sent to us, not saved, and not used for analytics. If you then order a kit, we keep only the Nakshatra and tree you chose.
+
+[Find your Nakshatra tree now →](/discover)

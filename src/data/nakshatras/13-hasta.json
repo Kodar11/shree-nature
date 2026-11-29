@@ -1,0 +1,77 @@
+{
+  "slug": "hasta",
+  "number": 13,
+  "notionPageId": "420b127745aa815882eef7ad37e62bc8",
+  "name": { "mr": "हस्त", "en": "Hasta" },
+  "rashi": { "mr": "कन्या", "en": "Kanya (Virgo)" },
+  "deity": { "mr": "सविता", "en": "Savitr" },
+  "tree": {
+    "mr": "जाई",
+    "en": "Jasmine",
+    "botanicalName": "Jasminum sp.",
+    "botanicalNote": { "mr": "बहुधा J. grandiflorum — प्रजाती खात्री आवश्यक. पर्यायी रिठा: Sapindus trifoliatus (syn. S. laurifolius), Sapindaceae — POWO/eFlora वरून पडताळलेले; वेबसाइटचे S. mukorossi वेगळी प्रजाती.", "en": "Most likely J. grandiflorum — species to be confirmed. Alternative Ritha: Sapindus trifoliatus (syn. S. laurifolius), Sapindaceae — verified against POWO / eFlora; the website's S. mukorossi is a different species." },
+    "family": "Oleaceae",
+    "type": [{ "mr": "वेल / आरोही", "en": "Climber" }]
+  },
+  "alternativeTrees": { "mr": "रिठा (पुस्तक: तंत्रराज तंत्र); दाते: अंबष्ठ, रीठा", "en": "Ritha / soapnut (book: Tantraraja Tantra); Date table: Ambashtha, Ritha" },
+  "kshemkarTree": "नागकेशर, वेहेंकळ, पारिजात",
+  "dharyaushadhi": "जाई, जुई, चमेली",
+  "bookPages": "४४–४५",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: जाई (पंचांग) व रिठा (तंत्रराज तंत्र) · दाते: जाई · वेबसाइट: रिठा (Sapindus mukorossi). मुख्य = जाई (पुस्तक + दाते सहमत); रिठा हा पर्याय / दुसऱ्या ग्रंथातील वृक्ष.", "en": "Book: Jai (Panchang) and Ritha (Tantraraja Tantra) · Date table: Jai · Website: Ritha (Sapindus mukorossi). Main = Jai (book and Date table agree); Ritha is an alternative from another text." },
+  "summary": {
+    "intro": { "mr": "हस्त हे तेरावे नक्षत्र; 'हात'. रास कन्या; देवता सविता.", "en": "Hasta is the thirteenth Nakshatra — 'the hand'. Rashi: Kanya; deity: Savitr." },
+    "tree": { "mr": "**जाई** (सुगंधी पांढऱ्या फुलांची वेल) — मुख्य; पर्याय **रिठा** (*Sapindus trifoliatus* — सॅपोनिनयुक्त फळांचा मोठा वृक्ष).", "en": "**Jai / jasmine** (a climber with fragrant white flowers) is the main plant; the alternative is **Ritha** (*Sapindus trifoliatus* — a large tree with saponin-rich fruit)." },
+    "tradition": { "mr": "पुस्तकात हस्तासाठी दोन्ही वनस्पती; जाई सुगंधासाठी, रिठा पारंपरिक स्वच्छतेसाठी.", "en": "The book gives both plants for Hasta — jasmine for fragrance, Ritha for traditional washing." },
+    "ecology": { "mr": "रिठ्याच्या फळांतील सॅपोनिनमुळे पाण्यात फेस येतो — कपडे धुण्याचा नैसर्गिक साबण.", "en": "Saponins in Ritha fruit lather in water — a natural soap for washing." }
+  },
+  "safety": { "mr": "रिठा खाद्य नाही; फेस डोळ्यात गेल्यास आग होऊ शकते. मुलांपासून दूर ठेवा.", "en": "Ritha is not edible; its lather can sting the eyes. Keep away from children." },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** हस्त — 'हात'; पाच ताऱ्यांची आकृती हातासारखी मानली जाते.", "en": "**Name:** Hasta — 'hand'; its five stars are seen as the shape of a hand.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कन्या · सविता (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Kanya · Savitr (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** Corvus तारकासमूहातील प्रमुख तारे.", "en": "**In the sky:** the main stars of Corvus.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**जाई:** पुस्तिका: *Jasminum grandiflorum* / *J. sambac*. मराठीत 'जाई' सामान्यतः *J. grandiflorum* व 'मोगरा' *J. sambac* म्हणून ओळखले जातात — प्रजाती खात्री आवश्यक. Oleaceae · आरोही झुडूप / वेल · संयुक्त पाने, सुगंधी पांढरी फुले.", "en": "**Jai:** booklet: *Jasminum grandiflorum* / *J. sambac*. In Marathi 'Jai' usually means *J. grandiflorum* and 'Mogra' *J. sambac* — species to be confirmed. Oleaceae · climbing shrub / vine · compound leaves, fragrant white flowers.", "tag": "researching" },
+      { "mr": "**रिठा:** *Sapindus trifoliatus* L. (syn. *S. laurifolius* Vahl) · Sapindaceae · मोठा सदाहरित वृक्ष; संयुक्त पाने; गोलसर फळे (रिठे).", "en": "**Ritha:** *Sapindus trifoliatus* L. (syn. *S. laurifolius* Vahl) · Sapindaceae · large evergreen tree; compound leaves; roundish fruits (soapnuts).", "tag": "verified" },
+      { "mr": "वेबसाइट रिठ्यासाठी *S. mukorossi* देते — वेगळी प्रजाती.", "en": "The website gives *S. mukorossi* for Ritha — a different species.", "tag": "conflict" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ४४–४५): हस्ताच्या पानांवर जाई आणि रिठा दोन्ही; जाईची फुले व रिठ्याचे झाड छायाचित्रांत.", "en": "**Book entry** (original book, pp. 44–45): both Jai and Ritha appear on the Hasta pages, with photographs of jasmine flowers and the Ritha tree.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** 'रिठा — हस्त नक्षत्राचा अधिकृत नक्षत्र वृक्ष', *Sapindus mukorossi*. जाईचा उल्लेख नाही.", "en": "**Website:** 'Ritha — the official tree of Hasta', *Sapindus mukorossi*; jasmine is not mentioned.", "tag": "conflict" }
+    ],
+    "botanical": [
+      { "mr": "**रिठा — मूळ प्रदेश:** भारतीय उपखंड ते म्यानमार; हंगामी कोरड्या उष्णकटिबंधीय प्रदेशातील वृक्ष (POWO).", "en": "**Ritha — native range:** Indian subcontinent to Myanmar; a tree of the seasonally dry tropics (POWO).", "tag": "verified" },
+      { "mr": "**रिठा — अधिवास:** निमसदाहरित व आर्द्र पानगळी जंगले, मैदानी भागही.", "en": "**Ritha — habitat:** semi-evergreen and moist deciduous forests, also plains.", "tag": "verified" },
+      { "mr": "**रिठा — फुलोरा:** डिसेंबर–एप्रिल.", "en": "**Ritha — flowering:** December–April.", "tag": "verified" },
+      { "mr": "**जाई:** प्रजाती निश्चितीनंतर तपशील भरावा.", "en": "**Jai:** details to be added once the species is confirmed.", "tag": "unavailable" }
+    ],
+    "cultivation": [
+      { "mr": "**जाई:** सूर्यप्रकाश, निचऱ्याची जमीन, नियमित छाटणी (पुस्तिकेनुसार); आधार/मांडव द्यावा. छाटकलमे किंवा दाबकलमांनी अभिवृद्धी. मोठ्या कुंडीत वाढवता येते.", "en": "**Jai:** sun, well-drained soil and regular pruning (per booklet); give it a support or trellis. Propagate by cuttings or layering. Can be grown in a large pot.", "tag": "researching" },
+      { "mr": "**रिठा:** मोठे झाड होते — मोकळी जागा द्यावी; रोप खरेदीपूर्वी प्रजाती तपासावी (पुस्तिकेनुसार). बिया कठीण कवचाच्या; पेरणीपूर्वी भिजवणे उपयुक्त मानले जाते.", "en": "**Ritha:** grows into a large tree — give it open space; check the species before buying (per booklet). Seeds are hard-coated; soaking before sowing is considered helpful.", "tag": "researching" },
+      { "mr": "**कुंडी:** रिठा कुंडीसाठी योग्य नाही.", "en": "**Pot:** Ritha is not suitable for pots." },
+      { "mr": "**कीड-रोग:** माहिती उपलब्ध नाही", "en": "**Pests:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "**जाई:** माळा, पूजा, सुगंधी सजावट, बाग.", "en": "**Jai:** garlands, worship, fragrant decoration, gardens." },
+      { "mr": "**रिठा:** फळांच्या सालीतील सॅपोनिनमुळे कपडे व केस धुण्यासाठी वापर.", "en": "**Ritha:** saponins in the fruit rind are used to wash clothes and hair.", "tag": "verified" }
+    ],
+    "ecology": [
+      { "mr": "रिठ्याची फुले कीटकांना, सदाहरित छत्र सावलीसाठी.", "en": "Ritha flowers feed insects; its evergreen canopy gives shade.", "tag": "researching" },
+      { "mr": "जाईची सुगंधी फुले रात्रीसक्रिय कीटकांना आकर्षित करतात.", "en": "Jasmine's fragrant flowers attract night-active insects.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ४४–४५ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 44–45 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "powo", "detail": { "mr": "Sapindus trifoliatus स्वीकृत; मूळ प्रदेश", "en": "Sapindus trifoliatus accepted; native range" } },
+    { "sourceId": "eflora-sapindus", "url": "https://efloraofindia.com/efi/sapindus-laurifolius/", "detail": { "mr": "S. laurifolius समानार्थी", "en": "S. laurifolius as synonym" } },
+    { "sourceId": "kerala-sapindus", "url": "https://keralauniversity.ac.in/digital_garden/380.html", "detail": { "mr": "कुळ, फुलोरा, अधिवास", "en": "Family, flowering, habitat" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/ritha.html", "detail": { "mr": "रिठा पान (२२ नोव्हेंबर २०२६ रोजी तपासले)", "en": "Ritha page (checked 22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

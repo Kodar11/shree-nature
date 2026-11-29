@@ -1,0 +1,305 @@
+// Shree Nature — operational database (Supabase PostgreSQL, ap-south-1 Mumbai).
+//
+// Editorial content (Nakshatras, products, journal) lives in Git, NOT here.
+// Birth details (date/time/place) are never stored.
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ───────────────────────── Better Auth (admin only) ─────────────────────────
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false)
+  image         String?
+  createdAt     DateTime  @default(now())
+  updatedAt     DateTime  @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ───────────────────────────────── Orders ─────────────────────────────────
+
+enum OrderStatus {
+  NEW
+  AWAITING_PAYMENT
+  PAID
+  PROCESSING
+  DISPATCHED
+  DELIVERED
+  CANCELLED
+  REFUNDED
+  PARTIALLY_REFUNDED
+}
+
+enum PaymentStatus {
+  CREATED
+  AUTHORIZED
+  CAPTURED
+  FAILED
+  REFUNDED
+  PARTIALLY_REFUNDED
+}
+
+enum PaymentMode {
+  TEST
+  LIVE
+}
+
+model Order {
+  id            String        @id @default(cuid())
+  /// Human-friendly reference shown to customers, e.g. SN-26-7K3P9Q
+  orderNumber   String        @unique
+  /// Unguessable token for the customer-facing order status page (prevents IDOR).
+  publicToken   String        @unique
+  mode          PaymentMode
+  status        OrderStatus   @default(NEW)
+  /// Summary of the latest payment; Payment rows hold the full record.
+  paymentStatus PaymentStatus @default(CREATED)
+
+  customerName  String
+  email         String
+  phone         String
+  addressLine1  String
+  addressLine2  String?
+  locality      String
+  city          String
+  state         String
+  pinCode       String
+  country       String        @default("IN")
+
+  subtotalPaise Int
+  deliveryPaise Int           @default(0)
+  totalPaise    Int
+  currency      String        @default("INR")
+  locale        String        @default("en")
+
+  termsAcceptedAt DateTime
+
+  courierName      String?
+  trackingNumber   String?
+  trackingUrl      String?
+  refundReference  String?
+  refundAmountPaise Int?
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  items      OrderItem[]
+  payments   Payment[]
+  activities OrderActivity[]
+  emails     EmailLog[]
+
+  @@index([status, createdAt])
+  @@index([mode, createdAt])
+  @@index([email])
+  @@index([createdAt])
+}
+
+/// Snapshot of exactly what was purchased — independent of later Git edits.
+model OrderItem {
+  id              String  @id @default(cuid())
+  orderId         String
+  order           Order   @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId       String
+  sku             String
+  productName     String
+  nakshatraSlug   String
+  nakshatraNumber Int
+  nakshatraName   String
+  nakshatraNameMr String
+  treeName        String
+  treeNameMr      String
+  botanicalName   String?
+  /// Optional display name for the person this kit is for. No birth data.
+  recipientName   String?
+  quantity        Int
+  unitPricePaise  Int
+  lineTotalPaise  Int
+
+  @@index([orderId])
+}
+
+model Payment {
+  id                String        @id @default(cuid())
+  orderId           String
+  order             Order         @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  mode              PaymentMode
+  gatewayOrderId    String        @unique
+  gatewayPaymentId  String?       @unique
+  amountPaise       Int
+  currency          String        @default("INR")
+  status            PaymentStatus @default(CREATED)
+  signatureVerified Boolean       @default(false)
+  method            String?
+  errorCode         String?
+  errorDescription  String?
+  capturedAt        DateTime?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+
+  @@index([orderId])
+}
+
+/// Every Razorpay webhook delivery, keyed by its event id for idempotency.
+model WebhookEvent {
+  id               String   @id @default(cuid())
+  eventId          String   @unique
+  eventType        String
+  gatewayOrderId   String?
+  gatewayPaymentId String?
+  signatureValid   Boolean
+  processed        Boolean  @default(false)
+  processingNote   String?
+  receivedAt       DateTime @default(now())
+  processedAt      DateTime?
+
+  @@index([gatewayOrderId])
+}
+
+enum ActivityKind {
+  NOTE
+  STATUS_CHANGE
+  PAYMENT
+  EMAIL
+  TRACKING
+  REFUND
+}
+
+model OrderActivity {
+  id         String       @id @default(cuid())
+  orderId    String
+  order      Order        @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  kind       ActivityKind
+  message    String
+  actorEmail String?
+  createdAt  DateTime     @default(now())
+
+  @@index([orderId, createdAt])
+}
+
+// ──────────────────────────────── Inquiries ────────────────────────────────
+
+enum InquiryStatus {
+  OPEN
+  IN_PROGRESS
+  RESOLVED
+}
+
+model ContactInquiry {
+  id        String        @id @default(cuid())
+  name      String
+  email     String
+  phone     String?
+  subject   String?
+  orderNumber String?
+  message   String
+  status    InquiryStatus @default(OPEN)
+  locale    String        @default("en")
+  createdAt DateTime      @default(now())
+  updatedAt DateTime      @updatedAt
+  notes     InquiryNote[]
+  emails    EmailLog[]
+
+  @@index([status, createdAt])
+}
+
+model InquiryNote {
+  id         String         @id @default(cuid())
+  inquiryId  String
+  inquiry    ContactInquiry @relation(fields: [inquiryId], references: [id], onDelete: Cascade)
+  message    String
+  actorEmail String?
+  createdAt  DateTime       @default(now())
+
+  @@index([inquiryId])
+}
+
+// ────────────────────────────── Email & limits ─────────────────────────────
+
+enum EmailStatus {
+  SENT
+  FAILED
+  SKIPPED
+}
+
+model EmailLog {
+  id                String          @id @default(cuid())
+  template          String
+  to                String
+  status            EmailStatus
+  providerMessageId String?
+  error             String?
+  orderId           String?
+  order             Order?          @relation(fields: [orderId], references: [id], onDelete: SetNull)
+  inquiryId         String?
+  inquiry           ContactInquiry? @relation(fields: [inquiryId], references: [id], onDelete: SetNull)
+  createdAt         DateTime        @default(now())
+
+  @@index([orderId])
+  @@index([status, createdAt])
+}
+
+/// Fixed-window rate limiting without extra infrastructure.
+model RateLimit {
+  key     String   @id
+  count   Int
+  resetAt DateTime
+}

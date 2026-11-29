@@ -1,0 +1,75 @@
+{
+  "slug": "magha",
+  "number": 10,
+  "notionPageId": "420b127745aa81f7a6f7d4027c36c103",
+  "name": { "mr": "मघा", "en": "Magha" },
+  "rashi": { "mr": "सिंह", "en": "Simha (Leo)" },
+  "deity": { "mr": "पितर", "en": "Pitrs (ancestors)" },
+  "tree": {
+    "mr": "वड",
+    "en": "Banyan",
+    "sanskrit": "वट, न्यग्रोध",
+    "botanicalName": "Ficus benghalensis",
+    "family": "Moraceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "जाई, अंबष्ठ, रीठा",
+  "dharyaushadhi": "माका",
+  "bookPages": "३८–३९",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: वड (वट) · दाते: वट · वेबसाइट: वड — सहमत", "en": "Book: Vad (Vat) · Date table: Vat · Website: Vad — all agree" },
+  "summary": {
+    "intro": { "mr": "मघा हे दहावे नक्षत्र; 'महान, उदार'. रास सिंह; देवता पितर (पूर्वज).", "en": "Magha is the tenth Nakshatra — 'great, generous'. Rashi: Simha; deity: the Pitrs (ancestors)." },
+    "tree": { "mr": "वड (*Ficus benghalensis*). फांद्यांवरून खाली येणाऱ्या पारंब्या जमिनीत रुजून नवी खोडे बनतात — ही सर्वात मोठी ओळख.", "en": "Banyan (*Ficus benghalensis*). Its defining feature: aerial roots that descend from branches, root in the soil and become new trunks." },
+    "tradition": { "mr": "पुस्तकात वड मघेचा आराध्यवृक्ष. महाराष्ट्रात वटपौर्णिमेला वडाची पूजा होते.", "en": "The book names Banyan as the tree of Magha. In Maharashtra the banyan is worshipped on Vat Purnima." },
+    "ecology": { "mr": "भारताचा राष्ट्रीय वृक्ष. एकच वड पारंब्यांमुळे काही वेळा संपूर्ण उपवनाएवढा पसरतो; शेकडो जीवांना अन्न-आश्रय.", "en": "India's national tree. Through its aerial roots a single banyan can spread as wide as a grove, feeding and sheltering hundreds of creatures." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** मघा — 'महान, उदार, समृद्ध'.", "en": "**Name:** Magha — 'great, generous, abundant'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** सिंह · पितर (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Simha · Pitrs (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** सिंह तारकासमूहातील मघा तारा (Regulus) व सभोवतालचे तारे.", "en": "**In the sky:** Regulus and nearby stars in Leo.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** वड · **संस्कृत:** वट, न्यग्रोध", "en": "**Marathi name:** Vad · **Sanskrit:** Vata, Nyagrodha" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Ficus benghalensis* L. · Moraceae", "en": "**Botanical name / family:** *Ficus benghalensis* L. · Moraceae" },
+      { "mr": "**प्रकार:** अतिशय मोठा, सदाहरित वृक्ष", "en": "**Type:** very large evergreen tree" },
+      { "mr": "**ओळख:** मोठी, जाड, लंबगोल पाने; पानांच्या बुंध्याशी जोडीने लाल गोल फळे; पारंब्या; तोडल्यावर पांढरा चीक.", "en": "**Identification:** large, thick, oval leaves; round red figs in pairs at the leaf base; aerial roots; white latex when broken." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ३८–३९): वड मघेचा आराध्यवृक्ष; विशाल छत्राकार पसारा व पारंब्या असलेला दीर्घायुषी वृक्ष.", "en": "**Book entry** (original book, pp. 38–39): Banyan is the revered tree of Magha; a long-lived tree with a vast umbrella-like spread and aerial roots.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत दहाव्या क्रमांकावर वड — एकमत.", "en": "**Website:** Banyan is listed tenth — consistent." },
+      { "mr": "वटपौर्णिमा (ज्येष्ठ पौर्णिमा) — महाराष्ट्रातील वडपूजेची परंपरा.", "en": "Vat Purnima (the full moon of Jyeshtha) — Maharashtra's tradition of banyan worship.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड.", "en": "**Native range:** Indian subcontinent.", "tag": "researching" },
+      { "mr": "**उंची / पसारा:** २०–२५ मीटर; पसारा अनेकदा उंचीपेक्षा कितीतरी जास्त.", "en": "**Height / spread:** 20–25 m; the spread often far exceeds the height.", "tag": "researching" },
+      { "mr": "**वाढीचा स्वभाव:** बहुतेकदा इतर झाडावर पक्ष्यांनी टाकलेल्या बियांपासून सुरुवात (hemi-epiphyte).", "en": "**Growth habit:** often starts from bird-dropped seeds on another tree (hemi-epiphyte)." }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण; पूर्ण सूर्यप्रकाश.", "en": "**Climate / light:** warm; full sun." },
+      { "mr": "**माती / पाणी:** बहुतेक मातीत वाढतो; रोप स्थिर होईपर्यंत पाणी.", "en": "**Soil / water:** grows in most soils; water until established." },
+      { "mr": "**अभिवृद्धी:** जाड फांद्यांचे छाटकलम किंवा गुटी कलम — सामान्य पद्धत.", "en": "**Propagation:** thick branch cuttings or air-layering — the usual method.", "tag": "researching" },
+      { "mr": "**कुंडी:** फक्त बोन्साय.", "en": "**Pot:** only as bonsai." },
+      { "mr": "**जागा:** अतिशय मोठी मोकळी जागा; घर, रस्ता, वीजवाहिन्या व बांधकामांपासून दूर — सार्वजनिक/वनक्षेत्रात (पुस्तिकेनुसार).", "en": "**Location:** needs a very large open space, away from houses, roads, power lines and structures — public or forest land (per booklet)." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "गावातील सार्वजनिक जागा, पार व देवस्थान परिसरातील सावली (पुस्तिकेनुसार).", "en": "Shade for village squares, gathering platforms and temple grounds (per booklet)." },
+      { "mr": "पारंपरिक औषधी उल्लेख — वैद्यकीय सल्ला नाही.", "en": "Traditional medicinal mentions — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "फळे धनेश, हरियाल, तांबट, वटवाघळे यांचे महत्त्वाचे अन्न.", "en": "Figs are important food for hornbills, green pigeons, barbets and bats.", "tag": "researching" },
+      { "mr": "खोड-पारंब्यांवर शेवाळे, कीटक, सरपटणारे यांना अधिवास (पुस्तिकेनुसार).", "en": "Trunks and aerial roots host mosses, insects and reptiles (per booklet)." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ३८–३९ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 38–39 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/vad.html", "detail": { "mr": "वड पान (२२ नोव्हेंबर २०२६)", "en": "Vad page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

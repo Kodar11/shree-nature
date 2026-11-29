@@ -1,0 +1,74 @@
+{
+  "slug": "swati",
+  "number": 15,
+  "notionPageId": "420b127745aa8169bda3c7450154ea08",
+  "name": { "mr": "स्वाती", "en": "Swati" },
+  "rashi": { "mr": "तूळ", "en": "Tula (Libra)" },
+  "deity": { "mr": "वायू", "en": "Vayu" },
+  "tree": {
+    "mr": "अर्जुन",
+    "en": "Arjuna",
+    "botanicalName": "Terminalia arjuna",
+    "family": "Combretaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "alternativeTrees": { "mr": "दाते: तुळस", "en": "Date table: Tulsi (holy basil)" },
+  "kshemkarTree": "सांवर, देवदारु, लोध्र",
+  "dharyaushadhi": "जाई, जुई, चमेली",
+  "bookPages": "४८–४९",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: अर्जुन · दाते: अर्जुन · वेबसाइट: अर्जुन — सहमत", "en": "Book: Arjun · Date table: Arjun · Website: Arjun — all agree" },
+  "summary": {
+    "intro": { "mr": "स्वाती हे पंधरावे नक्षत्र. रास तूळ; देवता वायू.", "en": "Swati is the fifteenth Nakshatra. Rashi: Tula; deity: Vayu." },
+    "tree": { "mr": "अर्जुन (*Terminalia arjuna*). गुळगुळीत, फिकट राखाडी-गुलाबी साल पापुद्र्यांसारखी सोलून निघते; फळांना पाच पंख.", "en": "Arjuna (*Terminalia arjuna*). Smooth, pale grey-pink bark that peels in flakes; fruits with five wings." },
+    "tradition": { "mr": "पुस्तकात अर्जुन स्वातीचा वृक्ष; सालीच्या पारंपरिक औषधी उपयोगांचा उल्लेख.", "en": "The book names Arjuna as the tree of Swati and mentions traditional medicinal uses of its bark." },
+    "ecology": { "mr": "नदीकाठची माती धरून ठेवणारा मोठा वृक्ष; टसर रेशीमकिड्यांचे यजमान वृक्ष म्हणूनही ओळखला जातो.", "en": "A large tree that holds riverbank soil together; also known as a host tree for tasar silkworms." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** स्वाती — 'स्वतंत्र' असा प्रचलित अर्थ.", "en": "**Name:** Swati — commonly understood as 'independent'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** तूळ · वायू (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Tula · Vayu (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** भूतप (Boötes) तारकासमूहातील स्वाती तारा (Arcturus).", "en": "**In the sky:** the star Arcturus in Boötes.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** अर्जुन, अर्जुनसादडा", "en": "**Marathi name:** Arjun, Arjunsadada", "tag": "researching" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Terminalia arjuna* (Roxb. ex DC.) Wight & Arn. · Combretaceae", "en": "**Botanical name / family:** *Terminalia arjuna* (Roxb. ex DC.) Wight & Arn. · Combretaceae" },
+      { "mr": "**प्रकार:** मोठा, बहुतांश सदाहरित वृक्ष; बुंध्याशी आधारमुळे (buttress)", "en": "**Type:** large, mostly evergreen tree with buttressed base" },
+      { "mr": "**ओळख:** गुळगुळीत फिकट साल पापुद्र्यांसारखी सोलून निघते; लंबगोल पाने; फिकट पिवळी लहान फुले; पाच पंखांची कठीण फळे.", "en": "**Identification:** smooth pale bark peeling in flakes; oblong leaves; small pale yellow flowers; hard fruits with five wings." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ४८–४९): अर्जुन स्वातीसाठी; नदीकाठचा मोठा वृक्ष; सालीचे पारंपरिक औषधी उपयोग.", "en": "**Book entry** (original book, pp. 48–49): Arjuna for Swati; a large riverside tree; traditional medicinal uses of the bark.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत पंधराव्या क्रमांकावर अर्जुन — एकमत.", "en": "**Website:** Arjuna is listed fifteenth — consistent." }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड; नदी-ओढ्यांचे काठ.", "en": "**Native range:** Indian subcontinent; river and stream banks.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र:** राज्यभर नदीकाठी; रस्त्यांकडेही लावला जातो.", "en": "**Maharashtra:** along rivers across the state; also planted along roads.", "tag": "researching" },
+      { "mr": "**उंची:** २०–२५ मीटर.", "en": "**Height:** 20–25 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळे:** उन्हाळा-पावसाळ्यात फुले; हिवाळ्यात फळे पक्व.", "en": "**Flowering / fruit:** flowers in summer–monsoon; fruit matures in winter.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण; पूर्ण सूर्यप्रकाश.", "en": "**Climate / light:** warm; full sun." },
+      { "mr": "**माती / पाणी:** ओलसर व खोल जमीन; नदीकाठ किंवा पाण्याची उपलब्धता असलेली जागा (पुस्तिकेनुसार).", "en": "**Soil / water:** moist, deep soil; a riverside or other site with water available (per booklet)." },
+      { "mr": "**बिया:** पंखयुक्त कठीण फळे पेरणीपूर्वी सुमारे ४८ तास पाण्यात भिजवावीत.", "en": "**Seeds:** soak the hard winged fruits for about 48 hours before sowing.", "tag": "researching" },
+      { "mr": "**कुंडी:** रोपवाटिका अवस्थेतच; कायमस्वरूपी जमिनीत, मोकळ्या जागेत.", "en": "**Pot:** nursery stage only; permanently in open ground." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "**पारंपरिक:** सालीचा आयुर्वेदिक परंपरेत उल्लेख — हा वैद्यकीय सल्ला नाही; हृदयरोगासारख्या आजारांवर स्वतःहून वापर करू नये.", "en": "**Traditional:** the bark is mentioned in Ayurvedic tradition — this is not medical advice; never self-treat conditions such as heart disease.", "tag": "traditional" },
+      { "mr": "टसर रेशीम उत्पादनासाठी यजमान वृक्ष.", "en": "Host tree for tasar silk production.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "नदीकाठच्या मातीचे संरक्षण, सावली व जैवविविधता (पुस्तिकेनुसार).", "en": "Protects riverbank soil and provides shade and biodiversity (per booklet)." },
+      { "mr": "नदी-ओढ्यांच्या काठी पुनर्वनीकरणासाठी उत्तम स्थानिक पर्याय.", "en": "An excellent native choice for reforesting river and stream banks." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ४८–४९ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 48–49 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/arjun.html", "detail": { "mr": "अर्जुन पान (२२ नोव्हेंबर २०२६)", "en": "Arjun page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

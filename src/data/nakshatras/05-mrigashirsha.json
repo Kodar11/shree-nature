@@ -1,0 +1,81 @@
+{
+  "slug": "mrigashirsha",
+  "number": 5,
+  "notionPageId": "420b127745aa813a8d61f0e2afb982b1",
+  "name": { "mr": "मृगशीर्ष", "en": "Mrigashirsha" },
+  "rashi": { "mr": "वृषभ / मिथुन", "en": "Vrishabha / Mithuna (Taurus / Gemini)" },
+  "deity": { "mr": "सोम", "en": "Soma" },
+  "tree": {
+    "mr": "खैर",
+    "en": "Cutch tree, Black catechu",
+    "sanskrit": "खदिर",
+    "botanicalName": "Senegalia catechu",
+    "botanicalNote": { "mr": "syn. Acacia catechu — WFO नुसार स्वीकृत नाव (पडताळलेले)", "en": "syn. Acacia catechu — accepted name per WFO (verified)" },
+    "family": "Fabaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "kshemkarTree": "पिंपळ",
+  "dharyaushadhi": "शेयरी",
+  "bookPages": "२८–२९",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: खैर · दाते: खैर · वेबसाइट: खैर — सहमत. (वेबसाइटचे ऊद पानही स्वतःला मृगशीर्ष म्हणते — वेबसाइटमधील विसंगती.)", "en": "Book: Khair · Date table: Khair · Website: Khair — all agree. (The website's Ud page also calls itself Mrigashirsha — an inconsistency within that website.)" },
+  "summary": {
+    "intro": { "mr": "मृगशीर्ष हे पाचवे नक्षत्र; 'हरणाचे शीर्ष'. रास वृषभ/मिथुन; देवता सोम.", "en": "Mrigashirsha is the fifth Nakshatra — 'the deer's head'. Rashi: Vrishabha/Mithuna; deity: Soma." },
+    "tree": { "mr": "खैर (*Senegalia catechu*; जुने नाव *Acacia catechu*). फांद्यांवर वाकडे काटे, बारीक द्विपिच्छ पाने आणि चपट्या तपकिरी शेंगा.", "en": "Khair (*Senegalia catechu*; formerly *Acacia catechu*). Hooked thorns on the branches, fine bipinnate leaves and flat brown pods." },
+    "tradition": { "mr": "पुस्तकात खैर मृगशीर्षाचा वृक्ष; खैराच्या लाकडापासून 'कात' बनवण्याची पारंपरिक पद्धत वर्णन.", "en": "The book names Khair as the tree of Mrigashirsha and describes the traditional method of making 'kaat' (catechu) from its wood." },
+    "ecology": { "mr": "कठीण, टिकाऊ लाकूड आणि कोरड्या जमिनीत तग धरण्याची क्षमता. पानातील विडा/पानमसाल्यात वापरला जाणारा 'कात' याच झाडापासून.", "en": "Hard, durable wood and the ability to survive on dry land. The 'kaat' used in paan comes from this tree." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** मृगशीर्ष — 'मृग (हरीण) + शीर्ष (डोके)'.", "en": "**Name:** Mrigashirsha — 'mriga (deer) + shirsha (head)'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** वृषभ / मिथुन · सोम (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Vrishabha / Mithuna · Soma (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** मृग तारकासमूहातील (Orion) डोक्याजवळचे λ Orionis व सभोवतालचे तारे.", "en": "**In the sky:** λ Orionis and nearby stars at the head of Orion.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** खैर · **हिंदी:** खैर/कत्था · **संस्कृत:** खदिर", "en": "**Marathi name:** Khair · **Hindi:** Khair / Kattha · **Sanskrit:** Khadira" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Senegalia catechu* (L.f.) P.J.H.Hurter & Mabb. · Fabaceae (Mimosoid clade) — WFO नुसार स्वीकृत नाव; *Acacia catechu*, *Mimosa catechu* ही समानार्थी नावे.", "en": "**Botanical name / family:** *Senegalia catechu* (L.f.) P.J.H.Hurter & Mabb. · Fabaceae (Mimosoid clade) — accepted name per WFO; *Acacia catechu* and *Mimosa catechu* are synonyms.", "tag": "verified" },
+      { "mr": "**प्रकार:** काटेरी, मध्यम आकाराचा पानगळी वृक्ष", "en": "**Type:** thorny, medium-sized deciduous tree" },
+      { "mr": "**ओळख:** पानांच्या बुंध्याशी जोडीने वाकडे काटे; द्विपिच्छ संयुक्त पाने; फिकट पिवळ्या फुलांचे लांब तुरे; चपट्या, पातळ, तपकिरी शेंगा.", "en": "**Identification:** paired hooked thorns at the leaf base; bipinnate compound leaves; long spikes of pale yellow flowers; flat, thin brown pods." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने २८–२९): खैर मृगशीर्षासाठी; लाकडापासून कात तयार करण्याची पद्धत व लाकडाचे उपयोग.", "en": "**Book entry** (original book, pp. 28–29): Khair for Mrigashirsha; how catechu is made from the wood, and uses of the timber.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** खैराचे उप-पान खैराला 'मृग नक्षत्र' वृक्ष म्हणते — एकमत. मात्र त्याच वेबसाइटचे ऊद पानही मृगशीर्ष म्हणते. पानावर माहिती AI द्वारे तयार केल्याची तळटीप आहे.", "en": "**Website:** its Khair page names Khair as the Mriga Nakshatra tree — consistent. However, the same website's Ud page also claims Mrigashirsha, and carries a footnote that its text was AI-generated.", "tag": "conflict" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड ते दक्षिण-पूर्व आशिया; कोरडी व मिश्र पानगळी जंगले.", "en": "**Native range:** Indian subcontinent to South-East Asia; dry and mixed deciduous forests.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र:** राज्यातील पानगळी जंगलांत आढळतो.", "en": "**Maharashtra:** found in the state's deciduous forests.", "tag": "researching" },
+      { "mr": "**उंची:** सुमारे १५ मीटरपर्यंत.", "en": "**Height:** up to about 15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / शेंगा:** उन्हाळा-पावसाळ्याच्या सुरुवातीला फुले; हिवाळ्यात शेंगा.", "en": "**Flowering / pods:** flowers in summer to early monsoon; pods in winter.", "tag": "researching" },
+      { "mr": "**वाढ:** मंद ते मध्यम.", "en": "**Growth:** slow to moderate." }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / सूर्यप्रकाश:** कोरडे ते अर्धकोरडे; पूर्ण सूर्यप्रकाश.", "en": "**Climate / sunlight:** dry to semi-dry; full sun." },
+      { "mr": "**माती / निचरा:** निचऱ्याची, खडकाळ/मुरमाड जमीनही चालते; पाणी साचू देऊ नये.", "en": "**Soil / drainage:** well-drained; tolerates rocky or gravelly soil; avoid waterlogging." },
+      { "mr": "**बिया:** कठीण कवचामुळे पेरणीपूर्वी बियांवर उकळते पाणी ओतून थंड होईपर्यंत व नंतर सुमारे २४ तास भिजवणे ही बाभूळवर्गीय बियांसाठी प्रचलित पद्धत.", "en": "**Seeds:** because of the hard seed coat, a common practice for acacia-type seeds is to pour boiling water over them, let it cool, then soak for about 24 hours.", "tag": "researching" },
+      { "mr": "**उगवण:** साधारण १–३ आठवडे.", "en": "**Germination:** about 1–3 weeks.", "tag": "researching" },
+      { "mr": "**कुंडी की जमीन:** जमिनीत; काटेरी असल्याने कुंपण किंवा वनरोपणास योग्य.", "en": "**Pot or ground:** in the ground; being thorny, it suits hedges and reforestation." },
+      { "mr": "**कायदेशीर:** खैराची तोड व वाहतूक वनकायद्यांनुसार नियंत्रित असू शकते — स्थानिक वनविभागाकडून खात्री करा.", "en": "**Legal:** felling and transport of Khair may be regulated under forest laws — check with the local forest department.", "tag": "researching" },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "**कात:** लाकडाचा अर्क (catechu/cutch) — विडा, रंगाई व चर्म-प्रक्रियेत पारंपरिक वापर.", "en": "**Kaat:** the wood extract (catechu / cutch) — traditionally used in paan, dyeing and tanning.", "tag": "traditional" },
+      { "mr": "**लाकूड:** कठीण, टिकाऊ; अवजारे, खांब, इंधन.", "en": "**Timber:** hard and durable; used for tools, posts and fuel." },
+      { "mr": "साल व लाकडात टॅनिन (पुस्तिकेनुसार).", "en": "Bark and wood contain tannins (per booklet)." }
+    ],
+    "ecology": [
+      { "mr": "शिंबावर्गीय (Fabaceae) वृक्ष — कोरड्या, निकृष्ट जमिनीच्या पुनरुज्जीवनासाठी उपयुक्त.", "en": "A legume-family (Fabaceae) tree — useful for restoring dry, degraded land.", "tag": "researching" },
+      { "mr": "फुलांचे तुरे कीटकांना आकर्षित करतात; काटेरी फांद्या लहान पक्ष्यांना घरट्यांसाठी सुरक्षित जागा.", "en": "Flower spikes attract insects; thorny branches give small birds safe nesting sites.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने २८–२९ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 28–29 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "wfo", "url": "https://list.worldfloraonline.org/wfo-0000186808", "detail": { "mr": "स्वीकृत नाव व समानार्थी नावे (२२ नोव्हेंबर २०२६)", "en": "Accepted name and synonyms (22 Nov 2026)" } },
+    { "sourceId": "powo", "detail": { "mr": "Flora of India (२०२४) नुसार Senegalia catechu", "en": "Senegalia catechu per Flora of India (2024)" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/khair.html", "detail": { "mr": "खैर पान (AI-निर्मित मजकुराची तळटीप)", "en": "Khair page (footnoted as AI-generated text)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

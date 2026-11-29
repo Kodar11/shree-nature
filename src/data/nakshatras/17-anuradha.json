@@ -1,0 +1,79 @@
+{
+  "slug": "anuradha",
+  "number": 17,
+  "notionPageId": "420b127745aa818e96efe7c2dd4adc7d",
+  "name": { "mr": "अनुराधा", "en": "Anuradha" },
+  "rashi": { "mr": "वृश्चिक", "en": "Vrishchika (Scorpio)" },
+  "deity": { "mr": "मित्र", "en": "Mitra" },
+  "tree": {
+    "mr": "बकुळ",
+    "en": "Spanish cherry, Bullet wood",
+    "botanicalName": "Mimusops elengi",
+    "botanicalNote": { "mr": "स्रोतांमध्ये मतभेद: दाते सारणीनुसार मुख्य वृक्ष नागकेशर / नागचाफा; वेबसाइट सीताअशोक (Saraca asoca) सांगते.", "en": "Sources conflict: the Date table gives Nagkeshar / Nagchapha as the main tree; the website gives Sita Ashok (Saraca asoca)." },
+    "family": "Sapotaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: केवडा · दाते: बकुळ, केवडा, कमलकेसर", "en": "Book: Kevda (*Pandanus odorifer*) · Date table: Bakul, Kevda, Kamalkesar" },
+  "kshemkarTree": "वेत, अशोक",
+  "dharyaushadhi": "अर्क, मुचकुंद",
+  "bookPages": "५२–५३",
+  "sourceVerification": "conflicting",
+  "contentStatus": "needs-review",
+  "sourceComparison": { "mr": "पुस्तक: बकुळ (पंचांग); ग्रंथांत नागकेशर · दाते: नागकेशर / नागचाफा · वेबसाइट: सीताअशोक. पुस्तक स्वतः नोंदवते: पंचांगात बकुळ, ग्रंथांत नागकेशर — पुस्तक बकुळ निवडते. दाते नागकेशर मुख्य, बकुळ पर्यायी. वेबसाइटचा सीताअशोक दाते सारणीत फक्त क्षेमकर वृक्ष आहे.", "en": "Book: Bakul (Panchang); Nagkeshar in other texts · Date table: Nagkeshar / Nagchapha · Website: Sita Ashok. The book itself notes Bakul in the Panchang and Nagkeshar in other texts, and chooses Bakul. The Date table makes Nagkeshar primary with Bakul as an alternative. The website's Sita Ashok appears in the Date table only as a kshemkar tree." },
+  "summary": {
+    "intro": { "mr": "अनुराधा हे सतरावे नक्षत्र. रास वृश्चिक; देवता मित्र.", "en": "Anuradha is the seventeenth Nakshatra. Rashi: Vrishchika; deity: Mitra." },
+    "tree": { "mr": "बकुळ (*Mimusops elengi*). लहान, चांदणीसारख्या सुगंधी फुलांचा सदाहरित वृक्ष; वाळलेल्या फुलांनाही सुगंध राहतो.", "en": "Bakul (*Mimusops elengi*). An evergreen with small, star-like fragrant flowers that stay fragrant even when dry." },
+    "tradition": { "mr": "पुस्तकात बकुळ अनुराधेचा वृक्ष; दाते सारणी नागकेशर व वेबसाइट सीताअशोक सांगते.", "en": "The book names Bakul as the tree of Anuradha; the Date table gives Nagkeshar and the website gives Sita Ashok." },
+    "ecology": { "mr": "दाट सावलीचा सदाहरित वृक्ष; रस्त्यांकडेच्या व उद्यानातील लागवडीसाठी लोकप्रिय. पिकलेली फळे पक्ष्यांना आकर्षित करतात.", "en": "A dense-shade evergreen popular for roadsides and parks. Ripe fruit attracts birds." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** अनुराधा — 'राधा (विशाखा) नंतर येणारे' असा प्रचलित अर्थ.", "en": "**Name:** Anuradha — commonly understood as 'following Radha (Vishakha)'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** वृश्चिक · मित्र (पुस्तिकेनुसार); वेबसाइटही रास वृश्चिक सांगते.", "en": "**Rashi / deity:** Vrishchika · Mitra (per the reference booklet); the website also gives Vrishchika.", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वृश्चिक तारकासमूहाच्या डोक्यातील β, δ, π Scorpii.", "en": "**In the sky:** β, δ and π Scorpii at the head of Scorpius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**बकुळ (पुस्तक):** *Mimusops elengi* L. · Sapotaceae · सदाहरित वृक्ष; चकचकीत पाने; लहान तारकाकृती फिकट पिवळी सुगंधी फुले; लंबगोल नारिंगी फळे.", "en": "**Bakul (book):** *Mimusops elengi* L. · Sapotaceae · evergreen tree; glossy leaves; small, star-shaped, pale yellow fragrant flowers; oval orange fruit." },
+      { "mr": "**केवडा (पुस्तकातील पर्याय):** *Pandanus odorifer* (Forssk.) Kuntze · Pandanaceae · काटेरी पानांचे किनारी झुडूप; लांब, काठांवर काटे असलेली पाने; सुगंधी फुलोरा.", "en": "**Kevda (book alternative):** *Pandanus odorifer* (Forssk.) Kuntze · Pandanaceae · coastal shrub with long, spiny-edged leaves and a fragrant inflorescence." },
+      { "mr": "**सीताअशोक (वेबसाइट):** *Saraca asoca* (Roxb.) Willd. · Fabaceae · सदाहरित लहान-मध्यम वृक्ष; केशरी-लाल फुलांचे गुच्छ.", "en": "**Sita Ashok (website):** *Saraca asoca* (Roxb.) Willd. · Fabaceae · small-to-medium evergreen; clusters of orange-red flowers.", "tag": "conflict" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ५२–५३): बकुळ अनुराधेसाठी (पंचांग); ग्रंथांत नागकेशर. बकुळीच्या सुगंधी फुलांचा व केवड्याच्या सुगंधी फुलोऱ्याचा उल्लेख.", "en": "**Book entry** (original book, pp. 52–53): Bakul for Anuradha (Panchang); Nagkeshar in other texts. Mentions Bakul's fragrant flowers and Kevda's fragrant inflorescence.", "tag": "traditional" },
+      { "mr": "**दाते सारणी:** नागकेशर / नागचाफा मुख्य; बकुळ, केवडा, कमलकेसर पर्यायी.", "en": "**Date table:** Nagkeshar / Nagchapha as main; Bakul, Kevda and Kamalkesar as alternatives.", "tag": "conflict" },
+      { "mr": "**वेबसाइट:** सीताअशोक उप-पान — 'अनुराधा नक्षत्राचा अधिकृत नक्षत्र वृक्ष', *Saraca asoca*.", "en": "**Website:** its Sita Ashok page calls it 'the official tree of Anuradha', *Saraca asoca*.", "tag": "conflict" },
+      { "mr": "दोन्ही मते येथे ठेवली आहेत; अंदाजाने निवड केलेली नाही.", "en": "All views are kept here; no choice has been made by guesswork." }
+    ],
+    "botanical": [
+      { "mr": "**बकुळ — मूळ प्रदेश:** भारतीय उपखंड ते आग्नेय आशिया व पॅसिफिक.", "en": "**Bakul — native range:** Indian subcontinent to South-East Asia and the Pacific.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** पश्चिम घाटात नैसर्गिक व सर्वत्र लागवडीत.", "en": "**Maharashtra / Konkan:** wild in the Western Ghats and widely cultivated.", "tag": "researching" },
+      { "mr": "**उंची:** १२–१५ मीटर.", "en": "**Height:** 12–15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा:** उन्हाळा; फळे पावसाळ्यात.", "en": "**Flowering:** summer; fruit in the monsoon.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**बकुळ — हवामान:** उबदार, दमट (पुस्तिकेनुसार); कोकणासाठी अनुकूल. सूर्यप्रकाश ते हलकी सावली.", "en": "**Bakul — climate:** warm and humid (per booklet); suits the Konkan. Sun to light shade." },
+      { "mr": "**माती / पाणी:** निचऱ्याची जमीन; रोप स्थिर होईपर्यंत नियमित पाणी.", "en": "**Soil / water:** well-drained soil; water regularly until established." },
+      { "mr": "**बिया:** पिकलेल्या फळातून ताज्या बिया काढून पेराव्यात; उगवणास वेळ लागू शकतो.", "en": "**Seeds:** sow fresh seeds from ripe fruit; germination can be slow.", "tag": "researching" },
+      { "mr": "**कुंडी:** कायमस्वरूपी जमिनीत.", "en": "**Pot:** plant permanently in the ground." },
+      { "mr": "**वाढ:** मंद ते मध्यम.", "en": "**Growth:** slow to moderate.", "tag": "researching" },
+      { "mr": "**केवडा:** उष्ण, दमट व किनारी वातावरण; काटेरी पाने — हाताळताना काळजी (पुस्तिकेनुसार).", "en": "**Kevda:** hot, humid, coastal conditions; spiny leaves — handle with care (per booklet)." },
+      { "mr": "**कीड-रोग:** माहिती उपलब्ध नाही", "en": "**Pests:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "बकुळीची फुले पूजा, माळा व सुगंधी सजावटीसाठी (पुस्तिकेनुसार).", "en": "Bakul flowers for worship, garlands and fragrant decoration (per booklet)." },
+      { "mr": "केवड्याचा सुगंध अत्तर व खाद्यसुगंधात (पुस्तिकेनुसार).", "en": "Kevda fragrance is used in perfume and food flavouring (per booklet)." },
+      { "mr": "बकुळाच्या सालीचा दातस्वच्छतेशी संबंधित पारंपरिक उल्लेख — वैद्यकीय सल्ला नाही.", "en": "Bakul bark has a traditional link with dental cleaning — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "फुले मधमाशा, फळे पक्षी व वटवाघळे.", "en": "Flowers feed bees; fruit feeds birds and bats.", "tag": "researching" },
+      { "mr": "सदाहरित सावली — शहरी हरितपट्टे, शाळा व उद्यानांसाठी उपयुक्त.", "en": "Evergreen shade — useful for urban green belts, schools and parks." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ५२–५३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 52–53 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "केवडा पर्याय", "en": "Kevda alternative" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/sitaashok.html", "detail": { "mr": "सीताअशोक पान (२२ नोव्हेंबर २०२६ रोजी तपासले)", "en": "Sita Ashok page (checked 22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

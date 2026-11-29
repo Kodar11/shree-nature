@@ -1,0 +1,76 @@
+{
+  "slug": "punarvasu",
+  "number": 7,
+  "notionPageId": "420b127745aa817f9dd6d7c24452dca6",
+  "name": { "mr": "पुनर्वसू", "en": "Punarvasu" },
+  "rashi": { "mr": "मिथुन / कर्क", "en": "Mithuna / Karka (Gemini / Cancer)" },
+  "deity": { "mr": "अदिती", "en": "Aditi" },
+  "tree": {
+    "mr": "बांबू / वेळू",
+    "en": "Bamboo",
+    "botanicalName": "Bambusa spp.",
+    "botanicalNote": { "mr": "प्रजाती निश्चित नाही. महाराष्ट्रात Bambusa bambos व Dendrocalamus strictus यांचा उल्लेख होतो (संशोधनाधीन).", "en": "Species not determined. Bambusa bambos and Dendrocalamus strictus are commonly cited in Maharashtra (under research)." },
+    "family": "Poaceae",
+    "type": [{ "mr": "गवतवर्गीय (बांबू)", "en": "Woody grass (bamboo)" }]
+  },
+  "kshemkarTree": "वट",
+  "dharyaushadhi": "रुई",
+  "bookPages": "३२–३३",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: बांबू / वेळू · दाते: वेळू · वेबसाइट: वेळू — सहमत", "en": "Book: Bamboo / Velu · Date table: Velu · Website: Velu — all agree" },
+  "summary": {
+    "intro": { "mr": "पुनर्वसू हे सातवे नक्षत्र; 'पुन्हा शुभ/समृद्ध' असा अर्थ. रास मिथुन/कर्क; देवता अदिती.", "en": "Punarvasu is the seventh Nakshatra, meaning 'auspicious / prosperous again'. Rashi: Mithuna/Karka; deity: Aditi." },
+    "tree": { "mr": "बांबू / वेळू. वनस्पतिशास्त्रानुसार हा वृक्ष नसून मोठा, काष्ठमय **गवतवर्गीय** वनस्पतीसमूह (Poaceae) आहे; पेरांनी विभागलेले पोकळ/भरीव काठ ही ओळख.", "en": "Bamboo / Velu. Botanically it is not a tree but a large, woody **grass** (Poaceae), recognised by jointed hollow or solid canes." },
+    "tradition": { "mr": "पुस्तकात बांबू पुनर्वसूचा वृक्ष; घरबांधणी, शेती, हस्तकला, वाद्यनिर्मितीतील उपयोग वर्णन.", "en": "The book names bamboo as the tree of Punarvasu and describes its uses in building, farming, crafts and musical instruments." },
+    "ecology": { "mr": "पृथ्वीवरील सर्वांत वेगाने वाढणाऱ्या वनस्पतींपैकी एक; दाट मुळांचे जाळे माती धरून ठेवते. अनेक प्रजाती दशकांनी एकदाच, सामूहिकरीत्या फुलतात.", "en": "One of the fastest-growing plants on Earth; its dense root mat holds soil. Many species flower only once in decades, all together." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** पुनर्वसू — 'पुनः + वसू' (पुन्हा चांगले/समृद्धी).", "en": "**Name:** Punarvasu — 'punah + vasu' (good / prosperity again).", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मिथुन / कर्क · अदिती (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Mithuna / Karka · Aditi (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** मिथुन तारकासमूहातील Castor व Pollux.", "en": "**In the sky:** Castor and Pollux in Gemini.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नावे:** बांबू, वेळू, कळक, मेस (प्रजातीनुसार नावे बदलतात)", "en": "**Marathi names:** Bamboo, Velu, Kalak, Mes (names vary by species)", "tag": "researching" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Bambusa* spp. · Poaceae — पुस्तिकेनुसार 'प्रजातीप्रमाणे नाव बदलते'. महाराष्ट्रात सामान्य प्रजाती म्हणून *Bambusa bambos* व *Dendrocalamus strictus* यांचा उल्लेख होतो.", "en": "**Botanical name / family:** *Bambusa* spp. · Poaceae — the booklet notes the name 'varies with species'. *Bambusa bambos* and *Dendrocalamus strictus* are cited as common in Maharashtra.", "tag": "researching" },
+      { "mr": "**प्रकार:** बहुवर्षायू काष्ठमय गवत; गड्डा करून वाढणारे (clumping) किंवा पसरणारे (running) प्रकार.", "en": "**Type:** perennial woody grass; clumping or running types." },
+      { "mr": "**ओळख:** पेरांनी विभागलेले काठ; अरुंद लांब पाने; जमिनीखाली कंद/खोडे (rhizome).", "en": "**Identification:** jointed canes; long narrow leaves; underground rhizomes." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ३२–३३): बांबू पुनर्वसूचा वृक्ष; घरबांधणी, शेती, हस्तकला, वाद्यनिर्मिती व दैनंदिन वस्तूंमध्ये उपयोग.", "en": "**Book entry** (original book, pp. 32–33): bamboo is the tree of Punarvasu; used in building, farming, crafts, instruments and everyday objects.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत सातव्या क्रमांकावर वेळू — एकमत.", "en": "**Website:** Velu is listed seventh — consistent." },
+      { "mr": "बासरीसारख्या वाद्यांशी बांबूचा सांस्कृतिक संबंध.", "en": "Bamboo's cultural link with instruments such as the flute.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**वितरण:** भारतभर; पश्चिम घाट व कोकणात नैसर्गिक बांबू वने.", "en": "**Distribution:** across India; natural bamboo forests in the Western Ghats and Konkan.", "tag": "researching" },
+      { "mr": "**उंची:** प्रजातीनुसार काही मीटर ते २०+ मीटर.", "en": "**Height:** a few metres to 20+ m depending on species.", "tag": "researching" },
+      { "mr": "**फुलोरा:** अनेक प्रजाती अनेक दशकांनी एकदा सामूहिक फुलतात आणि नंतर बेट वाळते.", "en": "**Flowering:** many species flower gregariously once in several decades, after which the clump dies.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**प्रजाती निवड:** प्रथम प्रजाती निश्चित करा — गड्डा करणारी की पसरणारी, काटेरी की बिनकाटेरी.", "en": "**Species choice:** decide the species first — clumping or running, thorny or thornless." },
+      { "mr": "**हवामान / प्रकाश:** उष्ण-दमट; पूर्ण सूर्यप्रकाश ते हलकी सावली.", "en": "**Climate / light:** warm and humid; full sun to light shade." },
+      { "mr": "**माती / पाणी:** ओलसर पण निचऱ्याची जमीन; पहिल्या वर्षी नियमित पाणी.", "en": "**Soil / water:** moist but well-drained soil; regular watering in the first year." },
+      { "mr": "**अभिवृद्धी:** कंदासह फुटवे (offsets), काठाचे पेरयुक्त छाटकलम; बियाणे फुलोऱ्याच्या वर्षीच मिळते.", "en": "**Propagation:** offsets with rhizome, node cuttings of the cane; seed is available only in a flowering year.", "tag": "researching" },
+      { "mr": "**कुंडी:** लहान शोभेच्या प्रजातीच मोठ्या कुंडीत; मोठ्या प्रजाती जमिनीत.", "en": "**Pot:** only small ornamental species in large pots; large species in the ground." },
+      { "mr": "**जागा:** घर, पाया व शेजारच्या जमिनीपासून अंतर ठेवा; पसरणाऱ्या प्रजातींसाठी मुळांचा अडथळा (root barrier) विचारात घ्या.", "en": "**Location:** keep distance from houses, foundations and neighbouring land; consider a root barrier for running species." },
+      { "mr": "**कायदेशीर:** बिगरवन जमिनीवरील बांबूबाबत भारतीय वन अधिनियमात २०१७ मध्ये बदल झाल्याचा उल्लेख आढळतो — स्थानिक नियम तपासा.", "en": "**Legal:** the Indian Forest Act was reportedly amended in 2017 regarding bamboo on non-forest land — check local rules.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "बांधकाम, फर्निचर, टोपल्या, चटया, कागद, कुंपण, वाद्ये (पुस्तिकेनुसार).", "en": "Construction, furniture, baskets, mats, paper, fencing and instruments (per booklet)." },
+      { "mr": "कोवळे कोंब काही प्रजातींत खाद्य — **मात्र कच्चे खाऊ नयेत**; योग्य प्रक्रिया आवश्यक.", "en": "Young shoots of some species are edible — **but must not be eaten raw**; proper processing is required.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "नदीकाठ व उतारावरील माती धरून ठेवतो; धूप नियंत्रण.", "en": "Holds soil on riverbanks and slopes; controls erosion." },
+      { "mr": "दाट बेटे पक्ष्यांना निवारा व घरटी.", "en": "Dense clumps give birds shelter and nesting sites.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ३२–३३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 32–33 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/velu.html", "detail": { "mr": "वेळू पान (२२ नोव्हेंबर २०२६)", "en": "Velu page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

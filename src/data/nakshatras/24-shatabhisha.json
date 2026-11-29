@@ -1,0 +1,80 @@
+{
+  "slug": "shatabhisha",
+  "number": 24,
+  "notionPageId": "420b127745aa8108a7d6d7fa56de4cd5",
+  "name": { "mr": "शततारका", "en": "Shatabhisha" },
+  "rashi": { "mr": "कुंभ", "en": "Kumbha (Aquarius)" },
+  "deity": { "mr": "वरुण", "en": "Varuna" },
+  "tree": {
+    "mr": "कदंब",
+    "en": "Kadam, Burflower tree",
+    "botanicalName": "Neolamarckia cadamba",
+    "botanicalNote": { "mr": "syn. Anthocephalus cadamba. स्रोतांमध्ये मतभेद: दाते सारणी 'कळंब' देते; मराठी कळम/कळंब = Mitragyna parvifolia (\"True Kadamb\") — वेगळी प्रजाती.", "en": "syn. Anthocephalus cadamba. Sources conflict: the Date table gives 'Kalamb'; in Marathi Kalam / Kalamb = Mitragyna parvifolia (\"true Kadamb\") — a different species." },
+    "family": "Rubiaceae",
+    "type": [{ "mr": "निमसदाहरित वृक्ष", "en": "Semi-evergreen tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: रक्तकांचन · दाते: आपटा, काचनार", "en": "Book: Raktakanchan · Date table: Apta, Kachnar (Raktakanchan = Kachnar — both texts agree)" },
+  "kshemkarTree": "मोह, ज्येष्ठमध, चिंच",
+  "dharyaushadhi": "कमल",
+  "bookPages": "६६–६७",
+  "sourceVerification": "conflicting",
+  "contentStatus": "needs-review",
+  "sourceComparison": { "mr": "पुस्तक: कदंब · दाते: कळंब · वेबसाइट: कदंब. पुस्तक कदंब (Neolamarckia cadamba), दाते कळंब. मराठी कळम/कळंब = Mitragyna parvifolia (\"True Kadamb\") — वेगळी प्रजाती. पर्याय: रक्तकांचन = काचनार (दोन्ही ग्रंथ सहमत).", "en": "Book: Kadamb · Date table: Kalamb · Website: Kadamb. The book gives Kadamb (Neolamarckia cadamba); the Date table gives Kalamb, which in Marathi is Mitragyna parvifolia ('true Kadamb') — a different species. Alternative: Raktakanchan = Kachnar (both texts agree)." },
+  "summary": {
+    "intro": { "mr": "शततारका (शतभिषा) हे चोविसावे नक्षत्र; 'शंभर तारे'. रास कुंभ; देवता वरुण.", "en": "Shatabhisha (Shatataraka) is the twenty-fourth Nakshatra — 'a hundred stars'. Rashi: Kumbha; deity: Varuna." },
+    "tree": { "mr": "कदंब (*Neolamarckia cadamba*). गोलाकार, चेंडूसारखे केशरी-पिवळे सुगंधी फुलोरे, मोठी पाने आणि जलद वाढ.", "en": "Kadamb (*Neolamarckia cadamba*). Round, ball-like orange-yellow fragrant flower heads, large leaves and fast growth." },
+    "tradition": { "mr": "पुस्तकात कदंब शततारकेचा वृक्ष. कदंब व कृष्णकथांचा संबंध प्रचलित. दाते सारणी मात्र कळंब देते.", "en": "The book names Kadamb as the tree of Shatabhisha; Kadamb is widely linked with Krishna stories. The Date table, however, gives Kalamb." },
+    "ecology": { "mr": "पावसाळ्यात बहरणारा, सर्वात जलद वाढणाऱ्या देशी वृक्षांपैकी एक; उद्यान व जैवविविधतेसाठी उपयुक्त.", "en": "Blooms in the monsoon and is one of the fastest-growing native trees — good for parks and biodiversity." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** शततारका / शतभिषा — 'शंभर तारे' / 'शंभर वैद्य'.", "en": "**Name:** Shatataraka / Shatabhisha — 'a hundred stars' / 'a hundred physicians'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कुंभ · वरुण (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Kumbha · Varuna (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** कुंभ तारकासमूहातील λ Aquarii व सभोवतालचे तारे.", "en": "**In the sky:** λ Aquarii and nearby stars in Aquarius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** कदंब · **हिंदी:** कदम", "en": "**Marathi name:** Kadamb · **Hindi:** Kadam" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Neolamarckia cadamba* (Roxb.) Bosser (syn. *Anthocephalus cadamba*) · Rubiaceae", "en": "**Botanical name / family:** *Neolamarckia cadamba* (Roxb.) Bosser (syn. *Anthocephalus cadamba*) · Rubiaceae" },
+      { "mr": "**प्रकार:** मोठा, निमसदाहरित वृक्ष", "en": "**Type:** large semi-evergreen tree" },
+      { "mr": "**ओळख:** आडव्या थरांत पसरलेल्या फांद्या; मोठी चकचकीत समोरासमोर पाने; गोलाकार केशरी फुलोरे; लहान मांसल संयुक्त फळे.", "en": "**Identification:** branches spreading in horizontal tiers; large glossy opposite leaves; round orange flower heads; small fleshy compound fruits." },
+      { "mr": "**कळंब (दाते):** *Mitragyna parvifolia* · Rubiaceae — 'True Kadamb' मानला जातो; *Neolamarckia cadamba* शी गल्लत होते (eFlora of India).", "en": "**Kalamb (Date table):** *Mitragyna parvifolia* · Rubiaceae — regarded as the 'true Kadamb' and often confused with *Neolamarckia cadamba* (eFlora of India).", "tag": "conflict" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ६६–६७): कदंब शततारकेसाठी; गोलाकार फुलोरे, मोठी पाने व जलद वाढीमुळे सहज ओळख. पर्याय रक्तकांचन.", "en": "**Book entry** (original book, pp. 66–67): Kadamb for Shatabhisha; easy to recognise from its round flower heads, large leaves and fast growth. Alternative: Raktakanchan.", "tag": "traditional" },
+      { "mr": "**दाते सारणी:** कळंब; पर्याय आपटा, काचनार.", "en": "**Date table:** Kalamb; alternatives Apta and Kachnar.", "tag": "conflict" },
+      { "mr": "**वेबसाइट:** यादीत चोविसाव्या क्रमांकावर कदंब — पुस्तकाशी सहमत.", "en": "**Website:** Kadamb is listed twenty-fourth — agrees with the book." },
+      { "mr": "कृष्ण व कदंब यांचा संबंध भारतीय काव्य-परंपरेत प्रचलित.", "en": "The association of Krishna with the Kadamb tree is common in Indian poetic tradition.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड ते आग्नेय आशिया.", "en": "**Native range:** Indian subcontinent to South-East Asia.", "tag": "researching" },
+      { "mr": "**उंची:** २०–३०+ मीटर.", "en": "**Height:** 20–30+ m.", "tag": "researching" },
+      { "mr": "**फुलोरा:** पावसाळ्यात (पुस्तिकेनुसार); फळे नंतरच्या महिन्यांत.", "en": "**Flowering:** in the monsoon (per booklet); fruit in the following months.", "tag": "researching" },
+      { "mr": "**वाढ:** जलद.", "en": "**Growth:** fast." }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण व दमट; पूर्ण सूर्यप्रकाश (पुस्तिकेनुसार).", "en": "**Climate / light:** hot and humid; full sun (per booklet)." },
+      { "mr": "**माती / पाणी:** खोल, ओलसर पण निचऱ्याची जमीन; पहिल्या काही वर्षांत पाणी व आधार (पुस्तिकेनुसार).", "en": "**Soil / water:** deep, moist but well-drained soil; water and staking in the first few years (per booklet)." },
+      { "mr": "**बिया:** अतिशय बारीक; मातीवर वरवर पसरून (झाकू नये) हलका फवारा द्यावा. उगवणास काही आठवडे लागू शकतात.", "en": "**Seeds:** extremely fine; scatter on the surface (do not cover) and mist lightly. Germination can take several weeks.", "tag": "researching" },
+      { "mr": "**कुंडी:** योग्य नाही — मोकळी जागा आवश्यक.", "en": "**Pot:** not suitable — needs open space." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "सावली व उद्यानसौंदर्य (पुस्तिकेनुसार).", "en": "Shade and park ornament (per booklet)." },
+      { "mr": "हलके लाकूड — प्लायवुड, कागद व हलक्या वस्तूंसाठी.", "en": "Light timber — plywood, paper and light articles.", "tag": "researching" },
+      { "mr": "पारंपरिक औषधी उल्लेख — वैद्यकीय सल्ला नाही.", "en": "Traditional medicinal mentions — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "पक्षी व कीटकांना आकर्षित करतो (पुस्तिकेनुसार); फुलोरे मधमाशा व पतंगांना.", "en": "Attracts birds and insects (per booklet); flower heads feed bees and moths.", "tag": "researching" },
+      { "mr": "जलद वाढीमुळे निकृष्ट जागांच्या हरितीकरणासाठी उपयुक्त.", "en": "Its fast growth makes it useful for greening degraded sites." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ६६–६७ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 66–67 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "eflora-mitragyna", "url": "https://efloraofindia.com/?p=1298962", "detail": { "mr": "कळम / कळंब = Mitragyna parvifolia", "en": "Kalam / Kalamb = Mitragyna parvifolia" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/kadamb.html", "detail": { "mr": "कदंब पान (२२ नोव्हेंबर २०२६)", "en": "Kadamb page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

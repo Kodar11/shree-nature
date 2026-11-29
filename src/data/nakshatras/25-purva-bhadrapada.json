@@ -1,0 +1,77 @@
+{
+  "slug": "purva-bhadrapada",
+  "number": 25,
+  "notionPageId": "420b127745aa81958963cd416248d613",
+  "name": { "mr": "पूर्वाभाद्रपदा", "en": "Purva Bhadrapada" },
+  "rashi": { "mr": "कुंभ / मीन", "en": "Kumbha / Meena (Aquarius / Pisces)" },
+  "deity": { "mr": "अजैकपाद", "en": "Aja Ekapada" },
+  "tree": {
+    "mr": "आंबा",
+    "en": "Mango",
+    "sanskrit": "आम्र, रसाल",
+    "botanicalName": "Mangifera indica",
+    "family": "Anacardiaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "कुचला, अडुळसा",
+  "dharyaushadhi": "माका",
+  "bookPages": "६८–६९",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: आंबा · दाते: आम्र · वेबसाइट: आंबा — सहमत", "en": "Book: Amba · Date table: Amra · Website: Amba — all agree" },
+  "summary": {
+    "intro": { "mr": "पूर्वाभाद्रपदा हे पंचविसावे नक्षत्र. रास कुंभ/मीन; देवता अजैकपाद.", "en": "Purva Bhadrapada is the twenty-fifth Nakshatra. Rashi: Kumbha/Meena; deity: Aja Ekapada." },
+    "tree": { "mr": "आंबा (*Mangifera indica*). लांब, चकचकीत पाने; कोवळी पालवी तांबूस; हिवाळ्यात मोहोर आणि उन्हाळ्यात फळे.", "en": "Mango (*Mangifera indica*). Long glossy leaves with coppery new growth; blossoms in winter and fruits in summer." },
+    "tradition": { "mr": "पुस्तकात आंबा पूर्वाभाद्रपदेचा वृक्ष; फळे, पाने व सांस्कृतिक महत्त्वाचे वर्णन. शुभकार्यात आंब्याच्या पानांचे तोरण.", "en": "The book names Mango as the tree of Purva Bhadrapada and describes its fruit, leaves and cultural role. Mango-leaf garlands (toran) mark auspicious occasions." },
+    "ecology": { "mr": "भारताचे राष्ट्रीय फळ. कोकणातील हापूस (Alphonso) आंब्याला भौगोलिक संकेत (GI) मानांकन मिळाले आहे.", "en": "India's national fruit. The Konkan's Alphonso (Hapus) mango has a Geographical Indication (GI) tag." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** पूर्वाभाद्रपदा — भाद्रपदा जोडीतील पहिले; 'शुभ पाय'.", "en": "**Name:** Purva Bhadrapada — the first of the Bhadrapada pair; 'auspicious feet'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कुंभ / मीन · अजैकपाद (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Kumbha / Meena · Aja Ekapada (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** पेगॅसस तारकासमूहातील α व β Pegasi.", "en": "**In the sky:** α and β Pegasi in Pegasus.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** आंबा · **संस्कृत:** आम्र, रसाल", "en": "**Marathi name:** Amba · **Sanskrit:** Amra, Rasala" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Mangifera indica* L. · Anacardiaceae", "en": "**Botanical name / family:** *Mangifera indica* L. · Anacardiaceae" },
+      { "mr": "**प्रकार:** मोठा सदाहरित वृक्ष", "en": "**Type:** large evergreen tree" },
+      { "mr": "**ओळख:** लांब, भाल्यासारखी चकचकीत पाने (चुरगळल्यास सुगंध); लहान फुलांचा मोहोर; आठळीयुक्त रसाळ फळ.", "en": "**Identification:** long, lance-shaped glossy leaves (aromatic when crushed); panicles of small flowers; juicy fruit with a large stone." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ६८–६९): आंबा पूर्वाभाद्रपदेसाठी; फळे, पाने व सांस्कृतिक महत्त्व.", "en": "**Book entry** (original book, pp. 68–69): Mango for Purva Bhadrapada; its fruit, leaves and cultural significance.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत पंचविसाव्या क्रमांकावर आंबा — एकमत.", "en": "**Website:** Mango is listed twenty-fifth — consistent." },
+      { "mr": "गुढीपाडवा, लग्न व शुभकार्यात आंब्याच्या पानांचे तोरण व कलशात पाने.", "en": "Mango-leaf torans and leaves in the kalash at Gudi Padwa, weddings and other auspicious occasions.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व म्यानमार.", "en": "**Native range:** Indian subcontinent and Myanmar.", "tag": "researching" },
+      { "mr": "**कोकण:** रत्नागिरी-सिंधुदुर्ग हा हापूस लागवडीचा प्रमुख पट्टा.", "en": "**Konkan:** Ratnagiri–Sindhudurg is the main Alphonso-growing belt." },
+      { "mr": "**उंची:** १५–३० मीटर (कलमी झाडे कमी).", "en": "**Height:** 15–30 m (grafted trees smaller).", "tag": "researching" },
+      { "mr": "**फुलोरा / फळे:** मोहोर डिसेंबर–फेब्रुवारी; फळे एप्रिल–जून.", "en": "**Flowering / fruit:** blossom December–February; fruit April–June.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण; पूर्ण सूर्यप्रकाश (पुस्तिकेनुसार). मोहोराच्या काळात ढगाळ हवामान व अवकाळी पाऊस नुकसानकारक.", "en": "**Climate / light:** warm; full sun (per booklet). Cloudy weather and unseasonal rain during blossoming cause damage.", "tag": "researching" },
+      { "mr": "**माती / निचरा:** खोल, निचऱ्याची जमीन (पुस्तिकेनुसार); कोकणातील जांभा मातीत चांगली वाढ.", "en": "**Soil / drainage:** deep, well-drained soil (per booklet); grows well in Konkan laterite." },
+      { "mr": "**अभिवृद्धी:** प्रमाणित कलमी रोपे निवडावीत (पुस्तिकेनुसार); बीजरोपांची फळे मातृवृक्षासारखी नसतात. आठळ्या ताज्या असतानाच पेराव्यात (खुंटसाठी).", "en": "**Propagation:** choose certified grafted plants (per booklet); seedlings don't fruit true to the parent. Sow stones fresh (for rootstock).", "tag": "researching" },
+      { "mr": "**कुंडी:** बटूक कलमे मोठ्या कुंडीत काही वर्षे; सामान्यतः जमिनीत.", "en": "**Pot:** dwarf grafts can live in a large pot for a few years; normally planted in the ground." },
+      { "mr": "**कीड-रोग:** तुडतुडे (mango hopper), फळमाशी, भुरकटा (powdery mildew).", "en": "**Pests / diseases:** mango hopper, fruit fly, powdery mildew.", "tag": "researching" },
+      { "mr": "**छाटणी:** फळबाग व्यवस्थापनात छाटणी महत्त्वाची (पुस्तिकेनुसार).", "en": "**Pruning:** important in orchard management (per booklet)." }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** ताजी फळे, रस, लोणचे, पन्हे, वाळवण व प्रक्रिया उद्योग (पुस्तिकेनुसार).", "en": "**Food:** fresh fruit, juice, pickle, panha, dried products and processing (per booklet)." },
+      { "mr": "लाकूड व पाने पारंपरिक उपयोगांत (पुस्तिकेनुसार).", "en": "Timber and leaves have traditional uses (per booklet)." },
+      { "mr": "**सुरक्षितता:** कच्च्या फळाचा चीक (देठाजवळ) त्वचेला आग/फोड करू शकतो; संवेदनशील व्यक्तींनी काळजी घ्यावी.", "en": "**Safety:** sap near the stalk of raw fruit can burn or blister sensitive skin.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "मोहोर माश्या, मधमाशा व इतर कीटकांना; फळे पक्षी व वटवाघळांना.", "en": "Blossom feeds flies, bees and other insects; fruit feeds birds and bats.", "tag": "researching" },
+      { "mr": "दीर्घायुषी सदाहरित सावली — गावरान व शेतीच्या बांधावर.", "en": "Long-lived evergreen shade on village land and farm boundaries." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ६८–६९ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 68–69 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/mango1.html", "detail": { "mr": "आंबा पान (२२ नोव्हेंबर २०२६)", "en": "Mango page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

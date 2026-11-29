@@ -1,0 +1,78 @@
+{
+  "slug": "krittika",
+  "number": 3,
+  "notionPageId": "420b127745aa8143887dd33542518bb2",
+  "name": { "mr": "कृत्तिका", "en": "Krittika" },
+  "rashi": { "mr": "मेष / वृषभ", "en": "Mesha / Vrishabha (Aries / Taurus)" },
+  "deity": { "mr": "अग्नी", "en": "Agni" },
+  "tree": {
+    "mr": "उंबर / औदुंबर",
+    "en": "Cluster fig",
+    "sanskrit": "उदुंबर",
+    "botanicalName": "Ficus racemosa",
+    "family": "Moraceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "अगरु, चंदन, बेहडा",
+  "dharyaushadhi": "कापूस",
+  "bookPages": "२४–२५",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: उंबर (औदुंबर) · दाते: उंबर · वेबसाइट: उंबर — सहमत", "en": "Book: Umbar (Audumbar) · Date table: Umbar · Website: Umbar — all agree" },
+  "summary": {
+    "intro": { "mr": "कृत्तिका हे तिसरे नक्षत्र; आकाशातील 'कृत्तिका पुंज' (Pleiades). रास मेष/वृषभ; देवता अग्नी.", "en": "Krittika is the third Nakshatra — the Pleiades star cluster. Rashi: Mesha/Vrishabha; deity: Agni." },
+    "tree": { "mr": "उंबर / औदुंबर (*Ficus racemosa*). फळे फांद्यांच्या टोकाला नव्हे, तर खोडावर व जुन्या फांद्यांवर घोसाने येतात.", "en": "Umbar / Audumbar (*Ficus racemosa*). Its figs grow in clusters directly on the trunk and old branches, not at branch tips." },
+    "tradition": { "mr": "पुस्तकात उंबर हा कृत्तिकेचा वृक्ष; फळांना 'कळमे' म्हटले आहे. महाराष्ट्रात औदुंबर दत्तसंप्रदायाशी जोडलेला पवित्र वृक्ष.", "en": "The book names Umbar as the tree of Krittika. In Maharashtra, Audumbar is a sacred tree associated with the Datta tradition." },
+    "ecology": { "mr": "वर्षभर फळे देणारा 'कीस्टोन' वृक्ष: पक्षी, वटवाघळे, माकडे यांना अन्न. प्रत्येक उंबराचे परागीभवन एका विशिष्ट गांधीलमाशीवर अवलंबून असते.", "en": "A 'keystone' tree that fruits through the year, feeding birds, bats and monkeys. Its pollination depends on a specific fig wasp." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** कृत्तिका — 'कापणारी' असा प्रचलित अर्थ.", "en": "**Name:** Krittika — commonly understood as 'the one who cuts'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मेष / वृषभ · अग्नी (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Mesha / Vrishabha · Agni (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वृषभ तारकासमूहातील कृत्तिका तारकापुंज (Pleiades, M45).", "en": "**In the sky:** the Pleiades cluster (M45) in Taurus.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** उंबर, औदुंबर · **संस्कृत:** उदुंबर", "en": "**Marathi name:** Umbar, Audumbar · **Sanskrit:** Udumbara" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Ficus racemosa* L. · Moraceae (वड-पिंपळाचे कुळ)", "en": "**Botanical name / family:** *Ficus racemosa* L. · Moraceae (the banyan and peepal family)" },
+      { "mr": "**प्रकार:** मोठा, बहुतांश सदाहरित वृक्ष", "en": "**Type:** large, mostly evergreen tree" },
+      { "mr": "**ओळख:** साधी, लंबगोल पाने; खोडावर घोसांनी येणारी गोल फळे — कच्ची हिरवी, पिकल्यावर लालसर; तोडल्यावर पांढरा चीक.", "en": "**Identification:** simple, oval leaves; round figs in clusters on the trunk — green when unripe, reddish when ripe; white latex when broken." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने २४–२५): उंबर कृत्तिकेसाठी; खोडावर व जुन्या फांद्यांवर घोसाने फळे; फळे पक्षी-जीवांसाठी अन्नस्रोत; फळांना 'कळमे' म्हटले आहे.", "en": "**Book entry** (original book, pp. 24–25): Umbar for Krittika; figs in clusters on trunk and old branches; a food source for birds and other creatures; the figs are called 'kalme'.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत तिसऱ्या क्रमांकावर उंबर — एकमत.", "en": "**Website:** Umbar is listed third — consistent." },
+      { "mr": "औदुंबर व दत्त उपासना संबंध — महाराष्ट्रातील प्रचलित परंपरा (स्रोत जोडणे बाकी).", "en": "The link between Audumbar and Datta worship is a widely followed Maharashtrian tradition (source still to be added).", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारत, दक्षिण-पूर्व आशिया ते ऑस्ट्रेलिया.", "en": "**Native range:** India and South-East Asia to Australia.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** ओढे, नदीकाठ व ओलसर जागी सामान्य.", "en": "**Maharashtra / Konkan:** common along streams, riverbanks and moist places.", "tag": "researching" },
+      { "mr": "**उंची:** साधारण १५–२० मीटर; विस्तृत पसारा.", "en": "**Height:** roughly 15–20 m with a wide spread.", "tag": "researching" },
+      { "mr": "**फळधारणा:** वर्षातून अनेक वेळा.", "en": "**Fruiting:** several times a year.", "tag": "researching" },
+      { "mr": "**परागीभवन:** उंबराचे 'फळ' हे प्रत्यक्षात आत फुले असलेला बंद पुष्पसंभार; विशिष्ट अंजीर-गांधीलमाशी आत शिरून परागीभवन करते.", "en": "**Pollination:** the 'fruit' is actually a closed inflorescence with flowers inside; a specific fig wasp enters it to pollinate.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / सूर्यप्रकाश:** उष्ण-दमट; सूर्यप्रकाश ते अर्धसावली.", "en": "**Climate / sunlight:** warm and humid; full sun to partial shade." },
+      { "mr": "**माती / पाणी:** ओलसर, खोल जमीन; नदीकाठ, विहीर-तळ्याजवळ उत्तम. कोरड्या जागी नियमित पाणी.", "en": "**Soil / water:** moist, deep soil; best near rivers, wells or ponds. Water regularly in dry locations." },
+      { "mr": "**अभिवृद्धी:** जाड फांदीची छाटकलमे किंवा गुटी कलम — सोपी व जलद पद्धत. बिया अतिशय बारीक; बीजरोप कमी प्रचलित.", "en": "**Propagation:** thick branch cuttings or air-layering — easy and quick. Seeds are very fine; seedlings are less common.", "tag": "researching" },
+      { "mr": "**कुंडी की जमीन:** जमिनीतच; कुंडीत फक्त बोन्साय स्वरूपात.", "en": "**Pot or ground:** in the ground; in a pot only as bonsai." },
+      { "mr": "**जागा:** मुळे पसरणारी — घराचा पाया, पाइपलाइन, भिंतींपासून दूर.", "en": "**Location:** spreading roots — keep away from foundations, pipelines and walls." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** पिकलेली फळे काही भागांत खाल्ली जातात; आत कीटक असू शकतात — स्वच्छता व योग्य ओळख आवश्यक.", "en": "**Food:** ripe figs are eaten in some regions; they may contain insects — clean carefully and identify correctly." },
+      { "mr": "**पारंपरिक:** वनौषधी संदर्भ — चीक किंवा कोणताही भाग स्वतःहून औषध म्हणून वापरू नये.", "en": "**Traditional:** herbal-medicine references — do not use the latex or any part as self-medication.", "tag": "traditional" },
+      { "mr": "सावली व धार्मिक स्थळांचा वृक्ष.", "en": "A shade tree common at places of worship." }
+    ],
+    "ecology": [
+      { "mr": "वर्षभर उपलब्ध फळांमुळे पक्षी (हरियाल, तांबट, बुलबुल), वटवाघळे व माकडांचा अन्नस्रोत.", "en": "Year-round figs feed birds (green pigeons, barbets, bulbuls), bats and monkeys.", "tag": "researching" },
+      { "mr": "ओढे-नदीकाठची माती धरून ठेवतो; जलस्रोत परिसरातील लागवडीस उत्तम.", "en": "Holds stream and riverbank soil together; excellent for planting near water bodies." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने २४–२५ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 24–25 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "Botanical Name, लागवड नोंदी", "en": "Botanical name, cultivation notes" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/umbar.html", "detail": { "mr": "उंबर पान (२२ नोव्हेंबर २०२६)", "en": "Umbar page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

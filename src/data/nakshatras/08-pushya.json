@@ -1,0 +1,76 @@
+{
+  "slug": "pushya",
+  "number": 8,
+  "notionPageId": "420b127745aa8123886ec25ba3bd6390",
+  "name": { "mr": "पुष्य", "en": "Pushya" },
+  "rashi": { "mr": "कर्क", "en": "Karka (Cancer)" },
+  "deity": { "mr": "बृहस्पती", "en": "Brihaspati" },
+  "tree": {
+    "mr": "पिंपळ",
+    "en": "Sacred fig, Peepal",
+    "sanskrit": "अश्वत्थ",
+    "botanicalName": "Ficus religiosa",
+    "family": "Moraceae",
+    "type": [{ "mr": "निमसदाहरित वृक्ष", "en": "Semi-evergreen tree" }]
+  },
+  "kshemkarTree": "पळस",
+  "dharyaushadhi": "कापूर",
+  "bookPages": "३४–३५",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: पिंपळ · दाते: पिंपळ · वेबसाइट: पिंपळ — सहमत", "en": "Book: Pimpal · Date table: Pimpal · Website: Pimpal — all agree" },
+  "summary": {
+    "intro": { "mr": "पुष्य हे आठवे नक्षत्र; 'पोषण करणारे'. रास कर्क; देवता बृहस्पती.", "en": "Pushya is the eighth Nakshatra — 'the nourisher'. Rashi: Karka; deity: Brihaspati." },
+    "tree": { "mr": "पिंपळ (*Ficus religiosa*). हृदयाकृती पानांचे लांब, निमुळते टोक ('ड्रिप टिप') ही सहज ओळख.", "en": "Peepal (*Ficus religiosa*). Easily recognised by heart-shaped leaves ending in a long, tapering 'drip tip'." },
+    "tradition": { "mr": "पुस्तकात पिंपळ पुष्याचा वृक्ष; धार्मिक, सांस्कृतिक व पर्यावरणीय महत्त्वाचा उल्लेख.", "en": "The book names Peepal as the tree of Pushya, noting its religious, cultural and environmental importance." },
+    "ecology": { "mr": "दीर्घायुषी, विशाल सावलीचा वृक्ष; फळे अनेक पक्ष्यांचे अन्न. बोधगयेतील बोधिवृक्ष याच प्रजातीचा.", "en": "A long-lived tree with vast shade; its figs feed many birds. The Bodhi tree at Bodh Gaya belongs to this species." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** पुष्य — 'पोषण, पुष्टी'.", "en": "**Name:** Pushya — 'nourishment, strength'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** कर्क · बृहस्पती (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Karka · Brihaspati (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** कर्क तारकासमूहातील γ, δ व θ Cancri.", "en": "**In the sky:** γ, δ and θ Cancri in the constellation Cancer.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** पिंपळ · **संस्कृत:** अश्वत्थ · **English:** Sacred fig, Bodhi tree", "en": "**Marathi name:** Pimpal · **Sanskrit:** Ashvattha · **English:** Sacred fig, Bodhi tree" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Ficus religiosa* L. · Moraceae", "en": "**Botanical name / family:** *Ficus religiosa* L. · Moraceae" },
+      { "mr": "**प्रकार:** मोठा, थोड्या काळासाठी पानगळ होणारा (निमसदाहरित) वृक्ष", "en": "**Type:** large tree that sheds leaves briefly (semi-evergreen)" },
+      { "mr": "**ओळख:** हृदयाकृती पाने व लांब शेपटीसारखे टोक; पाने हलक्या वाऱ्यानेही सळसळतात; लहान गोल फळे जोडीने, पिकल्यावर जांभळट.", "en": "**Identification:** heart-shaped leaves with a long tail-like tip that rustle in the lightest breeze; small round figs in pairs, purplish when ripe." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ३४–३५): पिंपळ पुष्याचा वृक्ष; धार्मिक, सांस्कृतिक व पर्यावरणीय महत्त्व; दीर्घायुषी, मोठी सावली.", "en": "**Book entry** (original book, pp. 34–35): Peepal is the tree of Pushya; religious, cultural and environmental importance; long-lived with broad shade.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत आठव्या क्रमांकावर पिंपळ — एकमत.", "en": "**Website:** Peepal is listed eighth — consistent." },
+      { "mr": "हिंदू व बौद्ध परंपरेत पवित्र वृक्ष; बोधगयेतील बोधिवृक्ष.", "en": "Sacred in Hindu and Buddhist traditions; the Bodhi tree at Bodh Gaya.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व आग्नेय आशिया.", "en": "**Native range:** Indian subcontinent and South-East Asia.", "tag": "researching" },
+      { "mr": "**उंची:** २०–३० मीटरपर्यंत; विस्तृत पसारा.", "en": "**Height:** up to 20–30 m with a wide spread.", "tag": "researching" },
+      { "mr": "**वाढ:** अनेकदा भिंती/इतर झाडांवर बीज रुजून सुरुवात (hemi-epiphyte).", "en": "**Growth:** often starts life on walls or other trees (hemi-epiphyte)." },
+      { "mr": "**परागीभवन:** उंबराप्रमाणे विशिष्ट अंजीर-गांधीलमाशीवर अवलंबून.", "en": "**Pollination:** like Umbar, depends on a specific fig wasp.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण; पूर्ण सूर्यप्रकाश. कोरडे व दमट दोन्ही सहन करतो.", "en": "**Climate / sunlight:** warm; full sun. Tolerates both dry and humid conditions." },
+      { "mr": "**माती / पाणी:** बहुतेक मातीत वाढतो; रोप स्थिर होईपर्यंत पाणी.", "en": "**Soil / water:** grows in most soils; water until the sapling establishes." },
+      { "mr": "**अभिवृद्धी:** जाड फांदीचे छाटकलम, गुटी कलम; बीज अतिशय बारीक.", "en": "**Propagation:** thick branch cuttings, air-layering; seed is extremely fine.", "tag": "researching" },
+      { "mr": "**कुंडी:** फक्त बोन्साय; अन्यथा जमिनीत.", "en": "**Pot:** only as bonsai; otherwise plant in the ground." },
+      { "mr": "**जागा:** मुळे व फांद्या खूप पसरतात — इमारती, रस्ते, पाइपलाइनपासून पुरेसे अंतर (पुस्तिकेनुसार). भिंतींवर उगवलेली रोपे लवकर काढावीत.", "en": "**Location:** roots and branches spread widely — keep ample distance from buildings, roads and pipelines (per booklet). Remove seedlings sprouting on walls early." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "धार्मिक स्थळे, सार्वजनिक जागा व देवस्थान परिसरात पारंपरिक लागवड.", "en": "Traditionally planted at places of worship and public spaces." },
+      { "mr": "पारंपरिक औषधी उल्लेख आढळतात — वैद्यकीय सल्ला नाही.", "en": "Traditional medicinal mentions exist — this is not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "फळे हरियाल, तांबट, कोकीळ, वटवाघळे यांचे अन्न.", "en": "Figs feed green pigeons, barbets, koels and bats.", "tag": "researching" },
+      { "mr": "मोठे छत्र, शहरी हरितक्षेत्र व सावलीसाठी उपयुक्त.", "en": "A large canopy, valuable for urban green cover and shade." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ३४–३५ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 34–35 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/peepal.html", "detail": { "mr": "पिंपळ पान (२२ नोव्हेंबर २०२६)", "en": "Peepal page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

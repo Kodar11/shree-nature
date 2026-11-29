@@ -1,0 +1,78 @@
+{
+  "slug": "vishakha",
+  "number": 16,
+  "notionPageId": "420b127745aa81fbb1dff8a1b3e8d641",
+  "name": { "mr": "विशाखा", "en": "Vishakha" },
+  "rashi": { "mr": "तूळ / वृश्चिक", "en": "Tula / Vrishchika (Libra / Scorpio)" },
+  "deity": { "mr": "इंद्र-अग्नी", "en": "Indra-Agni" },
+  "tree": {
+    "mr": "प्राजक्त / पारिजातक",
+    "en": "Night-flowering jasmine, Coral jasmine",
+    "botanicalName": "Nyctanthes arbor-tristis",
+    "botanicalNote": { "mr": "स्रोतांमध्ये मतभेद: दाते सारणीनुसार मुख्य वृक्ष नागकेशर (Mesua ferrea); प्राजक्त फक्त पर्यायी.", "en": "Sources conflict: the Date table gives Nagkeshar (Mesua ferrea) as the main tree, with Prajakta only as an alternative." },
+    "family": "Oleaceae",
+    "type": [{ "mr": "झुडूप", "en": "Shrub / small tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: विकंकत / वेहेकळ (Flacourtia ramontchi) · दाते: वेहेंकळ, पारिजात", "en": "Book: Vikankata / Vehekal (*Flacourtia ramontchi*) · Date table: Vehenkal, Parijat" },
+  "kshemkarTree": "राळ, देवबाभूळ",
+  "dharyaushadhi": "गुंजा",
+  "bookPages": "५०–५१",
+  "sourceVerification": "conflicting",
+  "contentStatus": "needs-review",
+  "sourceComparison": { "mr": "पुस्तक: प्राजक्त (पंचांग); तंत्रराज/निघंटुमध्ये विकंकत (वेहेकळ) · दाते: नागकेशर · वेबसाइट: पारिजातक. मुख्य वृक्षावर मतभेद: पुस्तक प्राजक्त, दाते नागकेशर (प्राजक्त फक्त पर्यायी). वेहेकळ दोन्ही ग्रंथांत आहे.", "en": "Book: Prajakta (Panchang); Vikankata (Vehekal) in Tantraraja / Nighantu · Date table: Nagkeshar · Website: Parijatak. The main tree is disputed: the book says Prajakta, the Date table says Nagkeshar (Prajakta only as an alternative). Vehekal appears in both texts." },
+  "summary": {
+    "intro": { "mr": "विशाखा हे सोळावे नक्षत्र; 'दोन फांद्या असलेले'. रास तूळ/वृश्चिक; देवता इंद्र-अग्नी.", "en": "Vishakha is the sixteenth Nakshatra — 'the forked one'. Rashi: Tula/Vrishchika; deity: Indra-Agni." },
+    "tree": { "mr": "प्राजक्त / पारिजातक (*Nyctanthes arbor-tristis*). पांढऱ्या सुगंधी पाकळ्या आणि केशरी देठ; फुले रात्री उमलतात व पहाटे गळतात.", "en": "Prajakta / Parijatak (*Nyctanthes arbor-tristis*). Fragrant white petals with orange tubes; flowers open at night and fall at dawn." },
+    "tradition": { "mr": "पुस्तकात प्राजक्त विशाखेचा वृक्ष; वेहेकळ हा पर्यायही दर्शवला आहे. दाते सारणी मात्र नागकेशर देते.", "en": "The book names Prajakta as the tree of Vishakha, with Vehekal as an alternative. The Date table, however, gives Nagkeshar." },
+    "ecology": { "mr": "घरगुती बागेसाठी सर्वात सोप्या नक्षत्रवृक्षांपैकी एक — कुंडीतही वाढतो. केशरी देठांपासून पारंपरिक रंग मिळतो.", "en": "One of the easiest Nakshatra trees for a home garden — it grows even in a pot. Its orange flower tubes yield a traditional dye." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** विशाखा — 'दोन फांद्या/शाखा असलेले'.", "en": "**Name:** Vishakha — 'having two branches'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** तूळ / वृश्चिक · इंद्र-अग्नी (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Tula / Vrishchika · Indra-Agni (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** तूळ तारकासमूहातील α व β Librae.", "en": "**In the sky:** α and β Librae in Libra.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नावे:** प्राजक्त, पारिजातक · **हिंदी:** हरसिंगार", "en": "**Marathi names:** Prajakta, Parijatak · **Hindi:** Harsingar" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Nyctanthes arbor-tristis* L. · Oleaceae", "en": "**Botanical name / family:** *Nyctanthes arbor-tristis* L. · Oleaceae" },
+      { "mr": "**प्रकार:** मोठे झुडूप / लहान वृक्ष", "en": "**Type:** large shrub / small tree" },
+      { "mr": "**ओळख:** समोरासमोर, खरबरीत (कागदासारखी) पाने; पांढऱ्या पाकळ्या व केशरी नळीची सुगंधी फुले; चपटे, गोलसर बीजकोश.", "en": "**Identification:** opposite, rough (sandpapery) leaves; fragrant flowers with white petals and an orange tube; flat, roundish seed capsules." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ५०–५१): प्राजक्त विशाखेसाठी (पंचांग); तंत्रराज/निघंटुमध्ये विकंकत (वेहेकळ, *Flacourtia ramontchi*) पर्याय.", "en": "**Book entry** (original book, pp. 50–51): Prajakta for Vishakha (Panchang); Vikankata (Vehekal, *Flacourtia ramontchi*) as an alternative from the Tantraraja / Nighantu texts.", "tag": "traditional" },
+      { "mr": "**दाते सारणी:** मुख्य वृक्ष नागकेशर; वेहेंकळ व पारिजात पर्यायी.", "en": "**Date table:** main tree Nagkeshar; Vehenkal and Parijat as alternatives.", "tag": "conflict" },
+      { "mr": "**वेबसाइट:** यादीत सोळाव्या क्रमांकावर 'पारिजातक' — पुस्तकाशी सहमत.", "en": "**Website:** 'Parijatak' is listed sixteenth — agrees with the book." },
+      { "mr": "पूजा व माळांसाठी फुले — महाराष्ट्रात प्रचलित.", "en": "The flowers are widely used in worship and garlands in Maharashtra.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड व आग्नेय आशिया.", "en": "**Native range:** Indian subcontinent and South-East Asia.", "tag": "researching" },
+      { "mr": "**उंची:** साधारण ३–८ मीटर.", "en": "**Height:** roughly 3–8 m.", "tag": "researching" },
+      { "mr": "**फुलोरा:** पावसाळ्याच्या शेवटी ते हिवाळा; फुले रात्री उमलतात.", "en": "**Flowering:** late monsoon to winter; flowers open at night.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**प्रकाश:** सूर्यप्रकाश ते अर्धसावली (पुस्तिकेनुसार); जास्त फुलोऱ्यासाठी सकाळचा सूर्यप्रकाश उपयुक्त.", "en": "**Light:** sun to partial shade (per booklet); morning sun encourages more flowering." },
+      { "mr": "**माती / पाणी:** चांगला निचरा, मध्यम पाणी; पाणी साचू देऊ नये.", "en": "**Soil / water:** good drainage, moderate water; no waterlogging." },
+      { "mr": "**अभिवृद्धी:** पावसाळ्यात अर्ध-पक्व फांद्यांची छाटकलमे; बियांपासूनही.", "en": "**Propagation:** semi-hardwood cuttings in the monsoon; also from seed.", "tag": "researching" },
+      { "mr": "**कुंडी:** कुंडीत किंवा जमिनीत वाढवता येतो (पुस्तिकेनुसार); मोठी, खोल कुंडी वापरावी.", "en": "**Pot:** can be grown in a pot or the ground (per booklet); use a large, deep pot." },
+      { "mr": "**छाटणी:** फुलोऱ्यानंतर हलकी छाटणी केल्यास आकार राखता येतो (पुस्तिकेनुसार).", "en": "**Pruning:** light pruning after flowering keeps its shape (per booklet)." },
+      { "mr": "**कीड-रोग:** माहिती उपलब्ध नाही", "en": "**Pests:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "फुले पूजा, माळा व शोभेसाठी (पुस्तिकेनुसार).", "en": "Flowers for worship, garlands and ornament (per booklet)." },
+      { "mr": "केशरी देठांपासून नैसर्गिक रंग.", "en": "Natural dye from the orange flower tubes.", "tag": "researching" },
+      { "mr": "पानांचे पारंपरिक औषधी उल्लेख — वैद्यकीय सल्ला नाही.", "en": "Leaves are mentioned in traditional medicine — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "रात्री उमलणारी सुगंधी फुले रात्रीचर पतंगांना आकर्षित करतात.", "en": "Night-blooming fragrant flowers attract moths.", "tag": "researching" },
+      { "mr": "लहान जागेतील शहरी बागा, शाळा व मंदिरपरिसरासाठी योग्य.", "en": "Suits small urban gardens, schools and temple grounds." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ५०–५१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 50–51 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/parijat.html", "detail": { "mr": "पारिजातक पान (२२ नोव्हेंबर २०२६)", "en": "Parijatak page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

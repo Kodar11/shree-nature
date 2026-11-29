@@ -1,0 +1,78 @@
+{
+  "slug": "shravana",
+  "number": 22,
+  "notionPageId": "420b127745aa81979656eaa6f49d1fb0",
+  "name": { "mr": "श्रवण", "en": "Shravana" },
+  "rashi": { "mr": "मकर", "en": "Makara (Capricorn)" },
+  "deity": { "mr": "विष्णू", "en": "Vishnu" },
+  "tree": {
+    "mr": "रुई",
+    "en": "Crown flower, Giant milkweed",
+    "sanskrit": "अर्क",
+    "botanicalName": "Calotropis gigantea",
+    "botanicalNote": { "mr": "काही भागांत C. procera — प्रजाती स्थानिक नमुन्यावरून निश्चित करावी.", "en": "C. procera in some regions — confirm the species from a local specimen." },
+    "family": "Apocynaceae",
+    "type": [{ "mr": "झुडूप", "en": "Shrub" }]
+  },
+  "kshemkarTree": "आम्र",
+  "dharyaushadhi": "आघाडा",
+  "bookPages": "६२–६३",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: रुई · दाते: रुई · वेबसाइट: रुई — सहमत", "en": "Book: Rui · Date table: Rui · Website: Rui — all agree" },
+  "summary": {
+    "intro": { "mr": "श्रवण हे बाविसावे नक्षत्र; 'ऐकणे'. रास मकर; देवता विष्णू.", "en": "Shravana is the twenty-second Nakshatra — 'hearing'. Rashi: Makara; deity: Vishnu." },
+    "tree": { "mr": "रुई (*Calotropis gigantea*). राखाडी-हिरवी जाड पाने, मुकुटासारखी फिकट जांभळट/पांढरी फुले; तोडल्यावर पांढरा चीक.", "en": "Rui (*Calotropis gigantea*). Thick grey-green leaves, crown-shaped pale lilac or white flowers, and white latex when broken." },
+    "tradition": { "mr": "पुस्तकात रुई श्रवणाचा वृक्ष; पाने, फुले व पारंपरिक उपयोगांचा उल्लेख.", "en": "The book names Rui as the plant of Shravana and mentions its leaves, flowers and traditional uses." },
+    "ecology": { "mr": "Plain Tiger सारख्या फुलपाखरांची यजमान वनस्पती; पण चीक विषारी असल्याने डोळे व तोंडापासून दूर ठेवावा.", "en": "A host plant for butterflies such as the Plain Tiger — but its latex is toxic and must be kept away from eyes and mouth." }
+  },
+  "safety": { "mr": "रुईचा दुधाळ चीक विषारी व त्वचा/डोळ्यांना त्रासदायक. खाऊ नये; घरगुती उपचारासाठी वापरू नये; मुले व पाळीव प्राण्यांपासून दूर.", "en": "Rui's milky latex is toxic and irritates skin and eyes. Do not eat it or use it as a home remedy; keep away from children and pets." },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** श्रवण — 'ऐकणे, श्रवण करणे'.", "en": "**Name:** Shravana — 'hearing, listening'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मकर · विष्णू (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Makara · Vishnu (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** गरुड (Aquila) तारकासमूहातील श्रवण तारा (Altair) व शेजारील दोन तारे.", "en": "**In the sky:** Altair and its two neighbouring stars in Aquila.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** रुई · **संस्कृत:** अर्क · **हिंदी:** आक, मदार", "en": "**Marathi name:** Rui · **Sanskrit:** Arka · **Hindi:** Aak, Madar" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Calotropis gigantea* (L.) Dryand. · Apocynaceae (कुळाचा जुना उपविभाग Asclepiadoideae). काही भागांत *C. procera* देखील (पुस्तिकेनुसार).", "en": "**Botanical name / family:** *Calotropis gigantea* (L.) Dryand. · Apocynaceae (subfamily Asclepiadoideae). *C. procera* also occurs in some regions (per booklet).", "tag": "researching" },
+      { "mr": "**प्रकार:** मोठे झुडूप (१.५–४ मीटर)", "en": "**Type:** large shrub (1.5–4 m)", "tag": "researching" },
+      { "mr": "**ओळख:** समोरासमोर, जाड, मेणचट राखाडी-हिरवी पाने; मुकुटाकृती फुले; फुगीसारखी फळे; रेशमी केसांसह उडणार्या बिया.", "en": "**Identification:** opposite, thick, waxy grey-green leaves; crown-shaped flowers; inflated pods; seeds that float away on silky hairs." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ६२–६३): रुई श्रवणाचा वृक्ष; पाने, फुले व पारंपरिक उपयोग.", "en": "**Book entry** (original book, pp. 62–63): Rui for Shravana; its leaves, flowers and traditional uses.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत बाविसाव्या क्रमांकावर रुई — एकमत.", "en": "**Website:** Rui is listed twenty-second — consistent." },
+      { "mr": "रुईची पाने/फुले मारुती व गणपती पूजेत वापरण्याची परंपरा.", "en": "Rui leaves and flowers are traditionally offered in Hanuman and Ganesha worship.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**वितरण:** दक्षिण व आग्नेय आशिया; कोरड्या, उघड्या, पडीक जागी (पुस्तिकेनुसार).", "en": "**Distribution:** South and South-East Asia; dry, open, waste ground (per booklet).", "tag": "researching" },
+      { "mr": "**फुलोरा:** वर्षभर अनेक वेळा.", "en": "**Flowering:** several times through the year.", "tag": "researching" },
+      { "mr": "**वाढ:** जलद.", "en": "**Growth:** fast." }
+    ],
+    "cultivation": [
+      { "mr": "**प्रकाश / माती:** पूर्ण सूर्यप्रकाश; कोरडी ते मध्यम, निचऱ्याची जमीन (पुस्तिकेनुसार).", "en": "**Light / soil:** full sun; dry to medium, well-drained soil (per booklet)." },
+      { "mr": "**पाणी:** कमी; जास्त पाणी व पाणी साचणे हानिकारक.", "en": "**Watering:** little; overwatering and waterlogging are harmful." },
+      { "mr": "**बिया:** पक्व फळातून बिया काढून रेशमी केस काढावेत व उथळ पेराव्यात; उगवण साधारण १–२ आठवड्यांत.", "en": "**Seeds:** remove seeds from ripe pods, strip the silky hairs and sow shallowly; germination in about 1–2 weeks.", "tag": "researching" },
+      { "mr": "**कुंडी:** कुंडीत/बागेत वाढू शकते (पुस्तिकेनुसार); मोठी, निचऱ्याची कुंडी.", "en": "**Pot:** can grow in a pot or garden (per booklet); use a large, free-draining pot." },
+      { "mr": "**हाताळणी:** छाटणी करताना हातमोजे व डोळ्यांचे संरक्षण.", "en": "**Handling:** wear gloves and eye protection when pruning." },
+      { "mr": "**कीड:** मावा (aphids) सामान्य.", "en": "**Pests:** aphids are common.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "पारंपरिक औषधी संदर्भ (पुस्तिकेनुसार) — चीक विषारी असल्याने स्वतः वापर धोकादायक.", "en": "Traditional medicinal references (per booklet) — self-use is dangerous because the latex is toxic.", "tag": "traditional" },
+      { "mr": "बियांवरील रेशमी केस व खोडातील धागे — पारंपरिक वापर.", "en": "Seed floss and stem fibres have traditional uses.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "फुले परागीभवन करणाऱ्या कीटकांना आकर्षित करतात (पुस्तिकेनुसार); मोठ्या भुंग्यांकडून परागीभवन.", "en": "Flowers attract pollinators (per booklet); pollinated by large carpenter bees." },
+      { "mr": "Plain Tiger (*Danaus chrysippus*) सारख्या फुलपाखरांची अळी पाने खातात.", "en": "Caterpillars of butterflies such as the Plain Tiger (*Danaus chrysippus*) feed on its leaves.", "tag": "researching" },
+      { "mr": "निकृष्ट, कोरड्या जागी फुलपाखरू बागेसाठी उपयुक्त.", "en": "Useful for butterfly gardens on poor, dry ground." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ६२–६३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 62–63 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/rui.html", "detail": { "mr": "रुई पान (२२ नोव्हेंबर २०२६)", "en": "Rui page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

@@ -1,0 +1,77 @@
+{
+  "slug": "jyeshtha",
+  "number": 18,
+  "notionPageId": "420b127745aa81ff950fd02cf0fa09b5",
+  "name": { "mr": "ज्येष्ठा", "en": "Jyeshtha" },
+  "rashi": { "mr": "वृश्चिक", "en": "Vrishchika (Scorpio)" },
+  "deity": { "mr": "इंद्र", "en": "Indra" },
+  "tree": {
+    "mr": "काटेसावर (शाल्मली)",
+    "en": "Red silk-cotton tree",
+    "sanskrit": "शाल्मली",
+    "botanicalName": "Bombax ceiba",
+    "botanicalNote": { "mr": "पर्यायी: देवदार (Cedrus deodara), सरल (Pinus roxburghii), लोध्र (Symplocos racemosa).", "en": "Alternatives: Deodar (Cedrus deodara), Chir pine (Pinus roxburghii), Lodh (Symplocos racemosa)." },
+    "family": "Malvaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: देवदार, सरल, लोध्र · दाते: देवदारु, लोध्र", "en": "Book: Deodar, Chir pine, Lodh · Date table: Deodar, Lodh" },
+  "kshemkarTree": "फणस",
+  "dharyaushadhi": "आघाडा",
+  "bookPages": "५४–५५",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: काटेसावर (शाल्मली) — पहिला; देवदार, सरल, लोध्र · दाते: सांवर · वेबसाइट: काटेसावर. मुख्य वृक्ष काटेसावर — तिन्ही स्रोत सहमत; इतर तीन पर्यायी.", "en": "Book: Katesavar (Shalmali) first, then Deodar, Chir pine and Lodh · Date table: Sanvar · Website: Katesavar. Main tree Katesavar — all three agree; the other three are alternatives." },
+  "summary": {
+    "intro": { "mr": "ज्येष्ठा हे अठरावे नक्षत्र; 'ज्येष्ठ, वडील'. रास वृश्चिक; देवता इंद्र.", "en": "Jyeshtha is the eighteenth Nakshatra — 'the eldest'. Rashi: Vrishchika; deity: Indra." },
+    "tree": { "mr": "**काटेसावर** (काटेरी खोड, मोठी लाल फुले) — मुख्य. पर्याय: **देवदार** व **सरल** (हिमालयी सूचिपर्णी) आणि **लोध्र** (लहान वृक्ष).", "en": "**Katesavar / red silk-cotton** (thorny trunk, large red flowers) is the main tree. Alternatives: **Deodar** and **Chir pine** (Himalayan conifers) and **Lodh** (a small tree)." },
+    "tradition": { "mr": "पुस्तकात चारही वृक्षांचे वर्णन/छायाचित्रे; काटेसावर पहिला. कोकणासाठी काटेसावरच योग्य.", "en": "The book describes and pictures all four, listing Katesavar first. For the Konkan, Katesavar is the suitable choice." },
+    "ecology": { "mr": "काटेसावर हिवाळ्यात पाने गळलेल्या अवस्थेत फुलतो आणि त्याच्या मधुरसामुळे अनेक पक्ष्यांचे 'उपाहारगृह' बनतो; बोंडांत कापसासारखा कापूस.", "en": "Katesavar flowers in winter on bare branches and its nectar turns it into a 'canteen' for many birds; its pods hold cotton-like floss." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** ज्येष्ठा — 'ज्येष्ठ, वडील'.", "en": "**Name:** Jyeshtha — 'eldest, senior'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** वृश्चिक · इंद्र (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Vrishchika · Indra (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** वृश्चिक तारकासमूहातील ज्येष्ठा तारा (Antares).", "en": "**In the sky:** the star Antares in Scorpius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**काटेसावर:** *Bombax ceiba* L. · Malvaceae · मोठा पानगळी वृक्ष; खोडावर शंकूसारखे काटे; हस्ताकृती पाने; मोठी लाल फुले; कापूसयुक्त बोंडे.", "en": "**Katesavar:** *Bombax ceiba* L. · Malvaceae · large deciduous tree; conical thorns on the trunk; palmate leaves; large red flowers; floss-filled pods." },
+      { "mr": "**देवदार:** *Cedrus deodara* (Roxb. ex D.Don) G.Don · Pinaceae · उंच सदाहरित सूचिपर्णी; सुईसारखी पाने गुच्छात; शंकूआकार.", "en": "**Deodar:** *Cedrus deodara* (Roxb. ex D.Don) G.Don · Pinaceae · tall evergreen conifer; needles in clusters; conical shape." },
+      { "mr": "**सरल:** *Pinus roxburghii* Sarg. · Pinaceae · उंच सूचिपर्णी (चीड); लांब सुईसारखी पाने तीनच्या झुपक्यांत.", "en": "**Chir pine:** *Pinus roxburghii* Sarg. · Pinaceae · tall conifer; long needles in bundles of three." },
+      { "mr": "**लोध्र:** *Symplocos racemosa* Roxb. · Symplocaceae · लहान वृक्ष; ओळख माहिती उपलब्ध नाही.", "en": "**Lodh:** *Symplocos racemosa* Roxb. · Symplocaceae · small tree; identification details not yet available.", "tag": "unavailable" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ५४–५५): ज्येष्ठा विभागात काटेसावर, देवदार, सरल आणि लोध्र यांचे वर्णन/छायाचित्रे; आकार, लाकूड, फुले व पारंपरिक उपयोग वेगवेगळे.", "en": "**Book entry** (original book, pp. 54–55): the Jyeshtha section describes and pictures Katesavar, Deodar, Chir pine and Lodh, each with different form, timber, flowers and traditional uses.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** काटेसावर उप-पान — 'ज्येष्ठा नक्षत्राचा अधिकृत नक्षत्र वृक्ष', *Bombax ceiba*.", "en": "**Website:** its Katesavar page calls it 'the official tree of Jyeshtha', *Bombax ceiba*." }
+    ],
+    "botanical": [
+      { "mr": "**काटेसावर:** उष्णकटिबंधीय आशिया; महाराष्ट्र व कोकणात सामान्य; २०–३०+ मीटर; फुलोरा जानेवारी–मार्च.", "en": "**Katesavar:** tropical Asia; common in Maharashtra and the Konkan; 20–30+ m; flowers January–March.", "tag": "researching" },
+      { "mr": "**देवदार:** पश्चिम हिमालय, सुमारे १५००–३०००+ मीटर उंचीवर.", "en": "**Deodar:** western Himalaya, at about 1,500–3,000+ m.", "tag": "researching" },
+      { "mr": "**सरल:** हिमालयाच्या खालच्या-मध्यम उंचीवरील डोंगरउतार.", "en": "**Chir pine:** lower-to-middle Himalayan slopes.", "tag": "researching" },
+      { "mr": "**लोध्र:** वितरण व वर्णन — माहिती उपलब्ध नाही", "en": "**Lodh:** distribution and description not yet available.", "tag": "unavailable" }
+    ],
+    "cultivation": [
+      { "mr": "**महत्त्वाचे:** हे चार पर्याय एकाच हवामानासाठी नाहीत (पुस्तिकेनुसार). कोकणातील नर्सरीसाठी स्थानिक अनुकूलता तपासूनच रोपे घ्यावीत.", "en": "**Important:** these four options do not suit the same climate (per booklet). Konkan nurseries should check local suitability first." },
+      { "mr": "**काटेसावर:** उष्णकटिबंधीय हवामान, पूर्ण सूर्यप्रकाश, निचऱ्याची जमीन; बियांपासून रोपे (बिया कापसातून वेगळ्या करून). जलद वाढ. मोठी मोकळी जागा आवश्यक.", "en": "**Katesavar:** tropical climate, full sun, well-drained soil; raise from seed (separated from the floss). Fast-growing. Needs a large open space.", "tag": "researching" },
+      { "mr": "**देवदार व सरल:** थंड डोंगरी हवामान आवश्यक; कोकणातील उष्ण-दमट हवामानात यशस्वी लागवड अपेक्षित नाही.", "en": "**Deodar and Chir pine:** need a cool mountain climate; not expected to succeed in the hot, humid Konkan.", "tag": "researching" },
+      { "mr": "**लोध्र:** लागवड माहिती उपलब्ध नाही", "en": "**Lodh:** cultivation information not yet available.", "tag": "unavailable" },
+      { "mr": "**कुंडी:** चारही वृक्ष कायमस्वरूपी कुंडीसाठी योग्य नाहीत.", "en": "**Pot:** none of the four is suitable for a permanent pot." }
+    ],
+    "uses": [
+      { "mr": "**काटेसावर:** मोठी फुले व कापूससदृश बोंडे (गादी-उश्यांसाठी कापूस).", "en": "**Katesavar:** large flowers and floss-filled pods (floss used for mattresses and pillows).", "tag": "researching" },
+      { "mr": "**देवदार व सरल:** लाकूड व वनपरिसंस्थेसाठी (पुस्तिकेनुसार); सरलापासून राळ.", "en": "**Deodar and Chir pine:** timber and forest ecosystems (per booklet); resin from Chir pine.", "tag": "researching" },
+      { "mr": "**लोध्र:** पारंपरिक वनौषधी संदर्भ — वैद्यकीय सल्ला नाही.", "en": "**Lodh:** traditional herbal references — not medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "काटेसावराच्या फुलांवर मैना, बुलबुल, सूर्यपक्षी अशा अनेक पक्ष्यांची गर्दी; पक्षी-परागीभवन.", "en": "Katesavar flowers draw mynas, bulbuls, sunbirds and many other birds; it is bird-pollinated.", "tag": "researching" },
+      { "mr": "देवदार-सरल — हिमालयी वनांचे मुख्य घटक.", "en": "Deodar and Chir pine are key components of Himalayan forests." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ५४–५५ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 54–55 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "चारही Botanical Names व हवामानाची सूचना", "en": "All four botanical names and the climate note" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/katesavar.html", "detail": { "mr": "काटेसावर पान (२२ नोव्हेंबर २०२६ रोजी तपासले)", "en": "Katesavar page (checked 22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

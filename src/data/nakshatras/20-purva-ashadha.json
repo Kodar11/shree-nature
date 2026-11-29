@@ -1,0 +1,67 @@
+{
+  "slug": "purva-ashadha",
+  "number": 20,
+  "notionPageId": "420b127745aa8128af95e8f851d5dcb3",
+  "name": { "mr": "पूर्वाषाढा", "en": "Purva Ashadha" },
+  "rashi": { "mr": "धनु", "en": "Dhanu (Sagittarius)" },
+  "deity": { "mr": "आपः / जलदेवता", "en": "Apah (the waters)" },
+  "tree": {
+    "mr": "वेत (वंजुल)",
+    "en": "Rattan cane",
+    "botanicalName": "Calamus rotang",
+    "botanicalNote": { "mr": "मूळ पुस्तक (पान ५८) वेत = वंजुळ = रॅटन केन, Calamus rotang असे स्पष्ट सांगते. Notion पानाचा मुख्य मजकूर अजून जुन्या 'ओळख अनिश्चित' स्थितीत आहे — वनस्पतिशास्त्रीय तपशील भरणे बाकी.", "en": "The original book (p. 58) identifies Vet = Vanjul = rattan cane, Calamus rotang. The body of the Notion page still reflects the older 'identity uncertain' state — botanical details remain to be filled in." },
+    "family": "Arecaceae",
+    "type": [{ "mr": "वेल / आरोही", "en": "Climbing palm" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: अशोक · दाते: अशोक", "en": "Ashok — book and Date table agree" },
+  "kshemkarTree": "शमी",
+  "dharyaushadhi": "कापूस",
+  "bookPages": "५८–५९",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: वेत (वंजुल) = रॅटन केन, Calamus rotang · दाते: वेत · वेबसाइट: वेत. पुस्तकाने वेताची ओळख स्पष्ट केली. अशोक पर्याय दोन्ही ग्रंथांत.", "en": "Book: Vet (Vanjul) = rattan cane, Calamus rotang · Date table: Vet · Website: Vet. The book clarifies the identity. Ashok appears as an alternative in both texts." },
+  "summary": {
+    "intro": { "mr": "पूर्वाषाढा हे विसावे नक्षत्र; 'आषाढा' म्हणजे अजिंक्य. रास धनु; देवता आपः (जलदेवता).", "en": "Purva Ashadha is the twentieth Nakshatra; 'Ashadha' means 'invincible'. Rashi: Dhanu; deity: Apah (the waters)." },
+    "tree": { "mr": "वेत / वंजुळ (*Calamus rotang*) — समुद्रकाठी व पाण्याजवळ वाढणारी काटेरी आरोही ताडवर्गीय वनस्पती.", "en": "Vet / Vanjul (*Calamus rotang*) — a thorny climbing palm that grows near the coast and water." },
+    "tradition": { "mr": "पुस्तकात वेत पूर्वाषाढेसाठी; विणकाम, हस्तकला व परिसरातील उपयोगांचा उल्लेख; वेतमुळाचाही उल्लेख.", "en": "The book gives Vet for Purva Ashadha, mentioning weaving, crafts and local uses, as well as the cane's root." },
+    "ecology": { "mr": "प्रजाती-विशिष्ट पर्यावरणीय माहिती अद्याप भरलेली नाही.", "en": "Species-specific ecological information has not yet been added." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** पूर्वाषाढा — आषाढा जोडीतील पहिले; 'अजिंक्य'.", "en": "**Name:** Purva Ashadha — the first of the Ashadha pair; 'invincible'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** धनु · आपः / जलदेवता (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Dhanu · Apah (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** धनु (Sagittarius) तारकासमूहातील δ व ε Sagittarii.", "en": "**In the sky:** δ and ε Sagittarii in Sagittarius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** वेत, वंजुळ (पुस्तक); वेत (वेबसाइट)", "en": "**Marathi name:** Vet, Vanjul (book); Vet (website)" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Calamus rotang* · Arecaceae (मूळ पुस्तकानुसार).", "en": "**Botanical name / family:** *Calamus rotang* · Arecaceae (per the original book).", "tag": "verified" },
+      { "mr": "**प्रकार:** काटेरी, आरोही ताडवर्गीय वनस्पती; लवचिक खोड विणकामात वापरतात.", "en": "**Type:** thorny climbing palm; its flexible stems are used in weaving.", "tag": "researching" },
+      { "mr": "**ओळख कशी निश्चित करावी:** मातृवनस्पतीची पाने, खोड, फुले/फळे यांची नोंद घेऊन तज्ञांकडून खात्री (पुस्तिकेची सूचना).", "en": "**Confirming identity:** record the mother plant's leaves, stem, flowers and fruit and have an expert confirm (booklet guidance)." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ५८–५९): वेत पूर्वाषाढेसाठी; विणकाम/हस्तकला व परिसरातील उपयोग; वेत/वेतमुळाचा उल्लेख व छायाचित्र. पर्याय अशोक.", "en": "**Book entry** (original book, pp. 58–59): Vet for Purva Ashadha; weaving, crafts and local uses; the cane and its root are mentioned and pictured. Alternative: Ashok.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत विसाव्या क्रमांकावर 'वेत' — एकमत.", "en": "**Website:** 'Vet' is listed twentieth — consistent." }
+    ],
+    "botanical": [
+      { "mr": "वनस्पतिशास्त्रीय वर्णन, वितरण, उंची, फुलोरा — माहिती अद्याप भरलेली नाही.", "en": "Botanical description, distribution, height and flowering — not yet added.", "tag": "unavailable" }
+    ],
+    "cultivation": [
+      { "mr": "**नर्सरीसाठी:** प्रजातीप्रमाणे ओलावा, आधार व वाढीची जागा बदलते (पुस्तिकेनुसार).", "en": "**For the nursery:** moisture, support and space needs vary by species (per booklet)." },
+      { "mr": "सर्व लागवड तपशील: माहिती उपलब्ध नाही", "en": "All cultivation details: not yet available.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "काही वेत प्रजातींचे लवचिक खोड टोपल्या, फर्निचर, चटया व हस्तकलेत वापरले जाते (पुस्तिकेनुसार).", "en": "The flexible stems of some cane species are used for baskets, furniture, mats and crafts (per booklet).", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "माहिती उपलब्ध नाही — प्रजाती तपशीलानंतर भरावे.", "en": "No information available yet — to be added with species details.", "tag": "unavailable" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ५८–५९ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 58–59 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "ओळख अनिश्चिततेची नोंद", "en": "Note on identity uncertainty" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/vet.html", "detail": { "mr": "वेत पान", "en": "Vet page" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

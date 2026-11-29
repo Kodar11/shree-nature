@@ -1,0 +1,84 @@
+{
+  "slug": "ashwini",
+  "number": 1,
+  "notionPageId": "420b127745aa81f38f06e512abe0ea5e",
+  "name": { "mr": "अश्विनी", "en": "Ashwini" },
+  "rashi": { "mr": "मेष", "en": "Mesha (Aries)" },
+  "deity": { "mr": "अश्विनीकुमार", "en": "Ashwini Kumaras" },
+  "tree": {
+    "mr": "कुचला / काजरा",
+    "en": "Strychnine tree, Poison nut",
+    "botanicalName": "Strychnos nux-vomica",
+    "family": "Loganiaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "alternativeTrees": { "mr": "अडुळसा / वासा (पुस्तक व दाते सहमत)", "en": "Adulsa / Vasa (*Justicia adhatoda*) — book and Date table agree" },
+  "kshemkarTree": "जांभळी",
+  "dharyaushadhi": "आघाडा",
+  "bookPages": "२०–२१",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: कुचला · दाते: कुचला · वेबसाइट: कुचला — सहमत", "en": "Book: Kuchla · Date table: Kuchla · Website: Kuchla — all agree" },
+  "summary": {
+    "intro": { "mr": "अश्विनी हे २७ नक्षत्रांपैकी पहिले नक्षत्र. रास मेष; देवता अश्विनीकुमार — देवांचे वैद्य मानले जाणारे जुळे.", "en": "Ashwini is the first of the 27 Nakshatras. Rashi: Mesha; deity: the Ashwini Kumaras — twins traditionally regarded as physicians of the gods." },
+    "tree": { "mr": "कुचला / काजरा (*Strychnos nux-vomica*). चकचकीत पाने आणि नारिंगी गोल फळांतील चपट्या, चकतीसारख्या बिया ही ओळख.", "en": "Kuchla / Kajra (*Strychnos nux-vomica*). Recognised by glossy leaves and round orange fruits holding flat, disc-like seeds." },
+    "tradition": { "mr": "'वाढदिवसाचे झाड' पुस्तकात कुचला हा अश्विनीचा आराध्यवृक्ष दिला आहे; कुचला न मिळाल्यास अडुळसा लावण्याचा पर्याय सांगितला आहे.", "en": "The book 'Vadhdivsache Zaad' names Kuchla as the tree of Ashwini, and suggests Adulsa as an alternative when Kuchla is unavailable." },
+    "ecology": { "mr": "बियांमध्ये स्ट्रिक्निन हे अत्यंत विषारी अल्कलॉइड असते. त्यामुळे हा वृक्ष सौंदर्यापेक्षा 'सावधगिरीने लावायचा' वृक्ष आहे.", "en": "The seeds contain strychnine, a highly toxic alkaloid — this is a tree to plant with care rather than for ornament." }
+  },
+  "safety": { "mr": "कुचल्याच्या बिया व भाग अत्यंत विषारी आहेत. घरगुती औषध म्हणून वापरू नका; लहान मुले व जनावरांपासून दूर लावा.", "en": "Kuchla seeds and other parts are highly poisonous. Never use them as a home remedy; plant away from children and livestock." },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** अश्विनी — अश्विनीकुमारांशी संबंधित नाव.", "en": "**Name:** Ashwini — associated with the Ashwini Kumaras.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मेष · अश्विनीकुमार (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Mesha · Ashwini Kumaras (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** प्रचलित ओळखीनुसार मेष तारकासमूहातील β व γ Arietis हे तारे.", "en": "**In the sky:** commonly identified with the stars β and γ Arietis in the constellation Aries.", "tag": "researching" },
+      { "mr": "पौराणिक कथा किंवा ज्योतिषीय फलित येथे दिलेले नाही; स्रोत मिळाल्यावरच जोडावे.", "en": "Mythological stories and astrological predictions are intentionally not included; they will be added only with sources." }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** कुचला; कोकणात काजरा", "en": "**Marathi name:** Kuchla; called Kajra in the Konkan" },
+      { "mr": "**इतर नावे:** कुचला (हिंदी) · Nux-vomica — इतर प्रादेशिक नावे संशोधनाधीन", "en": "**Other names:** Kuchla (Hindi) · Nux-vomica — other regional names being researched", "tag": "researching" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Strychnos nux-vomica* L. · Loganiaceae", "en": "**Botanical name / family:** *Strychnos nux-vomica* L. · Loganiaceae" },
+      { "mr": "**प्रकार:** मध्यम आकाराचा पानगळी वृक्ष", "en": "**Type:** medium-sized deciduous tree" },
+      { "mr": "**ओळख:** समोरासमोर, चकचकीत, पायथ्यापासून ३–५ शिरा असलेली पाने; लहान हिरवट-पांढरी फुले; नारिंगी, कठीण कवचाची गोल फळे; आत रेशमी, चपट्या चकतीसारख्या बिया.", "en": "**Identification:** opposite, glossy leaves with 3–5 veins from the base; small greenish-white flowers; round, hard-shelled orange fruits; silky, flat, disc-shaped seeds inside." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने २०–२१): कुचला हा अश्विनीचा आराध्यवृक्ष; बिया व इतर भागांचे पारंपरिक औषधी उल्लेख; कुचला उपलब्ध नसल्यास **अडुळसा / वासा** (*Justicia adhatoda*) लावण्याचा पर्याय.", "en": "**Book entry** (original book, pp. 20–21): Kuchla is the revered tree of Ashwini; traditional medicinal mentions of seeds and other parts; if Kuchla is unavailable, plant **Adulsa / Vasa** (*Justicia adhatoda*).", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** Siddhanath Nursery यादीतही कुचला पहिल्या क्रमांकावर आहे.", "en": "**Website:** the Siddhanath Nursery list also places Kuchla first.", "tag": "traditional" },
+      { "mr": "प्रादेशिक परंपरा व कथा: माहिती उपलब्ध नाही", "en": "Regional traditions and stories: no information available yet.", "tag": "unavailable" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारत व दक्षिण-पूर्व आशिया; कोरडी व आर्द्र पानगळी जंगले.", "en": "**Native range:** India and South-East Asia; dry and moist deciduous forests.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** कोकण व पश्चिम घाटात 'काजरा' नावाने आढळतो.", "en": "**Maharashtra / Konkan:** found in the Konkan and Western Ghats under the name 'Kajra'.", "tag": "researching" },
+      { "mr": "**उंची:** साधारण १०–१५ मीटर.", "en": "**Height:** roughly 10–15 m.", "tag": "researching" },
+      { "mr": "**फुलोरा / फळधारणा:** उन्हाळ्यात फुले; फळे पुढील हिवाळ्यापर्यंत पिकतात.", "en": "**Flowering / fruiting:** flowers in summer; fruits ripen by the following winter.", "tag": "researching" },
+      { "mr": "**वाढ:** मंद.", "en": "**Growth:** slow." }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / सूर्यप्रकाश:** उष्ण, निम-कोरडे ते दमट; पूर्ण सूर्यप्रकाश.", "en": "**Climate / sunlight:** warm, semi-dry to humid; full sun." },
+      { "mr": "**माती / निचरा:** निचऱ्याची, खडकाळ ते मध्यम जमीन चालते; पाणी साचू देऊ नये.", "en": "**Soil / drainage:** well-drained, rocky to medium soil; do not allow waterlogging." },
+      { "mr": "**पाणी:** रोप लहान असताना आठवड्यातून १–२ वेळा; स्थापन झाल्यावर पावसावर.", "en": "**Watering:** 1–2 times a week while young; rain-fed once established.", "tag": "researching" },
+      { "mr": "**बिया:** पिकलेल्या फळांतून बिया काढताना **हातमोजे वापरा**; गर धुवून बिया ताज्या पेराव्यात. उगवण मंद (अनेक आठवडे).", "en": "**Seeds:** **wear gloves** when removing seeds from ripe fruit; wash off the pulp and sow fresh. Germination is slow (several weeks).", "tag": "researching" },
+      { "mr": "**कुंडी की जमीन:** कायमस्वरूपी कुंडीसाठी योग्य नाही; रोपवाटिकेत पिशवीत वाढवून जमिनीत लावा.", "en": "**Pot or ground:** not suitable for a permanent pot; raise in a nursery bag and transplant into the ground." },
+      { "mr": "**जागा:** घर, शाळा, खेळाची जागा व गोठ्यापासून दूर — फळे/बिया मुले किंवा जनावरे खाऊ नयेत.", "en": "**Location:** away from homes, schools, play areas and cattle sheds — children or animals must not eat the fruit or seeds." },
+      { "mr": "**कीड-रोग / छाटणी:** माहिती उपलब्ध नाही", "en": "**Pests / pruning:** no information available yet.", "tag": "unavailable" },
+      { "mr": "**पर्याय — अडुळसा (*Justicia adhatoda*, Acanthaceae):** १–३ मीटरचे झुडूप; छाटकलमांनी सहज लागते; कुंडीत किंवा कुंपणाला लावता येते; सूर्यप्रकाश ते अर्धसावली.", "en": "**Alternative — Adulsa (*Justicia adhatoda*, Acanthaceae):** a 1–3 m shrub; roots easily from cuttings; suits a pot or hedge; full sun to partial shade." }
+    ],
+    "uses": [
+      { "mr": "**पारंपरिक औषधी उल्लेख:** बियांचा पारंपरिक औषधनिर्मितीत उल्लेख आहे — हा वैद्यकीय सल्ला नाही.", "en": "**Traditional medicinal mentions:** the seeds appear in traditional medicine preparations — this is not medical advice.", "tag": "traditional" },
+      { "mr": "**वैज्ञानिक तथ्य:** बियांमध्ये स्ट्रिक्निन व ब्रुसिन हे विषारी अल्कलॉइड असतात.", "en": "**Scientific fact:** the seeds contain the toxic alkaloids strychnine and brucine.", "tag": "researching" },
+      { "mr": "**खाद्य उपयोग:** नाही — **अखाद्य व विषारी**.", "en": "**Edible use:** none — **inedible and poisonous**." }
+    ],
+    "ecology": [
+      { "mr": "पानगळी जंगलांतील स्थानिक वृक्ष; फुले कीटकांना आकर्षित करतात.", "en": "A native tree of deciduous forests; its flowers attract insects." },
+      { "mr": "पक्षी/प्राणी संबंध: माहिती उपलब्ध नाही", "en": "Bird / animal relationships: no information available yet.", "tag": "unavailable" },
+      { "mr": "स्थानिक वनरोपणात लावताना वस्तीपासून दूर जागा निवडावी.", "en": "When used in native reforestation, choose sites away from habitation." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने २०–२१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 20–21 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "Botanical Name, पर्यायी वृक्ष", "en": "Botanical name, alternative tree" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/kuchala.html", "detail": { "mr": "कुचला पान (२२ नोव्हेंबर २०२६ रोजी पाहिले)", "en": "Kuchla page (accessed 22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

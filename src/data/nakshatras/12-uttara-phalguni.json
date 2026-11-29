@@ -1,0 +1,75 @@
+{
+  "slug": "uttara-phalguni",
+  "number": 12,
+  "notionPageId": "420b127745aa81fdb10bedd920f693d4",
+  "name": { "mr": "उत्तराफाल्गुनी", "en": "Uttara Phalguni" },
+  "rashi": { "mr": "सिंह / कन्या", "en": "Simha / Kanya (Leo / Virgo)" },
+  "deity": { "mr": "अर्यमन", "en": "Aryaman" },
+  "tree": {
+    "mr": "पायरी / पिंपरी (प्लक्ष)",
+    "en": "Pakur / Plaksha fig",
+    "sanskrit": "प्लक्ष",
+    "botanicalName": "Ficus lacor",
+    "botanicalNote": { "mr": "मूळ पुस्तकानुसार पायरी = प्लक्ष = Ficus lacor (POWO: स्वीकृत प्रजाती). Notion पानातील जुनी नोंद: मातृवृक्षाच्या नमुन्यावरून वनस्पतिशास्त्रज्ञांकडून खात्री होईपर्यंत अंतिम नाव निवडलेले नाही. वेबसाइट Ficus rumphii देते — वेगळी प्रजाती.", "en": "Per the original book, Payri = Plaksha = Ficus lacor (accepted species per POWO). An older note on the Notion page says the final name should await a botanist's confirmation from a mother-tree specimen. The website gives Ficus rumphii — a different species." },
+    "family": "Moraceae",
+    "type": [{ "mr": "संशोधनाधीन", "en": "Under research" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: तुळस किंवा क्षेमकारी अर्जुन", "en": "Book: Tulsi (holy basil) or Arjuna" },
+  "kshemkarTree": "अर्जुन, तुळस",
+  "dharyaushadhi": "कडू पडवळ",
+  "bookPages": "४२–४३",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: पायरी (पिंपरी, प्लक्ष) — Ficus lacor · दाते: पायरी · वेबसाइट: पिपर (Ficus rumphii). जोडणी तिन्ही स्रोतांत सहमत. शास्त्रीय नाव: पुस्तक Ficus lacor (POWO नुसार स्वीकृत प्रजाती); वेबसाइट Ficus rumphii — वेगळी प्रजाती, कमी विश्वासार्ह स्रोत.", "en": "Book: Payri (Pimpri, Plaksha) — Ficus lacor · Date table: Payri · Website: Pipar (Ficus rumphii). The association agrees across all three. Botanical name: the book's Ficus lacor (accepted per POWO); the website's Ficus rumphii is a different species from a less reliable source." },
+  "summary": {
+    "intro": { "mr": "उत्तराफाल्गुनी हे बारावे नक्षत्र. रास सिंह/कन्या; देवता अर्यमन.", "en": "Uttara Phalguni is the twelfth Nakshatra. Rashi: Simha/Kanya; deity: Aryaman." },
+    "tree": { "mr": "पायरी / पिंपरी, एक *Ficus* (उंबर-वड कुळातील) प्रजाती — मूळ पुस्तकानुसार *Ficus lacor*. स्थानिक नमुन्यावरून अंतिम खात्री बाकी.", "en": "Payri / Pimpri, a *Ficus* (fig-family) species — *Ficus lacor* according to the original book. Final confirmation from a local specimen is pending." },
+    "tradition": { "mr": "पुस्तकात उत्तराफाल्गुनीसाठी पायरी (पिंपरी); तुळशीचाही उल्लेख/छायाचित्र. वेबसाइट वेगळे शास्त्रीय नाव देते.", "en": "The book gives Payri (Pimpri) for Uttara Phalguni, with Tulsi also mentioned and pictured. The website gives a different botanical name." },
+    "ecology": { "mr": "*Ficus* प्रजाती सामान्यतः पक्षी-प्राण्यांसाठी महत्त्वाचे अन्नस्रोत. मात्र या वृक्षाचे नेमके गुणधर्म प्रजाती निश्चितीनंतरच सांगता येतील.", "en": "*Ficus* species are generally important food sources for birds and animals, but this tree's specific traits can be described only once the species is confirmed." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** उत्तराफाल्गुनी — फाल्गुनी जोडीतील दुसरे (उत्तर). वेबसाइट याला 'उत्तरा' म्हणते.", "en": "**Name:** Uttara Phalguni — the second ('uttara') of the Phalguni pair. The website calls it 'Uttara'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** सिंह / कन्या · अर्यमन (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Simha / Kanya · Aryaman (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** सिंह तारकासमूहातील Denebola (β Leonis).", "en": "**In the sky:** Denebola (β Leonis) in Leo.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** पायरी, पिंपरी (पुस्तक); पिपर (वेबसाइट)", "en": "**Marathi name:** Payri, Pimpri (book); Pipar (website)" },
+      { "mr": "**शास्त्रीय नाव:** *Ficus lacor* Buch.-Ham. (मूळ पुस्तक; POWO नुसार स्वीकृत प्रजाती). पुस्तिका: *Ficus* sp. — 'अचूक प्रजातीची स्थानिक नमुन्यावरून खात्री करणे आवश्यक'. वेबसाइट: *Ficus rumphii* (विश्वासार्हता कमी).", "en": "**Botanical name:** *Ficus lacor* Buch.-Ham. (original book; accepted species per POWO). Booklet: *Ficus* sp. — 'exact species must be confirmed from a local specimen'. Website: *Ficus rumphii* (low reliability).", "tag": "researching" },
+      { "mr": "**कुळ:** Moraceae", "en": "**Family:** Moraceae" },
+      { "mr": "**ओळख कशी निश्चित करावी (पुस्तिकेची सूचना):** मातृवृक्षाचे पान, फळ व फांदीचे छायाचित्र नोंदवा; स्थानिक वनस्पतिशास्त्रज्ञ/वनविभागाकडून पुष्टी मिळाल्यावरच botanical label छापा.", "en": "**How to confirm identity (booklet guidance):** photograph the mother tree's leaf, fruit and branch; print a botanical label only after confirmation by a local botanist or the forest department." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ४२–४३): उत्तराफाल्गुनीसाठी पायरी (पिंपरी); पायरी/पिंपरी आणि तुळशीचा उल्लेख/छायाचित्र.", "en": "**Book entry** (original book, pp. 42–43): Payri (Pimpri) for Uttara Phalguni; Payri / Pimpri and Tulsi are mentioned and pictured.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** 'पिपर' उप-पान — 'उत्तरा नक्षत्राचा अधिकृत नक्षत्र वृक्ष', *Ficus rumphii*.", "en": "**Website:** its 'Pipar' page calls it 'the official tree of Uttara Nakshatra', *Ficus rumphii*.", "tag": "conflict" },
+      { "mr": "पुस्तकानुसार पर्याय: तुळस किंवा क्षेमकारी अर्जुन.", "en": "Book alternatives: Tulsi or Arjuna.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "प्रजाती-विशिष्ट उंची, वितरण, फुलोरा-फळधारणा यांची माहिती अद्याप दिलेली नाही.", "en": "Species-specific height, distribution and flowering/fruiting information has not yet been added.", "tag": "unavailable" },
+      { "mr": "**POWO (Ficus lacor):** मूळ प्रदेश भारतीय उपखंड ते इंडो-चायना; आर्द्र उष्णकटिबंधीय वृक्ष.", "en": "**POWO (Ficus lacor):** native from the Indian subcontinent to Indo-China; a tree of the wet tropics.", "tag": "verified" },
+      { "mr": "सामान्य *Ficus* वैशिष्ट्ये: तोडल्यावर पांढरा चीक; फुले बंद 'फळात' (syconium); विशिष्ट गांधीलमाश्यांकडून परागीभवन.", "en": "General *Ficus* traits: white latex when broken; flowers enclosed inside the 'fruit' (syconium); pollinated by specific fig wasps.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**नर्सरीसाठी:** प्रजाती निश्चित होईपर्यंत या नावाने रोप विकू नये किंवा शास्त्रीय नावाचे लेबल छापू नये (पुस्तिकेची सूचना).", "en": "**For the nursery:** do not sell saplings under this name or print botanical labels until the species is confirmed (booklet guidance)." },
+      { "mr": "सामान्य *Ficus* पद्धत: फांदीचे छाटकलम किंवा गुटी कलम; मोकळी जागा; पाया-पाइपलाइनपासून दूर.", "en": "General *Ficus* method: branch cuttings or air-layering; open space; away from foundations and pipelines.", "tag": "researching" },
+      { "mr": "प्रजाती-विशिष्ट माती, पाणी, कुंडी, कीड-रोग: माहिती उपलब्ध नाही", "en": "Species-specific soil, water, pot and pest information: not available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "पुस्तिकेनुसार: उपयोग व गुणधर्म ठरवण्यापूर्वी शास्त्रीय ओळख निश्चित करावी.", "en": "Per the booklet: confirm the botanical identity before describing uses or properties." },
+      { "mr": "पारंपरिक/खाद्य उपयोग: माहिती उपलब्ध नाही", "en": "Traditional / food uses: no information available yet.", "tag": "unavailable" }
+    ],
+    "ecology": [
+      { "mr": "*Ficus* वृक्ष सामान्यतः फळे खाणाऱ्या पक्षी-वटवाघळांसाठी महत्त्वाचे.", "en": "*Ficus* trees are generally important for fruit-eating birds and bats.", "tag": "researching" },
+      { "mr": "प्रजाती-विशिष्ट माहिती: माहिती उपलब्ध नाही", "en": "Species-specific information: not available yet.", "tag": "unavailable" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ४२–४३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 42–43 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "ओळख निश्चितीची सूचना", "en": "Identity-confirmation guidance" } },
+    { "sourceId": "powo-ficus-lacor", "url": "https://powo.science.kew.org/taxon/853069-1", "detail": { "mr": "Ficus lacor स्वीकृत प्रजाती (२६ नोव्हेंबर २०२६)", "en": "Ficus lacor accepted species (26 Nov 2026)" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/pipar.html", "detail": { "mr": "पिपर पान (२२ नोव्हेंबर २०२६ रोजी तपासले)", "en": "Pipar page (checked 22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

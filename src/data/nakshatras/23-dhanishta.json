@@ -1,0 +1,76 @@
+{
+  "slug": "dhanishta",
+  "number": 23,
+  "notionPageId": "420b127745aa81d78843cb3d10af93da",
+  "name": { "mr": "धनिष्ठा", "en": "Dhanishta" },
+  "rashi": { "mr": "मकर / कुंभ", "en": "Makara / Kumbha (Capricorn / Aquarius)" },
+  "deity": { "mr": "अष्टवसू", "en": "The eight Vasus" },
+  "tree": {
+    "mr": "शमी",
+    "en": "Khejri, Ghaf",
+    "botanicalName": "Prosopis cineraria",
+    "botanicalNote": { "mr": "आक्रमक 'वेडी बाभूळ' (Prosopis juliflora) ही वेगळी प्रजाती आहे.", "en": "Not to be confused with the invasive 'Vedi Babhul' (Prosopis juliflora), a different species." },
+    "family": "Fabaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "kshemkarTree": "कडुलिंब",
+  "dharyaushadhi": "माका",
+  "bookPages": "६४–६५",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: शमी · दाते: शमी · वेबसाइट: शमी — सहमत", "en": "Book: Shami · Date table: Shami · Website: Shami — all agree" },
+  "summary": {
+    "intro": { "mr": "धनिष्ठा हे तेविसावे नक्षत्र; 'धनवान'. रास मकर/कुंभ; देवता अष्टवसू.", "en": "Dhanishta is the twenty-third Nakshatra — 'the wealthy'. Rashi: Makara/Kumbha; deity: the eight Vasus." },
+    "tree": { "mr": "शमी (*Prosopis cineraria*). काटेरी फांद्या, बारीक द्विपिच्छ पाने आणि लांब शेंगा — कोरड्या प्रदेशातील वृक्ष.", "en": "Shami (*Prosopis cineraria*). Thorny branches, fine bipinnate leaves and long pods — a tree of dry lands." },
+    "tradition": { "mr": "पुस्तकात शमी धनिष्ठेचा वृक्ष; शेंगा, लाकूड, पर्यावरणीय व सांस्कृतिक संदर्भ. दसऱ्याला शमीपूजनाची परंपरा.", "en": "The book names Shami as the tree of Dhanishta, noting its pods, wood, ecology and cultural role. Shami is worshipped on Dussehra." },
+    "ecology": { "mr": "अतिशय खोल मुळांमुळे वाळवंटातही तग धरतो; राजस्थानचा राज्यवृक्ष.", "en": "Very deep roots let it survive even in desert; it is the state tree of Rajasthan." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** धनिष्ठा — 'सर्वाधिक धनवान'.", "en": "**Name:** Dhanishta — 'the most wealthy'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मकर / कुंभ · अष्टवसू (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Makara / Kumbha · the eight Vasus (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** Delphinus तारकासमूहातील चार प्रमुख तारे.", "en": "**In the sky:** the four main stars of Delphinus.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** शमी · **राजस्थानी:** खेजडी · **English:** Khejri, Ghaf", "en": "**Marathi name:** Shami · **Rajasthani:** Khejri · **English:** Khejri, Ghaf" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Prosopis cineraria* (L.) Druce · Fabaceae", "en": "**Botanical name / family:** *Prosopis cineraria* (L.) Druce · Fabaceae" },
+      { "mr": "**प्रकार:** काटेरी, लहान-मध्यम वृक्ष; कोरड्या हंगामात अंशतः पानगळ", "en": "**Type:** thorny small-to-medium tree; partly leafless in the dry season", "tag": "researching" },
+      { "mr": "**ओळख:** खोड व फांद्यांवर काटे; द्विपिच्छ बारीक पाने; फिकट पिवळ्या फुलांचे तुरे; लांब, दंडगोल शेंगा (सांगरी).", "en": "**Identification:** thorns on trunk and branches; fine bipinnate leaves; spikes of pale yellow flowers; long cylindrical pods (sangri)." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ६४–६५): शमी धनिष्ठेसाठी; शेंगा, लाकूड, पर्यावरणीय महत्त्व व पारंपरिक सांस्कृतिक संदर्भ.", "en": "**Book entry** (original book, pp. 64–65): Shami for Dhanishta; pods, wood, ecological value and traditional cultural references.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत तेविसाव्या क्रमांकावर शमी — एकमत.", "en": "**Website:** Shami is listed twenty-third — consistent." },
+      { "mr": "विजयादशमीला शमीपूजन; महाभारतातील पांडवांनी शस्त्रे शमीवृक्षावर ठेवल्याची कथा प्रचलित.", "en": "Shami is worshipped on Vijayadashami; a well-known Mahabharata story tells of the Pandavas hiding their weapons in a Shami tree.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**वितरण:** पश्चिम आशिया ते भारताचे कोरडे-अर्धकोरडे प्रदेश (राजस्थान, गुजरात, दख्खन).", "en": "**Distribution:** West Asia to India's arid and semi-arid regions (Rajasthan, Gujarat, the Deccan).", "tag": "researching" },
+      { "mr": "**महाराष्ट्र / कोकण:** देशावरच्या कोरड्या भागात आढळतो; कोकणातील अतिपावसाचा नैसर्गिक अधिवास नाही.", "en": "**Maharashtra / Konkan:** found in the dry Desh plateau; the high-rainfall Konkan is not its natural habitat.", "tag": "researching" },
+      { "mr": "**उंची:** साधारण ३–५ मीटर, क्वचित अधिक.", "en": "**Height:** roughly 3–5 m, occasionally more.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्ण व कोरडे; पूर्ण सूर्यप्रकाश (पुस्तिकेनुसार).", "en": "**Climate / light:** hot and dry; full sun (per booklet)." },
+      { "mr": "**माती / निचरा:** उत्तम निचरा अत्यावश्यक — कोकणात उंच वाळूमिश्रित/मुरमाड जागा निवडा; पाणी साचणारी जागा टाळा.", "en": "**Soil / drainage:** excellent drainage is essential — in the Konkan pick raised sandy or gravelly ground and avoid wet spots.", "tag": "researching" },
+      { "mr": "**पाणी:** रोप लहान असतानाच; नंतर कमी (पुस्तिकेनुसार).", "en": "**Watering:** only while young; little afterwards (per booklet)." },
+      { "mr": "**बिया:** कठीण कवच; पेरणीपूर्वी गरम पाणी किंवा कवच घासणे (scarification) — बाभूळवर्गीय बियांसाठी प्रचलित.", "en": "**Seeds:** hard-coated; treat with hot water or scarify before sowing — standard for acacia-type seeds.", "tag": "researching" },
+      { "mr": "**कुंडी:** खोल सोटमूळ असल्याने लहान वयातच जमिनीत लावा; कायमस्वरूपी कुंडी योग्य नाही.", "en": "**Pot:** with its deep taproot, plant out young; not suited to a permanent pot.", "tag": "researching" },
+      { "mr": "**वाढ:** मंद.", "en": "**Growth:** slow." }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** राजस्थानात कोवळ्या शेंगा 'सांगरी' भाजी म्हणून; पाने चाऱ्यासाठी.", "en": "**Food:** in Rajasthan young pods are cooked as 'sangri'; leaves are used as fodder.", "tag": "researching" },
+      { "mr": "लाकूड इंधन व साधारण वापरासाठी.", "en": "Wood for fuel and general use." },
+      { "mr": "धार्मिक: शमीपत्र पूजा.", "en": "Religious: Shami leaves offered in worship.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "मातीची धूप कमी करणे, सावली व चारा (पुस्तिकेनुसार).", "en": "Reduces soil erosion and provides shade and fodder (per booklet)." },
+      { "mr": "शिंबावर्गीय — कोरड्या शेतीत कृषीवनीकरणासाठी पारंपरिक वृक्ष.", "en": "A legume — a traditional agroforestry tree in dryland farming.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ६४–६५ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 64–65 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/shami.html", "detail": { "mr": "शमी पान (२२ नोव्हेंबर २०२६)", "en": "Shami page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

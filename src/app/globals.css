@@ -1,0 +1,146 @@
+@import "tailwindcss";
+
+/* Shree Nature design tokens — derived from the brand logo. */
+@theme {
+  --color-forest: #173d2d;
+  --color-forest-700: #1f4d39;
+  --color-forest-600: #2a5f47;
+  --color-forest-900: #0f2a1f;
+  --color-cream: #f5f2e8;
+  --color-cream-50: #fbfaf5;
+  --color-cream-200: #ebe5d3;
+  --color-sage: #a6b79a;
+  --color-sage-100: #e4eadf;
+  --color-sage-300: #c6d2bd;
+  --color-gold: #b9a16b;
+  --color-gold-100: #f3ecd9;
+  --color-gold-700: #7d6a3e;
+  --color-charcoal: #29352d;
+  --color-muted: #5b6b5f;
+  --color-line: #ddd6c2;
+  --color-danger: #9b2c2c;
+  --color-danger-50: #fbecea;
+
+  --font-serif: var(--font-fraunces), var(--font-noto-serif-deva), Georgia, serif;
+  --font-sans: var(--font-mukta), system-ui, sans-serif;
+
+  --radius-card: 1rem;
+  --shadow-soft: 0 1px 2px rgb(23 61 45 / 0.06), 0 8px 24px -12px rgb(23 61 45 / 0.18);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-cream);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-serif);
+    color: var(--color-forest);
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+  }
+  :lang(mr) h1,
+  :lang(mr) h2,
+  :lang(mr) h3 {
+    line-height: 1.4;
+    letter-spacing: 0;
+  }
+  :lang(mr) body {
+    line-height: 1.8;
+  }
+  a {
+    text-underline-offset: 3px;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--color-sage-300);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .container-page {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 76rem;
+    padding-inline: 1rem;
+  }
+  @media (min-width: 640px) {
+    .container-page {
+      padding-inline: 1.5rem;
+    }
+  }
+  .prose-sn {
+    max-width: 44rem;
+  }
+  .prose-sn h2 {
+    font-size: 1.6rem;
+    margin: 2.25rem 0 0.75rem;
+  }
+  .prose-sn h3 {
+    font-size: 1.25rem;
+    margin: 1.75rem 0 0.5rem;
+  }
+  .prose-sn p,
+  .prose-sn ul,
+  .prose-sn ol {
+    margin: 0 0 1rem;
+  }
+  .prose-sn ul {
+    list-style: disc;
+    padding-left: 1.25rem;
+  }
+  .prose-sn ol {
+    list-style: decimal;
+    padding-left: 1.25rem;
+  }
+  .prose-sn li {
+    margin: 0.25rem 0;
+  }
+  .prose-sn a {
+    color: var(--color-forest);
+    text-decoration: underline;
+  }
+  .prose-sn blockquote {
+    border-left: 3px solid var(--color-gold);
+    padding-left: 1rem;
+    color: var(--color-muted);
+    margin: 1.25rem 0;
+  }
+  .prose-sn strong {
+    color: var(--color-forest);
+  }
+  .star-field {
+    background-image:
+      radial-gradient(1.5px 1.5px at 20% 30%, rgb(255 255 255 / 0.9), transparent),
+      radial-gradient(1px 1px at 70% 20%, rgb(255 255 255 / 0.7), transparent),
+      radial-gradient(1.5px 1.5px at 85% 60%, rgb(255 255 255 / 0.8), transparent),
+      radial-gradient(1px 1px at 40% 75%, rgb(255 255 255 / 0.6), transparent),
+      radial-gradient(1px 1px at 10% 85%, rgb(255 255 255 / 0.5), transparent);
+  }
+}

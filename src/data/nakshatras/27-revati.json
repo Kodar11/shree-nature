@@ -1,0 +1,76 @@
+{
+  "slug": "revati",
+  "number": 27,
+  "notionPageId": "420b127745aa81469709c361d3dd6f84",
+  "name": { "mr": "रेवती", "en": "Revati" },
+  "rashi": { "mr": "मीन", "en": "Meena (Pisces)" },
+  "deity": { "mr": "पूषा", "en": "Pushan" },
+  "tree": {
+    "mr": "मोह",
+    "en": "Mahua, Indian butter tree",
+    "botanicalName": "Madhuca longifolia",
+    "botanicalNote": { "mr": "syn. Madhuca indica", "en": "syn. Madhuca indica" },
+    "family": "Sapotaceae",
+    "type": [{ "mr": "पानगळी वृक्ष", "en": "Deciduous tree" }]
+  },
+  "alternativeTrees": { "mr": "पुस्तक: ज्येष्ठमध किंवा चिंच · दाते: ज्येष्ठमध, चिंच", "en": "Book: Jeshthamadh (liquorice) or Chinch (tamarind) · Date table: Jeshthamadh, Chinch" },
+  "kshemkarTree": "उंबर",
+  "dharyaushadhi": "पिंपळ",
+  "bookPages": "७२–७३",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: मोह · दाते: मोह · वेबसाइट: मोह — सहमत", "en": "Book: Moh · Date table: Moh · Website: Moh — all agree" },
+  "summary": {
+    "intro": { "mr": "रेवती हे सत्ताविसावे व शेवटचे नक्षत्र; 'समृद्ध'. रास मीन; देवता पूषा.", "en": "Revati is the twenty-seventh and final Nakshatra — 'the prosperous'. Rashi: Meena; deity: Pushan." },
+    "tree": { "mr": "मोह (*Madhuca longifolia*). फांद्यांच्या टोकांना गुच्छात पाने; उन्हाळ्याच्या सुरुवातीला रात्री गळणारी मांसल, मधाळ फिकट फुले.", "en": "Mahua (*Madhuca longifolia*). Leaves clustered at branch tips; fleshy, honey-sweet pale flowers that drop at night in early summer." },
+    "tradition": { "mr": "पुस्तकात मोह रेवतीचा वृक्ष; फुले, फळे, बिया व त्यांचे ग्रामीण उपयोग वर्णन; चिंचेचाही संदर्भ/छायाचित्र.", "en": "The book names Mahua as the tree of Revati, describing the rural uses of its flowers, fruit and seeds; tamarind is also referenced and pictured." },
+    "ecology": { "mr": "मध्य भारतातील आदिवासी समुदायांच्या उपजीविकेत महत्त्वाचा वृक्ष; रात्री उमलणारी फुले वटवाघळे खातात व परागीभवन करतात.", "en": "A key livelihood tree for tribal communities of central India; bats feed on and pollinate its night-opening flowers." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** रेवती — 'समृद्ध, संपन्न'.", "en": "**Name:** Revati — 'prosperous, abundant'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मीन · पूषा (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Meena · Pushan (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** मीन तारकासमूहातील ζ Piscium.", "en": "**In the sky:** ζ Piscium in Pisces.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मोह (पुस्तक):** *Madhuca longifolia* (J.Koenig ex L.) J.F.Macbr. · Sapotaceae · पानगळी (अंशतः) वृक्ष; जाड लंबट पाने टोकांवर गुच्छात; मांसल फिकट फुले; हिरवी फळे.", "en": "**Mahua (book):** *Madhuca longifolia* (J.Koenig ex L.) J.F.Macbr. · Sapotaceae · (partly) deciduous tree; thick oblong leaves clustered at tips; fleshy pale flowers; green fruit." },
+      { "mr": "**चिंच (पुस्तकातील संदर्भ):** *Tamarindus indica* L. · Fabaceae · सदाहरित मोठा वृक्ष; बारीक पर्णिकांची संयुक्त पाने; तपकिरी वक्र शेंगा.", "en": "**Tamarind (book reference):** *Tamarindus indica* L. · Fabaceae · large evergreen; compound leaves of small leaflets; curved brown pods." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ७२–७३): मोह रेवतीसाठी; मोहाची फुले, फळे, बिया व त्यांचे पारंपरिक/ग्रामीण उपयोग; ज्येष्ठमध किंवा चिंच पर्याय.", "en": "**Book entry** (original book, pp. 72–73): Mahua for Revati; its flowers, fruit, seeds and traditional rural uses; liquorice or tamarind as alternatives.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत सत्ताविसाव्या क्रमांकावर मोह — एकमत.", "en": "**Website:** Mahua is listed twenty-seventh — consistent." }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** भारतीय उपखंड.", "en": "**Native range:** Indian subcontinent.", "tag": "researching" },
+      { "mr": "**महाराष्ट्र:** विदर्भ व उत्तर महाराष्ट्रातील पानगळी जंगलांत सामान्य; कोकणात कमी.", "en": "**Maharashtra:** common in the deciduous forests of Vidarbha and north Maharashtra; less so in the Konkan.", "tag": "researching" },
+      { "mr": "**उंची:** १५–२० मीटर.", "en": "**Height:** 15–20 m.", "tag": "researching" },
+      { "mr": "**फुलोरा:** फेब्रुवारी–एप्रिल, बहुतेक पाने गळलेल्या अवस्थेत.", "en": "**Flowering:** February–April, mostly while leafless.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान / प्रकाश:** उष्णकटिबंधीय; मोठी जागा व सूर्यप्रकाश (पुस्तिकेनुसार).", "en": "**Climate / light:** tropical; needs space and sun (per booklet)." },
+      { "mr": "**माती / पाणी:** निचऱ्याची जमीन; स्थापन झाल्यावर कमी पाण्यात तग धरतो (पुस्तिकेनुसार).", "en": "**Soil / water:** well-drained soil; copes with little water once established (per booklet)." },
+      { "mr": "**बिया:** लवकर उगवणक्षमता गमावतात — ताज्या बिया लगेच पेराव्यात.", "en": "**Seeds:** lose viability quickly — sow fresh seed immediately.", "tag": "researching" },
+      { "mr": "**कुंडी:** योग्य नाही.", "en": "**Pot:** not suitable." },
+      { "mr": "**वाढ:** मंद ते मध्यम.", "en": "**Growth:** slow to moderate.", "tag": "researching" },
+      { "mr": "**चिंच:** दीर्घायुषी मोठा वृक्ष — लागवडीसाठी मोकळी जागा राखावी (पुस्तिकेनुसार).", "en": "**Tamarind:** a long-lived large tree — keep ample open space (per booklet)." },
+      { "mr": "**कीड-रोग:** माहिती उपलब्ध नाही", "en": "**Pests:** no information available yet.", "tag": "unavailable" }
+    ],
+    "uses": [
+      { "mr": "मोहाची फुले काही भागांत खाद्य व पारंपरिक प्रक्रियेसाठी; बियांपासून तेल (पुस्तिकेनुसार).", "en": "Mahua flowers are eaten and traditionally processed in some regions; oil from the seeds (per booklet)." },
+      { "mr": "चिंचेची फळे खाद्यपदार्थ, चटणी व आमटीत (पुस्तिकेनुसार).", "en": "Tamarind fruit is used in food, chutneys and curries (per booklet)." },
+      { "mr": "**सुरक्षितता:** मोहाच्या फुलांपासून/बियांपासून तयार होणाऱ्या पदार्थांची स्वच्छ व सुरक्षित प्रक्रिया आवश्यक; औषधी उपयोगासाठी तज्ञांचा सल्ला घ्यावा. प्रक्रिया व विक्री कायदेशीर नियमांनुसार नियंत्रित असू शकते.", "en": "**Safety:** products from Mahua flowers or seeds need clean, safe processing; seek expert advice for any medicinal use. Processing and sale may be legally regulated.", "tag": "researching" }
+    ],
+    "ecology": [
+      { "mr": "फुले वटवाघळे, हरीण, अस्वले व पक्ष्यांना अन्न.", "en": "Flowers feed bats, deer, bears and birds.", "tag": "researching" },
+      { "mr": "पानगळी जंगलांचा महत्त्वाचा घटक; वनसंवर्धन व उपजीविका यांचा संगम.", "en": "An important part of deciduous forests, linking conservation and livelihoods." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ७२–७३ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 72–73 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "चिंच संदर्भ, सुरक्षितता नोंद", "en": "Tamarind reference, safety note" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/moha.html", "detail": { "mr": "मोह पान (२२ नोव्हेंबर २०२६)", "en": "Mahua page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

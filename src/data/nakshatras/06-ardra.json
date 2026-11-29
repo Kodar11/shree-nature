@@ -1,0 +1,77 @@
+{
+  "slug": "ardra",
+  "number": 6,
+  "notionPageId": "420b127745aa81bb8bfcedb2d89b34b2",
+  "name": { "mr": "आर्द्रा", "en": "Ardra" },
+  "rashi": { "mr": "मिथुन", "en": "Mithuna (Gemini)" },
+  "deity": { "mr": "रुद्र", "en": "Rudra" },
+  "tree": {
+    "mr": "कृष्णागरू",
+    "en": "Agarwood",
+    "botanicalName": "Aquilaria malaccensis",
+    "botanicalNote": { "mr": "पर्यायी वृक्ष: चंदन (Santalum album, Santalaceae) व बेहडा (Terminalia bellirica, Combretaceae). वेबसाइटचे A. agallocha हे समानार्थी नाव असल्याची पडताळणी बाकी.", "en": "Alternatives: Sandalwood (Santalum album, Santalaceae) and Bahera (Terminalia bellirica, Combretaceae). Whether the website's A. agallocha is a synonym is still to be verified." },
+    "family": "Thymelaeaceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "alternativeTrees": { "mr": "चंदन, बेहडा (दाते); पुस्तक बेहडा व इतर झाडेही सुचवते", "en": "Sandalwood and Bahera (Date table); the book also suggests Bahera and other trees" },
+  "kshemkarTree": "नागचाफा, उंडल, सुरंगी",
+  "dharyaushadhi": "पिंपळ",
+  "bookPages": "३०–३१",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: कृष्णागरू (शीर्षकात चंदन, बेहडाही) · दाते: कृष्णागरु · वेबसाइट: ऊद (= अगरू) — मुख्य वृक्षावर सहमत; चंदन व बेहडा पर्यायी. (वेबसाइटचे ऊद पान स्वतःला मृगशीर्ष म्हणते.)", "en": "Book: Krishnagaru (Sandalwood and Bahera also in the heading) · Date table: Krishnagaru · Website: Ud (= agarwood) — agreement on the main tree; Sandalwood and Bahera are alternatives. (The website's Ud page calls itself Mrigashirsha.)" },
+  "summary": {
+    "intro": { "mr": "आर्द्रा हे सहावे नक्षत्र; 'ओलसर' असा अर्थ. रास मिथुन; देवता रुद्र.", "en": "Ardra is the sixth Nakshatra, meaning 'moist'. Rashi: Mithuna; deity: Rudra." },
+    "tree": { "mr": "पुस्तकात तीन: **कृष्णागरू** (सुगंधी राळयुक्त लाकूड), **चंदन** (सुगंधी हृदयकाष्ठ) आणि **बेहडा** (त्रिफळेतील फळ). तिन्ही वेगवेगळ्या कुळांतील. मुख्य वृक्ष कृष्णागरू.", "en": "The book lists three: **Krishnagaru / agarwood** (fragrant resinous wood), **Sandalwood** (fragrant heartwood) and **Bahera** (a Triphala fruit) — each from a different family. The main tree is agarwood." },
+    "tradition": { "mr": "पुस्तकात सुगंधी लाकूड, औषधी परंपरा व फळ/साल उपयोगांचा संदर्भ. मूळ पुस्तक व दाते सारणीनुसार मुख्य वृक्ष कृष्णागरू.", "en": "The book refers to fragrant wood, medicinal tradition and uses of fruit and bark. Per the original book and the Date table, the main tree is agarwood." },
+    "ecology": { "mr": "चंदन अर्धपरजीवी असल्याने त्याला शेजारी 'यजमान' वनस्पती लागते; अगरवुडचा सुगंध बुरशी-संसर्गानंतर लाकडात तयार होणाऱ्या राळेमुळे येतो.", "en": "Sandalwood is a hemi-parasite and needs a 'host' plant nearby; agarwood's fragrance comes from resin formed in the wood after fungal infection." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** आर्द्रा — 'ओलसर, आर्द्र'.", "en": "**Name:** Ardra — 'moist, humid'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** मिथुन · रुद्र (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Mithuna · Rudra (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** मृग तारकासमूहातील तेजस्वी लाल तारा Betelgeuse (α Orionis).", "en": "**In the sky:** the bright red star Betelgeuse (α Orionis) in Orion.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**कृष्णागरू / ऊद:** *Aquilaria malaccensis* · Thymelaeaceae · सदाहरित वृक्ष; लंबट चकचकीत पाने; संसर्गित लाकूड गडद, सुगंधी. (वेबसाइट: *A. agallocha* — समानार्थी नाव असल्याची पडताळणी बाकी)", "en": "**Krishnagaru / Ud (agarwood):** *Aquilaria malaccensis* · Thymelaeaceae · evergreen; long glossy leaves; infected wood turns dark and fragrant. (Website: *A. agallocha* — synonymy still to be verified)", "tag": "researching" },
+      { "mr": "**चंदन:** *Santalum album* L. · Santalaceae · सदाहरित लहान-मध्यम वृक्ष, अर्धपरजीवी; लहान समोरासमोर पाने; लहान जांभळट फुले; काळी-जांभळी लहान फळे.", "en": "**Sandalwood:** *Santalum album* L. · Santalaceae · small-to-medium evergreen, hemi-parasitic; small opposite leaves; small purplish flowers; small black-purple fruit." },
+      { "mr": "**बेहडा:** *Terminalia bellirica* (Gaertn.) Roxb. · Combretaceae · मोठा पानगळी वृक्ष; मोठी पाने फांद्यांच्या टोकांना गुच्छात; गोलसर, मखमली फळे.", "en": "**Bahera:** *Terminalia bellirica* (Gaertn.) Roxb. · Combretaceae · large deciduous tree; large leaves clustered at branch tips; roundish, velvety fruit." }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ३०–३१): आर्द्राच्या पानांवर कृष्णागरू, चंदन व बेहडा यांचा उल्लेख व छायाचित्रे; सुगंधी लाकूड, औषधी परंपरा व फळ/साल उपयोग.", "en": "**Book entry** (original book, pp. 30–31): Krishnagaru, Sandalwood and Bahera are named and pictured for Ardra; fragrant wood, medicinal tradition and fruit/bark uses.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीतील ६ वा वृक्ष ऊद; पण ऊद उप-पान 'मृगशीर्ष नक्षत्राचा अधिकृत वृक्ष' असे म्हणते आणि मजकूर AI-निर्मित असल्याची तळटीप देते.", "en": "**Website:** the 6th tree in its list is Ud, but the Ud page calls it 'the official tree of Mrigashirsha' and footnotes its text as AI-generated.", "tag": "conflict" },
+      { "mr": "चंदन व अगरू यांचा धूप, पूजा व अत्तरनिर्मितीत पारंपरिक वापर.", "en": "Sandalwood and agarwood are traditionally used in incense, worship and perfumery.", "tag": "traditional" }
+    ],
+    "botanical": [
+      { "mr": "**कृष्णागरू:** मूळ ईशान्य भारत ते दक्षिण-पूर्व आशिया; दमट उष्णकटिबंधीय जंगले. कोकणातील अनुकूलता अनिश्चित.", "en": "**Agarwood:** native to North-East India and South-East Asia; humid tropical forests. Suitability for the Konkan is uncertain.", "tag": "researching" },
+      { "mr": "**चंदन:** दक्षिण भारत, कोरडी पानगळी जंगले; ६–१२ मीटर उंची. मुळांद्वारे इतर वनस्पतींकडून अन्नरस घेतो (अर्धपरजीवी).", "en": "**Sandalwood:** South India, dry deciduous forests; 6–12 m tall. Draws nutrients from other plants through its roots (hemi-parasite).", "tag": "researching" },
+      { "mr": "**बेहडा:** भारतभर पानगळी जंगले, पश्चिम घाटासह; २०–३० मीटर उंच.", "en": "**Bahera:** deciduous forests across India including the Western Ghats; 20–30 m tall.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**महत्त्वाचे:** तिन्ही प्रजातींच्या गरजा पूर्णपणे वेगळ्या आहेत — एकच पद्धत वापरू नका.", "en": "**Important:** the three species have completely different needs — do not use one method for all." },
+      { "mr": "**कृष्णागरू:** दमट हवा, अर्धसावली (लहानपणी), सुपीक निचऱ्याची जमीन. *Aquilaria* च्या सर्व प्रजाती CITES परिशिष्ट II मध्ये असल्याने व्यापार नियंत्रित.", "en": "**Agarwood:** humid air, partial shade when young, fertile well-drained soil. All *Aquilaria* species are on CITES Appendix II, so trade is regulated.", "tag": "researching" },
+      { "mr": "**चंदन:** रोपासोबत यजमान वनस्पती (उदा. तूर) लावणे आवश्यक; निचऱ्याची, लाल/मुरमाड जमीन; पाणी साचू देऊ नये. बिया उगवण्यास वेळ लागतो. लागवड, तोड व विक्रीचे राज्यनियम स्थानिक वनविभागाकडून तपासा.", "en": "**Sandalwood:** must be planted with a host plant (e.g. pigeon pea); well-drained red or gravelly soil; no waterlogging. Seeds are slow to germinate. Check state rules on planting, felling and sale with the forest department.", "tag": "researching" },
+      { "mr": "**बेहडा:** पूर्ण सूर्यप्रकाश, खोल जमीन, मोठी मोकळी जागा; बियांपासून रोपे. उगवण मंद.", "en": "**Bahera:** full sun, deep soil, plenty of open space; grown from seed. Germination is slow.", "tag": "researching" },
+      { "mr": "**कुंडी:** तिन्ही वृक्ष कायमस्वरूपी कुंडीसाठी योग्य नाहीत.", "en": "**Pot:** none of the three is suitable for a permanent pot." },
+      { "mr": "**कीड-रोग:** चंदनावर 'स्पाइक' रोगाचा उल्लेख आढळतो.", "en": "**Pests / diseases:** 'spike disease' is reported in sandalwood.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "**कृष्णागरू:** अगरबत्ती, धूप, अत्तर (oud).", "en": "**Agarwood:** incense and perfume (oud).", "tag": "traditional" },
+      { "mr": "**चंदन:** सुगंधी हृदयकाष्ठ व तेल; पूजा, सौंदर्यप्रसाधने.", "en": "**Sandalwood:** fragrant heartwood and oil; worship, cosmetics.", "tag": "traditional" },
+      { "mr": "**बेहडा:** त्रिफळेतील एक घटक (आवळा, बेहडा, हिरडा) — औषधी सेवन वैद्यकीय सल्ल्यानेच.", "en": "**Bahera:** an ingredient of Triphala (Amla, Bahera, Hirda) — medicinal use only with medical advice.", "tag": "traditional" }
+    ],
+    "ecology": [
+      { "mr": "बेहड्याची फळे वन्यप्राण्यांना अन्न; मोठा सावली वृक्ष.", "en": "Bahera fruit feeds wildlife; a large shade tree.", "tag": "researching" },
+      { "mr": "चंदनाच्या फळांमधून पक्षी बीजप्रसार करतात.", "en": "Birds disperse sandalwood seeds through its fruit.", "tag": "researching" },
+      { "mr": "अगरवुड व चंदन — अतिउत्खननामुळे नैसर्गिक संख्या कमी झाल्याचे नोंदवले जाते.", "en": "Agarwood and sandalwood populations in the wild are reported to have declined due to over-harvesting.", "tag": "researching" }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ३०–३१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 30–31 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet", "detail": { "mr": "तिन्ही Botanical Names व लागवड सूचना", "en": "All three botanical names and cultivation notes" } },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/ud.html", "detail": { "mr": "ऊद पान (२२ नोव्हेंबर २०२६)", "en": "Ud page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}

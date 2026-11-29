@@ -1,0 +1,79 @@
+{
+  "slug": "uttara-ashadha",
+  "number": 21,
+  "notionPageId": "420b127745aa81e5875ee4ff4f9680b6",
+  "name": { "mr": "उत्तराषाढा", "en": "Uttara Ashadha" },
+  "rashi": { "mr": "धनु / मकर", "en": "Dhanu / Makara (Sagittarius / Capricorn)" },
+  "deity": { "mr": "विश्वेदेव", "en": "Vishvedevas" },
+  "tree": {
+    "mr": "फणस",
+    "en": "Jackfruit",
+    "sanskrit": "पनस",
+    "botanicalName": "Artocarpus heterophyllus",
+    "family": "Moraceae",
+    "type": [{ "mr": "सदाहरित वृक्ष", "en": "Evergreen tree" }]
+  },
+  "kshemkarTree": "कळंब, आपटा, काचनार",
+  "dharyaushadhi": "कापूस",
+  "bookPages": "६०–६१",
+  "sourceVerification": "verified",
+  "contentStatus": "researching",
+  "sourceComparison": { "mr": "पुस्तक: फणस · दाते: फणस · वेबसाइट: फणस — सहमत", "en": "Book: Phanas · Date table: Phanas · Website: Phanas — all agree" },
+  "summary": {
+    "intro": { "mr": "उत्तराषाढा हे एकविसावे नक्षत्र. रास धनु/मकर; देवता विश्वेदेव.", "en": "Uttara Ashadha is the twenty-first Nakshatra. Rashi: Dhanu/Makara; deity: the Vishvedevas." },
+    "tree": { "mr": "फणस (*Artocarpus heterophyllus*). खोडावर व जाड फांद्यांवर येणारे मोठे, काटेरी सालीचे फळ.", "en": "Jackfruit (*Artocarpus heterophyllus*). Huge, spiky-skinned fruit borne directly on the trunk and thick branches." },
+    "tradition": { "mr": "पुस्तकात फणस उत्तराषाढेचा वृक्ष; मोठे, पौष्टिक फळ देणारे कोकणातील महत्त्वाचे फळझाड.", "en": "The book names Jackfruit as the tree of Uttara Ashadha — an important Konkan fruit tree bearing large, nourishing fruit." },
+    "ecology": { "mr": "जगातील सर्वात मोठे झाडावर येणारे फळ मानले जाते. कच्चा गर, पिकलेला गर आणि बिया — तिन्ही खाद्य.", "en": "Considered the largest tree-borne fruit in the world. Raw flesh, ripe flesh and seeds are all edible." }
+  },
+  "sections": {
+    "nakshatra": [
+      { "mr": "**नाव:** उत्तराषाढा — आषाढा जोडीतील दुसरे; 'अजिंक्य'.", "en": "**Name:** Uttara Ashadha — the second of the Ashadha pair; 'invincible'.", "tag": "traditional" },
+      { "mr": "**रास / देवता:** धनु / मकर · विश्वेदेव (पुस्तिकेनुसार).", "en": "**Rashi / deity:** Dhanu / Makara · Vishvedevas (per the reference booklet).", "tag": "traditional" },
+      { "mr": "**आकाशातील स्थान:** धनु तारकासमूहातील σ व ζ Sagittarii.", "en": "**In the sky:** σ and ζ Sagittarii in Sagittarius.", "tag": "researching" }
+    ],
+    "identity": [
+      { "mr": "**मराठी नाव:** फणस · **संस्कृत:** पनस", "en": "**Marathi name:** Phanas · **Sanskrit:** Panasa" },
+      { "mr": "**शास्त्रीय नाव / कुळ:** *Artocarpus heterophyllus* Lam. · Moraceae", "en": "**Botanical name / family:** *Artocarpus heterophyllus* Lam. · Moraceae" },
+      { "mr": "**प्रकार:** मध्यम-मोठा सदाहरित वृक्ष", "en": "**Type:** medium-to-large evergreen tree" },
+      { "mr": "**ओळख:** जाड, चकचकीत गडद हिरवी पाने; खोडावर मोठी, काटेरी सालीची फळे; सर्व भागांतून चिकट पांढरा चीक.", "en": "**Identification:** thick, glossy dark green leaves; large, spiky-skinned fruit on the trunk; sticky white latex throughout." },
+      { "mr": "**कोकणातील प्रकार:** 'कापा' (कडक गर) व 'बरका' (मऊ, रसाळ गर).", "en": "**Konkan types:** 'Kapa' (firm flesh) and 'Barka' (soft, juicy flesh).", "tag": "researching" }
+    ],
+    "cultural": [
+      { "mr": "**पुस्तकातील नोंद** (मूळ पुस्तक, पाने ६०–६१): फणस उत्तराषाढेसाठी; मोठे, पौष्टिक, खाद्य फळ; कोकणातील महत्त्वाचे फळझाड.", "en": "**Book entry** (original book, pp. 60–61): Jackfruit for Uttara Ashadha; a large, nourishing edible fruit; an important Konkan fruit tree.", "tag": "traditional" },
+      { "mr": "**वेबसाइट:** यादीत एकविसाव्या क्रमांकावर फणस — एकमत.", "en": "**Website:** Jackfruit is listed twenty-first — consistent." },
+      { "mr": "कोकणी सण-समारंभ व खाद्यसंस्कृतीत फणसाचे विशेष स्थान.", "en": "Jackfruit holds a special place in Konkan festivals and food culture.", "tag": "researching" }
+    ],
+    "botanical": [
+      { "mr": "**मूळ प्रदेश:** पश्चिम घाट (भारत) हे मूळ प्रदेश मानले जाते.", "en": "**Native range:** the Western Ghats of India are considered its native home.", "tag": "researching" },
+      { "mr": "**उंची:** १०–२० मीटर.", "en": "**Height:** 10–20 m.", "tag": "researching" },
+      { "mr": "**फळधारणा:** कोकणात साधारण उन्हाळा-पावसाळा.", "en": "**Fruiting:** roughly summer to monsoon in the Konkan.", "tag": "researching" },
+      { "mr": "**फुलोरा:** नर व मादी फुलोरे एकाच झाडावर.", "en": "**Flowering:** male and female inflorescences on the same tree.", "tag": "researching" }
+    ],
+    "cultivation": [
+      { "mr": "**हवामान:** कोकणातील उष्ण व दमट हवामान अनुकूल (पुस्तिकेनुसार); पूर्ण सूर्यप्रकाश.", "en": "**Climate:** the Konkan's hot, humid climate suits it (per booklet); full sun." },
+      { "mr": "**माती / निचरा:** खोल, सुपीक, निचऱ्याची जमीन; **पाणी साचणे सहन होत नाही**.", "en": "**Soil / drainage:** deep, fertile, well-drained soil; **cannot tolerate waterlogging**.", "tag": "researching" },
+      { "mr": "**पाणी:** सुरुवातीच्या वर्षांत नियमित (पुस्तिकेनुसार).", "en": "**Watering:** regular in the early years (per booklet)." },
+      { "mr": "**बिया:** फळातून काढल्यावर काही दिवसांतच पेराव्यात — बिया लवकर निकामी होतात.", "en": "**Seeds:** sow within a few days of removal from the fruit — they lose viability quickly.", "tag": "researching" },
+      { "mr": "**अभिवृद्धी:** अपेक्षित गुणधर्मांसाठी कलमी रोपे (पुस्तिकेनुसार).", "en": "**Propagation:** grafted plants for predictable fruit quality (per booklet)." },
+      { "mr": "**कुंडी:** कायमस्वरूपी जमिनीत; रोप लहान असतानाच लावा (सोटमूळ हलवण्यास संवेदनशील).", "en": "**Pot:** plant permanently in the ground while still small (the taproot resents disturbance).", "tag": "researching" },
+      { "mr": "**कीड-रोग:** फळकूज, खोडकिडी.", "en": "**Pests / diseases:** fruit rot, stem borers.", "tag": "researching" }
+    ],
+    "uses": [
+      { "mr": "**खाद्य:** कच्च्या गराची भाजी, पिकलेल्या गराचे गोड पदार्थ, बिया (आठळा) खाद्य (पुस्तिकेनुसार).", "en": "**Food:** raw flesh as a vegetable, ripe flesh in sweets, and the seeds (athla) are edible (per booklet)." },
+      { "mr": "**लाकूड:** फर्निचर व वाद्ये.", "en": "**Timber:** furniture and musical instruments.", "tag": "researching" },
+      { "mr": "**सावधानता:** चीक हाताला चिकटतो — कापताना हाताला तेल लावावे.", "en": "**Tip:** the latex is sticky — oil your hands before cutting." }
+    ],
+    "ecology": [
+      { "mr": "फळे व फुलोरे कीटक, माकडे, वटवाघळे यांना अन्न.", "en": "Fruit and flowers feed insects, monkeys and bats.", "tag": "researching" },
+      { "mr": "कोकणातील परसबागा व कृषीवनीकरणासाठी उत्तम सावली वृक्ष.", "en": "An excellent shade tree for Konkan home gardens and agroforestry." }
+    ]
+  },
+  "sources": [
+    { "sourceId": "date-nakshatra-devata-vruksha", "detail": { "mr": "संकीर्ण सारणी, पान १०", "en": "Miscellaneous table, p. 10" } },
+    { "sourceId": "vadhdivsache-zaad", "detail": { "mr": "मुद्रित पाने ६०–६१ (मूळ पुस्तकाशी तपासले)", "en": "Printed pp. 60–61 (checked against the original book)" } },
+    { "sourceId": "nursery-booklet" },
+    { "sourceId": "siddhanath-nursery", "url": "https://www.shiddanathnursery.com/nakshatra/fanas.html", "detail": { "mr": "फणस पान (२२ नोव्हेंबर २०२६)", "en": "Phanas page (22 Nov 2026)" } }
+  ],
+  "image": null,
+  "translation": { "en": "draft" }
+}
