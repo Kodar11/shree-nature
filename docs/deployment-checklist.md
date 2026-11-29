@@ -17,10 +17,11 @@
 - [ ] **Delivery charge** → `DELIVERY_CHARGE_PAISE`; serviceable PIN codes / areas; dispatch and delivery times.
 - [ ] Final **kit composition** and real product/packaging photos (replace sample images).
 - [ ] **27 tree photographs** with licences/credits (see content inventory).
-- [ ] Business identity: legal name, address, GSTIN (if registered), grievance officer + email, support email/phone → `NEXT_PUBLIC_*` vars.
+- [x] Support contact supplied by the owner (Tanmay Chavan): shreenatureofficial@gmail.com · +91 70457 57623 · Instagram @shreenatureofficial — set as defaults in `src/lib/config.ts` (env vars override). The owner is listed as grievance contact until a separate officer is named.
+- [ ] Business identity still needed: registered/legal business name, address, GSTIN (if registered) → `NEXT_PUBLIC_*` vars.
 - [ ] Policy values marked `[TODO owner: …]` (tax statement, jurisdiction, retention periods, cancellation/damage windows, refund timeline, delivery charges) — edit `src/content/policies.ts` and have the policies **legally reviewed**.
 - [ ] Founder / brand story for About.
-- [ ] Social links (footer).
+- [x] Instagram linked in footer, About and Contact. Add other social links if any.
 - [ ] Review English translations of the 27 pages and native-speaker review of Marathi UI strings.
 - [ ] Editorial decision on the 3 conflicting Nakshatras.
 - [ ] Journal articles reviewed (set `reviewer`, `status: "reviewed"`).

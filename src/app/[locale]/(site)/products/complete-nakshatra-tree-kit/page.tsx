@@ -8,6 +8,7 @@ import { COMPLETE_KIT } from "@/data/products";
 import { AddToCartForm } from "@/components/products/add-to-cart-form";
 import { getCalcNakshatras } from "@/components/calculator/calc-data";
 import { Badge, Callout, Card } from "@/components/ui/primitives";
+import { Reveal } from "@/components/motion/reveal";
 import { buttonVariants } from "@/components/ui/button";
 import { formatInr } from "@/lib/pricing";
 import { absoluteUrl, jsonLd, localizedPath, pageMetadata } from "@/lib/seo";
@@ -41,7 +42,7 @@ export default async function ProductPage() {
   };
 
   return (
-    <div className="container-page py-10 sm:py-14">
+    <div className="container-page pb-10 pt-6 sm:pb-14 sm:pt-10">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
       <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr]">
         {/* Gallery */}
@@ -59,7 +60,7 @@ export default async function ProductPage() {
 
         {/* Purchase panel */}
         <div className="lg:sticky lg:top-24 lg:self-start">
-          <h1 className="text-4xl sm:text-5xl">{pick(product.name, locale)}</h1>
+          <h1 className="anim-rise text-4xl sm:text-5xl">{pick(product.name, locale)}</h1>
           <p className="mt-3 text-lg text-muted">{pick(product.shortDescription, locale)}</p>
 
           <div className="mt-5 flex flex-wrap items-baseline gap-3">
@@ -87,14 +88,14 @@ export default async function ProductPage() {
       </div>
 
       <div className="mt-14 grid gap-8 lg:grid-cols-2">
-        <section aria-labelledby="desc-h">
+        <Reveal as="section" aria-labelledby="desc-h">
           <h2 id="desc-h" className="mb-4 text-2xl">{pick(product.name, locale)}</h2>
           <p className="text-lg text-charcoal/90">{pick(product.fullDescription, locale)}</p>
           <Callout className="mt-6" icon={<BookOpen />} title={t("careTitle")}>
             {t("careText")}
           </Callout>
-        </section>
-        <section aria-labelledby="includes-h" className="rounded-[var(--radius-card)] border border-line bg-white p-6">
+        </Reveal>
+        <Reveal as="section" delay={120} aria-labelledby="includes-h" className="rounded-[var(--radius-card)] border border-line bg-white p-6">
           <h2 id="includes-h" className="mb-4 text-2xl">{t("includes")}</h2>
           <ul className="grid gap-3">
             {product.includedItems.map((item) => (
@@ -106,7 +107,7 @@ export default async function ProductPage() {
               </li>
             ))}
           </ul>
-        </section>
+        </Reveal>
       </div>
     </div>
   );

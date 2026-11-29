@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { locale as rootLocale } from "next/root-params";
 import { FileWarning } from "lucide-react";
 import { getPolicy, policies } from "@/content/policies";
+import { PageHero } from "@/components/layout/page-hero";
 import { OwnerText } from "@/components/owner-text";
 import { Callout } from "@/components/ui/primitives";
 import { pageMetadata } from "@/lib/seo";
@@ -27,10 +28,11 @@ export default async function PolicyPage({ params }: PageProps<"/[locale]/polici
   if (!policy) notFound();
 
   return (
-    <div className="container-page py-12 sm:py-16">
+    <>
+    <PageHero tone="dawn" compact eyebrow={locale === "mr" ? "धोरणे" : "Policies"} title={pick(policy.title, locale)} intro={pick(policy.description, locale)} />
+    <div className="container-page pb-16 pt-4">
       <div className="prose-sn mx-auto">
-        <h1 className="text-4xl">{pick(policy.title, locale)}</h1>
-        <Callout tone="gold" icon={<FileWarning />} className="my-6">
+        <Callout tone="gold" icon={<FileWarning />} className="mb-6">
           {locale === "mr"
             ? "हा मसुदा आहे. सुरुवातीपूर्वी मालकाकडून (व कायदेशीर सल्लागाराकडून) पुनरावलोकन आवश्यक. हा कायदेशीर सल्ला नाही."
             : "This is a draft. It must be reviewed with the owner (and ideally a lawyer) before the live launch. It is not legal advice."}
@@ -45,5 +47,6 @@ export default async function PolicyPage({ params }: PageProps<"/[locale]/polici
         ))}
       </div>
     </div>
+    </>
   );
 }

@@ -8,6 +8,7 @@ import { Link } from "@/i18n/navigation";
 import { articles, getArticle } from "@/content/journal";
 import { getNakshatra } from "@/data/nakshatras";
 import { Callout } from "@/components/ui/primitives";
+import { PageHero } from "@/components/layout/page-hero";
 import { absoluteUrl, jsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 import { pick } from "@/lib/utils";
 
@@ -73,18 +74,24 @@ export default async function ArticlePage({ params }: PageProps<"/[locale]/journ
   const dateFmt = new Intl.DateTimeFormat(bodyLocale === "mr" ? "mr-IN" : "en-IN", { dateStyle: "long", timeZone: "Asia/Kolkata" });
 
   return (
-    <article className="container-page py-12 sm:py-16">
+    <article>
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
-      <div className="prose-sn mx-auto">
-        <nav aria-label="Breadcrumb" className="mb-4 text-sm text-muted">
-          <Link href="/journal" className="hover:underline">{t("title")}</Link> / <span>{t(`categories.${a.category}`)}</span>
-        </nav>
-        <h1 className="text-4xl sm:text-5xl" lang={bodyLocale}>{title}</h1>
-        <p className="mt-3 text-lg text-muted" lang={bodyLocale}>{description}</p>
-        <p className="mt-4 text-sm text-muted">
+      <PageHero
+        eyebrow={
+          <>
+            <Link href="/journal" className="hover:underline">{t("title")}</Link> · {t(`categories.${a.category}`)}
+          </>
+        }
+        title={<span lang={bodyLocale}>{title}</span>}
+        intro={<span lang={bodyLocale}>{description}</span>}
+      >
+        <p className="text-sm text-cream/70">
           {a.author} · <time dateTime={a.published}>{dateFmt.format(new Date(`${a.published}T00:00:00+05:30`))}</time> · {t("minutes", { count: a.readingMinutes })}
           {a.reviewer ? ` · ${t("reviewer", { name: a.reviewer })}` : ""}
         </p>
+      </PageHero>
+      <div className="container-page py-12 sm:py-16">
+      <div className="prose-sn mx-auto">
         {locale === "mr" && bodyLocale === "en" ? <Callout className="mt-6" icon={<Info />}>{t("onlyEnglish")}</Callout> : null}
         {a.status === "review-pending" ? <Callout tone="gold" className="mt-6" icon={<Info />}>{t("draftNotice")}</Callout> : null}
 
@@ -137,6 +144,7 @@ export default async function ArticlePage({ params }: PageProps<"/[locale]/journ
             </ul>
           </section>
         ) : null}
+      </div>
       </div>
     </article>
   );

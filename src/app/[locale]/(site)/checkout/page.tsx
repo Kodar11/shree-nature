@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { locale as rootLocale } from "next/root-params";
+import { PageHero } from "@/components/layout/page-hero";
 import { CheckoutForm } from "@/components/checkout/checkout-form";
 import { getCalcNakshatras } from "@/components/calculator/calc-data";
 import { siteConfig } from "@/lib/config";
@@ -14,10 +15,13 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function CheckoutPage() {
   const t = await getTranslations("checkout");
+  const th = await getTranslations("pageHero");
   return (
-    <div className="container-page py-12 sm:py-16">
-      <h1 className="mb-8 text-4xl">{t("title")}</h1>
-      <CheckoutForm nakshatras={getCalcNakshatras()} isDemo={siteConfig.demoMode} />
-    </div>
+    <>
+      <PageHero tone="dawn" compact eyebrow={th("checkoutEyebrow")} title={t("title")} />
+      <div className="container-page pb-16 pt-4">
+        <CheckoutForm nakshatras={getCalcNakshatras()} isDemo={siteConfig.demoMode} />
+      </div>
+    </>
   );
 }

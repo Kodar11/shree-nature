@@ -4,6 +4,7 @@ import * as React from "react";
 import { useTranslations } from "next-intl";
 import { Search } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { Reveal } from "@/components/motion/reveal";
 
 export interface BrowserEntry {
   slug: string;
@@ -60,8 +61,10 @@ export function NakshatraBrowser({ entries, compact }: { entries: BrowserEntry[]
         <p className="rounded-2xl border border-dashed border-line p-8 text-center text-muted">{t("noResults", { query })}</p>
       ) : (
         <ul className={cn("grid gap-4 sm:gap-5", compact ? "grid-cols-2 sm:grid-cols-3 lg:grid-cols-4" : "sm:grid-cols-2 lg:grid-cols-3")}>
-          {visible.map((e) => (
-            <li key={e.slug}>{e.node}</li>
+          {visible.map((e, i) => (
+            <Reveal as="li" key={e.slug} delay={(i % 3) * 90}>
+              {e.node}
+            </Reveal>
           ))}
         </ul>
       )}

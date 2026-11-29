@@ -11,7 +11,7 @@ export async function NakshatraCard({ nakshatra, locale, showIntro = true }: { n
   const t = await getTranslations("nakshatra");
   const other = locale === "mr" ? nakshatra.name.en : nakshatra.name.mr;
   return (
-    <article className="group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-white shadow-[var(--shadow-soft)] transition-shadow hover:shadow-lg">
+    <article className="card-lift group relative flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-line bg-white shadow-[var(--shadow-soft)]">
       <div className="relative">
         <TreeImage nakshatra={nakshatra} locale={locale} className={showIntro ? "aspect-[4/3]" : "aspect-[16/9]"} />
         {nakshatra.sourceVerification === "conflicting" ? (

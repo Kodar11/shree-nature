@@ -18,7 +18,8 @@ export default defineConfig({
     { name: "mobile", use: { ...devices["Pixel 7"] } },
   ],
   webServer: {
-    command: "npm run dev",
+    // E2E_PROD=1 runs against a production build (run `npm run build` first).
+    command: process.env.E2E_PROD ? `npm run start -- -p ${PORT}` : `npm run dev -- -p ${PORT}`,
     port: PORT,
     reuseExistingServer: true,
     timeout: 180_000,

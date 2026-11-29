@@ -2,13 +2,15 @@ import Image from "next/image";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { locale as rootLocale } from "next/root-params";
-import { ArrowRight, Leaf, Lock, MoonStar, Sprout, TreePine, Users, Bird, HeartHandshake, Package } from "lucide-react";
+import { ArrowDown, ArrowRight, BookOpenCheck, Check, MoonStar, ScrollText, ShieldCheck, Users } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { buttonVariants } from "@/components/ui/button";
-import { Badge, Callout, SectionHeading } from "@/components/ui/primitives";
-import { Logo } from "@/components/layout/logo";
-import { NakshatraBrowser } from "@/components/nakshatra/nakshatra-browser";
-import { buildBrowserEntries } from "@/components/nakshatra/browser-entries";
+import { Eyebrow } from "@/components/ui/primitives";
+import { Reveal } from "@/components/motion/reveal";
+import { Birds, ConstellationArc, DriftingLeaves, GrowingTree, Hills, StarField } from "@/components/art/illustrations";
+import { HomeFinder } from "@/components/home/home-finder";
+import { NakshatraMarquee } from "@/components/home/nakshatra-marquee";
+import { getCalcNakshatras } from "@/components/calculator/calc-data";
 import { FaqList } from "@/components/faq-list";
 import { faq } from "@/content/faq";
 import { COMPLETE_KIT } from "@/data/products";
@@ -23,194 +25,248 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function HomePage() {
   const locale = await rootLocale();
-  const t = await getTranslations("home");
-  const tCalc = await getTranslations("calculator");
-  const tCommon = await getTranslations("common");
+  const t = await getTranslations("story");
+  const tc = await getTranslations("common");
 
-  const steps = [
-    { icon: MoonStar, title: t("step1Title"), text: t("step1Text") },
-    { icon: TreePine, title: t("step2Title"), text: t("step2Text") },
-    { icon: Sprout, title: t("step3Title"), text: t("step3Text") },
+  const proof = [1, 2, 3, 4].map((i) => ({ value: t(`proof${i}Value` as "proof1Value"), label: t(`proof${i}Label` as "proof1Label") }));
+
+  const chapters = [
+    {
+      kicker: t("ch1Kicker"), title: t("ch1Title"), text: t("ch1Text"),
+      art: (
+        <div className="bg-night relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[1.75rem]">
+          <StarField count={70} seed={4} />
+          <ConstellationArc className="relative w-3/4" />
+        </div>
+      ),
+    },
+    {
+      kicker: t("ch2Kicker"), title: t("ch2Title"), text: t("ch2Text"),
+      art: (
+        <div className="relative flex aspect-[4/3] items-end justify-center overflow-hidden rounded-[1.75rem] bg-gradient-to-b from-[#f3ecd9] to-[#e4eadf]">
+          <div className="absolute inset-x-0 top-6 flex justify-center opacity-40"><ConstellationArc className="w-40" glow={false} /></div>
+          <GrowingTree className="relative z-10 mb-6 w-1/2" glow={false} />
+          <Hills tone="day" className="absolute inset-x-0 bottom-0 h-20" />
+        </div>
+      ),
+    },
+    {
+      kicker: t("ch3Kicker"), title: t("ch3Title"), text: t("ch3Text"),
+      art: (
+        <div className="relative flex aspect-[4/3] items-center justify-center overflow-hidden rounded-[1.75rem] bg-gradient-to-br from-[#f8f1e1] to-[#eadfc6]">
+          <DriftingLeaves count={5} />
+          <GrowingTree stage="sapling" className="relative w-1/2" />
+        </div>
+      ),
+    },
+    {
+      kicker: t("ch4Kicker"), title: t("ch4Title"), text: t("ch4Text"),
+      art: (
+        <div className="relative flex aspect-[4/3] items-end justify-center overflow-hidden rounded-[1.75rem] bg-gradient-to-b from-[#dfe9d6] via-[#eef2e6] to-[#f5f2e8]">
+          <Birds className="absolute left-[12%] top-[14%] w-32 text-forest-600" />
+          <GrowingTree className="relative z-10 mb-4 w-2/3" />
+          <Hills tone="day" className="absolute inset-x-0 bottom-0 h-16" />
+        </div>
+      ),
+    },
   ];
-  const reasons = [
-    { icon: HeartHandshake, title: t("why1Title"), text: t("why1Text") },
-    { icon: Users, title: t("why2Title"), text: t("why2Text") },
-    { icon: Bird, title: t("why3Title"), text: t("why3Text") },
-    { icon: Leaf, title: t("why4Title"), text: t("why4Text") },
+
+  const promises = [
+    { icon: BookOpenCheck, title: t("promise1Title"), text: t("promise1Text") },
+    { icon: ScrollText, title: t("promise2Title"), text: t("promise2Text") },
+    { icon: ShieldCheck, title: t("promise3Title"), text: t("promise3Text") },
   ];
 
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-hidden bg-forest text-cream">
-        <div className="star-field absolute inset-0 opacity-60" aria-hidden />
-        <div className="container-page relative grid items-center gap-10 py-14 sm:py-20 lg:grid-cols-[1.1fr_0.9fr] lg:py-24">
-          <div>
-            <p className="mb-4 text-sm font-semibold uppercase tracking-[0.16em] text-gold">{t("heroEyebrow")}</p>
-            <h1 className="text-4xl text-cream sm:text-5xl lg:text-[3.6rem]">{t("heroTitle")}</h1>
-            <p className="mt-5 max-w-xl text-lg text-cream/85 sm:text-xl">{t("heroLead")}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link href="/discover" className={cn(buttonVariants({ variant: "gold", size: "lg" }))}>
-                {t("heroPrimary")} <ArrowRight aria-hidden />
-              </Link>
-              <Link href="/nakshatra" className={cn(buttonVariants({ variant: "secondary", size: "lg" }), "border-cream/40 bg-transparent text-cream hover:bg-white/10 hover:border-cream")}>
+      {/* ── 1. Hero ─────────────────────────────────────────── */}
+      <section className="bg-night relative -mt-[4.5rem] overflow-hidden pt-[4.5rem] text-cream sm:-mt-[4.75rem] sm:pt-[4.75rem]">
+        <StarField count={90} seed={11} />
+        <div className="container-page relative grid items-center gap-6 pb-6 pt-12 sm:pt-16 lg:grid-cols-[1.15fr_0.85fr] lg:pb-0 lg:pt-20">
+          <div className="relative z-10">
+            <p className="anim-rise inline-flex items-center gap-2 rounded-full border border-gold/30 bg-white/5 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-gold sm:text-sm">
+              <MoonStar className="size-4" aria-hidden /> {t("heroEyebrow")}
+            </p>
+            <h1 className="anim-rise text-balance mt-6 text-[2.6rem] leading-[1.05] text-cream sm:text-6xl lg:text-[4.4rem]" style={{ "--d": "120ms" } as React.CSSProperties}>
+              {t("heroTitle")}
+            </h1>
+            <p className="anim-rise mt-6 max-w-xl text-lg text-cream/80 sm:text-xl" style={{ "--d": "240ms" } as React.CSSProperties}>
+              {t("heroLead")}
+            </p>
+            <div className="anim-rise mt-9 flex flex-col gap-3 sm:flex-row" style={{ "--d": "360ms" } as React.CSSProperties}>
+              <a href="#find" className={cn(buttonVariants({ variant: "gold", size: "lg" }), "h-14 px-8 text-base")}>
+                {t("heroPrimary")} <ArrowDown className="!size-4" aria-hidden />
+              </a>
+              <a href="#story" className={cn(buttonVariants({ size: "lg" }), "h-14 border border-cream/25 bg-transparent px-8 text-base text-cream hover:bg-white/10")}>
                 {t("heroSecondary")}
-              </Link>
+              </a>
             </div>
-            <div className="mt-10 max-w-xl rounded-2xl border border-white/15 bg-white/5 p-5">
-              <p className="font-serif text-lg text-gold">{t("heroExplainTitle")}</p>
-              <p className="mt-1 text-cream/85">{t("heroExplain")}</p>
-            </div>
-          </div>
-          <div className="relative mx-auto w-full max-w-md lg:max-w-none">
-            <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-white/15 shadow-2xl">
-              <Image
-                src={COMPLETE_KIT.images[0].src}
-                alt={pick(COMPLETE_KIT.images[0].alt, locale)}
-                fill
-                priority
-                sizes="(min-width: 1024px) 40vw, 90vw"
-                className="object-cover"
-              />
-              <Badge tone="neutral" className="absolute left-3 top-3 bg-cream/90">{tCommon("sampleImage")}</Badge>
-            </div>
-            <div className="absolute -bottom-6 -left-4 hidden rounded-full border-4 border-forest bg-forest shadow-xl sm:block">
-              <Logo size={104} />
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* How it works */}
-      <section className="container-page py-16 sm:py-20">
-        <SectionHeading eyebrow={t("stepsEyebrow")} title={t("stepsTitle")} align="center" />
-        <ol className="grid gap-5 md:grid-cols-3">
-          {steps.map((s, i) => (
-            <li key={s.title} className="relative rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-soft)]">
-              <div className="mb-4 flex items-center gap-3">
-                <span className="flex size-12 items-center justify-center rounded-full bg-sage-100 text-forest">
-                  <s.icon className="size-6" aria-hidden />
-                </span>
-                <span className="font-serif text-4xl text-gold/70" aria-hidden>
-                  {i + 1}
-                </span>
-              </div>
-              <h3 className="text-xl">{s.title}</h3>
-              <p className="mt-2 text-muted">{s.text}</p>
-            </li>
-          ))}
-        </ol>
-      </section>
-
-      {/* Discover */}
-      <section className="bg-sage-100/60">
-        <div className="container-page grid items-center gap-8 py-16 sm:py-20 lg:grid-cols-2">
-          <div>
-            <SectionHeading eyebrow={t("discoverEyebrow")} title={t("discoverTitle")} intro={t("discoverText")} />
-            <div className="-mt-2 flex flex-wrap items-center gap-3">
-              <Link href="/discover" className={buttonVariants({ size: "lg" })}>
-                <MoonStar aria-hidden /> {t("discoverCta")}
-              </Link>
-              <p className="text-muted">
-                {t("discoverKnow")}{" "}
-                <Link href="/nakshatra" className="font-semibold text-forest underline">
-                  {t("discoverPick")}
-                </Link>
-              </p>
-            </div>
-          </div>
-          <div className="rounded-[var(--radius-card)] border border-line bg-white p-6 shadow-[var(--shadow-soft)]">
-            <div className="flex items-start gap-3">
-              <Lock className="mt-1 size-5 shrink-0 text-forest" aria-hidden />
-              <p className="text-charcoal/90">{tCalc("privacy")}</p>
-            </div>
-            <div className="mt-5 grid grid-cols-3 gap-2 text-center text-sm" aria-hidden>
-              {["dateLabel", "timeLabel", "placeLabel"].map((k) => (
-                <div key={k} className="rounded-xl border border-dashed border-line px-2 py-4 text-muted">
-                  {tCalc(k)}
-                </div>
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* 27 trees */}
-      <section className="container-page py-16 sm:py-20" id="trees">
-        <SectionHeading eyebrow={t("treesEyebrow")} title={t("treesTitle")} intro={t("treesIntro")} />
-        <NakshatraBrowser entries={buildBrowserEntries(locale, false)} compact />
-      </section>
-
-      {/* Why */}
-      <section className="bg-white">
-        <div className="container-page py-16 sm:py-20">
-          <SectionHeading eyebrow={t("whyEyebrow")} title={t("whyTitle")} />
-          <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {reasons.map((r) => (
-              <div key={r.title} className="rounded-[var(--radius-card)] bg-cream p-6">
-                <r.icon className="size-7 text-forest-600" aria-hidden />
-                <h3 className="mt-4 text-xl">{r.title}</h3>
-                <p className="mt-2 text-muted">{r.text}</p>
-              </div>
-            ))}
-          </div>
-          <Callout className="mt-8" tone="gold">{t("whyNote")}</Callout>
-        </div>
-      </section>
-
-      {/* Kit */}
-      <section className="container-page py-16 sm:py-20">
-        <div className="grid items-center gap-10 overflow-hidden rounded-[2rem] border border-line bg-white p-6 shadow-[var(--shadow-soft)] sm:p-10 lg:grid-cols-2">
-          <div className="relative aspect-[3/2] overflow-hidden rounded-2xl">
-            <Image src={COMPLETE_KIT.images[1].src} alt={pick(COMPLETE_KIT.images[1].alt, locale)} fill sizes="(min-width: 1024px) 45vw, 90vw" className="object-cover" />
-          </div>
-          <div>
-            <SectionHeading eyebrow={t("kitEyebrow")} title={t("kitTitle")} intro={t("kitText")} />
-            <ul className="-mt-2 mb-6 grid gap-2 sm:grid-cols-2">
-              {COMPLETE_KIT.includedItems.slice(0, 6).map((item) => (
-                <li key={item.en} className="flex gap-2 text-[0.97rem]">
-                  <Package className="mt-1 size-4 shrink-0 text-gold-700" aria-hidden /> {pick(item, locale)}
-                </li>
+            <ul className="anim-rise mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-cream/70" style={{ "--d": "480ms" } as React.CSSProperties}>
+              {[t("heroTrust1"), t("heroTrust2"), t("heroTrust3")].map((x) => (
+                <li key={x} className="flex items-center gap-2"><Check className="size-4 text-gold" aria-hidden /> {x}</li>
               ))}
             </ul>
-            <div className="flex flex-col gap-3 sm:flex-row">
+          </div>
+          <div className="relative mx-auto w-full max-w-md lg:max-w-none" aria-hidden>
+            <ConstellationArc className="anim-float mx-auto w-3/4" />
+            <GrowingTree className="mx-auto -mt-4 w-[85%]" />
+          </div>
+        </div>
+        <Hills base="#f5f2e8" className="relative -mt-16 h-24 sm:-mt-24 sm:h-36" />
+      </section>
+
+      {/* ── 2. Proof strip ──────────────────────────────────── */}
+      <section className="relative -mt-8 pb-6">
+        <div className="container-page">
+          <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[1.5rem] border border-line bg-line shadow-[var(--shadow-soft)] lg:grid-cols-4">
+            {proof.map((p, i) => (
+              <Reveal as="li" key={p.label} delay={i * 90} className="bg-white p-5 sm:p-6">
+                <p className="font-serif text-4xl text-forest sm:text-5xl">{p.value}</p>
+                <p className="mt-1 text-sm text-muted sm:text-[0.95rem]">{p.label}</p>
+              </Reveal>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* ── 3. Story ────────────────────────────────────────── */}
+      <section id="story" className="scroll-mt-24 py-20 sm:py-28">
+        <div className="container-page">
+          <Reveal className="mx-auto mb-14 max-w-2xl text-center sm:mb-20">
+            <Eyebrow>{t("storyEyebrow")}</Eyebrow>
+            <h2 className="text-balance text-4xl sm:text-5xl">{t("storyTitle")}</h2>
+          </Reveal>
+          <ol className="space-y-16 sm:space-y-24">
+            {chapters.map((c, i) => (
+              <li key={c.kicker} className="grid items-center gap-8 md:grid-cols-2 md:gap-14">
+                <Reveal variant={i % 2 ? "right" : "left"} className={cn(i % 2 && "md:order-2")}>
+                  {c.art}
+                </Reveal>
+                <Reveal delay={150}>
+                  <p className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-gold-700">{c.kicker}</p>
+                  <h3 className="text-balance text-3xl sm:text-4xl">{c.title}</h3>
+                  <p className="mt-4 max-w-lg text-lg text-charcoal/80">{c.text}</p>
+                </Reveal>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* ── 4. Find your tree (interactive) ─────────────────── */}
+      <section id="find" className="bg-dawn scroll-mt-24 border-y border-line/70 py-20 sm:py-28">
+        <div className="container-page">
+          <Reveal className="mx-auto mb-10 max-w-2xl text-center">
+            <Eyebrow>{t("findEyebrow")}</Eyebrow>
+            <h2 className="text-balance text-4xl sm:text-5xl">{t("findTitle")}</h2>
+          </Reveal>
+          <Reveal variant="scale">
+            <HomeFinder items={getCalcNakshatras()} />
+          </Reveal>
+        </div>
+      </section>
+
+      {/* ── 5. Explore all 27 (compact) ─────────────────────── */}
+      <section className="overflow-hidden py-20 sm:py-24">
+        <div className="container-page mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
+          <Reveal className="max-w-xl">
+            <Eyebrow>{t("exploreEyebrow")}</Eyebrow>
+            <h2 className="text-4xl sm:text-5xl">{t("exploreTitle")}</h2>
+            <p className="mt-3 text-lg text-muted">{t("exploreText")}</p>
+          </Reveal>
+          <Reveal delay={150}>
+            <Link href="/nakshatra" className={buttonVariants({ variant: "secondary", size: "lg" })}>
+              {t("exploreCta")} <ArrowRight aria-hidden />
+            </Link>
+          </Reveal>
+        </div>
+        <Reveal variant="fade">
+          <NakshatraMarquee locale={locale} />
+        </Reveal>
+      </section>
+
+      {/* ── 6. The kit ──────────────────────────────────────── */}
+      <section className="container-page pb-20 sm:pb-28">
+        <div className="grid items-center gap-10 overflow-hidden rounded-[2rem] border border-line bg-white p-5 shadow-[var(--shadow-soft)] sm:p-10 lg:grid-cols-[1.05fr_1fr] lg:gap-14">
+          <Reveal variant="left" className="relative aspect-[3/2] overflow-hidden rounded-[1.5rem]">
+            <Image src={COMPLETE_KIT.images[0].src} alt={pick(COMPLETE_KIT.images[0].alt, locale)} fill sizes="(min-width: 1024px) 45vw, 90vw" className="object-cover transition-transform duration-[2s] hover:scale-105" />
+            <span className="absolute bottom-3 left-3 rounded-full bg-cream/95 px-3 py-1 text-xs font-semibold text-forest">{t("kitSample")}</span>
+          </Reveal>
+          <div>
+            <Reveal>
+              <Eyebrow>{t("kitEyebrow")}</Eyebrow>
+              <h2 className="text-balance text-3xl sm:text-4xl">{t("kitTitle")}</h2>
+              <p className="mt-4 text-lg text-charcoal/80">{t("kitText")}</p>
+            </Reveal>
+            <ul className="mt-6 grid gap-2.5 sm:grid-cols-2">
+              {COMPLETE_KIT.includedItems.slice(0, 6).map((item, i) => (
+                <Reveal as="li" key={item.en} delay={150 + i * 80} className="flex gap-2.5 text-[0.97rem]">
+                  <span className="mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full bg-sage-100 text-forest"><Check className="size-3.5" aria-hidden /></span>
+                  {pick(item, locale)}
+                </Reveal>
+              ))}
+            </ul>
+            <Reveal delay={500} className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Link href="/products/complete-nakshatra-tree-kit" className={buttonVariants({ size: "lg" })}>
-                {t("kitCta")}
+                {t("kitCta")} <ArrowRight aria-hidden />
               </Link>
-              <Link href="/family-order" className={buttonVariants({ variant: "secondary", size: "lg" })}>
-                <Users aria-hidden /> {t("kitFamilyCta")}
-              </Link>
-            </div>
+            </Reveal>
           </div>
         </div>
       </section>
 
-      {/* Story */}
-      <section className="bg-forest text-cream">
-        <div className="container-page grid items-center gap-8 py-16 sm:py-20 md:grid-cols-[auto_1fr]">
-          <Logo size={140} className="mx-auto" />
-          <div className="max-w-2xl">
-            <p className="mb-3 text-sm font-semibold uppercase tracking-[0.14em] text-gold">{t("storyEyebrow")}</p>
-            <h2 className="text-3xl text-cream sm:text-4xl">{t("storyTitle")}</h2>
-            <p className="mt-4 text-lg text-cream/85">{t("storyText")}</p>
-            <Link href="/about" className={cn(buttonVariants({ variant: "onDark" }), "mt-6")}>
-              {t("storyCta")}
+      {/* ── 7. Family ───────────────────────────────────────── */}
+      <section className="bg-sage-100/60 py-20 sm:py-28">
+        <div className="container-page grid items-center gap-10 md:grid-cols-2">
+          <Reveal>
+            <Eyebrow>{t("familyEyebrow")}</Eyebrow>
+            <h2 className="text-balance text-3xl sm:text-5xl">{t("familyTitle")}</h2>
+            <p className="mt-4 max-w-lg text-lg text-charcoal/80">{t("familyText")}</p>
+            <Link href="/family-order" className={cn(buttonVariants({ size: "lg" }), "mt-8")}>
+              <Users aria-hidden /> {t("familyCta")}
             </Link>
-          </div>
+          </Reveal>
+          <Reveal variant="fade" className="relative flex aspect-[5/3] items-end justify-center gap-1 overflow-hidden rounded-[1.75rem] bg-gradient-to-b from-[#f3ecd9] to-[#e4eadf] px-4" aria-hidden>
+            {[0.62, 0.9, 0.48, 0.75].map((scale, i) => (
+              <div key={i} className="relative z-10 mb-8" style={{ width: `${scale * 26}%` }}>
+                <GrowingTree className="w-full" glow={false} />
+              </div>
+            ))}
+            <Hills tone="day" className="absolute inset-x-0 bottom-0 h-14" />
+          </Reveal>
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="container-page py-16 sm:py-20">
-        <SectionHeading eyebrow={t("faqEyebrow")} title={t("faqTitle")} align="center" />
-        <div className="mx-auto max-w-3xl">
-          <FaqList items={faq.filter((f) => f.featured)} locale={locale} />
-          <div className="mt-6 text-center">
-            <Link href="/faq" className={buttonVariants({ variant: "secondary" })}>
-              {t("faqCta")}
-            </Link>
-          </div>
+      {/* ── 8. Promise ──────────────────────────────────────── */}
+      <section className="container-page py-20 sm:py-28">
+        <Reveal className="mx-auto mb-12 max-w-2xl text-center">
+          <Eyebrow>{t("promiseEyebrow")}</Eyebrow>
+          <h2 className="text-balance text-3xl sm:text-4xl">{t("promiseTitle")}</h2>
+        </Reveal>
+        <div className="grid gap-5 md:grid-cols-3">
+          {promises.map((p, i) => (
+            <Reveal key={p.title} delay={i * 120} className="card-lift rounded-[1.5rem] border border-line bg-white p-7">
+              <span className="flex size-12 items-center justify-center rounded-2xl bg-forest text-gold"><p.icon className="size-6" aria-hidden /></span>
+              <h3 className="mt-5 text-xl">{p.title}</h3>
+              <p className="mt-2 text-muted">{p.text}</p>
+            </Reveal>
+          ))}
         </div>
+      </section>
+
+      {/* ── 9. FAQ ──────────────────────────────────────────── */}
+      <section className="container-page max-w-3xl pb-24">
+        <Reveal className="mb-8 text-center">
+          <h2 className="text-3xl sm:text-4xl">{t("faqTitle")}</h2>
+        </Reveal>
+        <Reveal>
+          <FaqList items={faq.filter((f) => f.featured).slice(0, 5)} locale={locale} />
+          <p className="mt-6 text-center">
+            <Link href="/faq" className="inline-flex items-center gap-1.5 font-semibold text-forest underline underline-offset-4">
+              {tc("learnMore")} <ArrowRight className="size-4" aria-hidden />
+            </Link>
+          </p>
+        </Reveal>
       </section>
     </>
   );

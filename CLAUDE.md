@@ -10,6 +10,9 @@ Shree Nature connects people with nature through the 27 Nakshatras and their tra
 ## Brand
 Forest `#173D2D` (primary) · Cream `#F5F2E8` (background) · Sage `#A6B79A` · Gold `#B9A16B` (small highlights) · Charcoal `#29352D` (text). Tokens in `src/app/globals.css`. Fonts: Fraunces + Noto Serif Devanagari (headings), Mukta (body, Latin + Devanagari). Light, calm, uncluttered. Use the supplied logo `public/brand/shree-nature-logo.png` (resized copies `logo-192/512.png`) — never redraw it.
 
+## Design & motion
+Story-driven and premium but calm (owner feedback). Shared pieces: `PageHero` (night/dawn hero that slides under the floating glass header), `Reveal` (IntersectionObserver + CSS, `src/components/motion/reveal.tsx`), brand illustrations in `src/components/art/illustrations.tsx` (StarField, ConstellationArc, GrowingTree, Hills), animation utilities `anim-*` in `globals.css`. All motion is disabled under prefers-reduced-motion and content stays visible without JS. Home page = guided flow (hero → proof → 4-chapter story → in-place finder → compact 27 marquee → kit → family → promise → FAQ); never dump all 27 cards there. Owner contact details live in `src/lib/config.ts`.
+
 ## Locked decisions (change only with owner approval)
 - One product: Complete Nakshatra Tree Kit (`src/data/products.ts`), same kit for all 27 trees. Price is a **placeholder** (`isDemo: true`).
 - Demo/test mode by default. Live payments require `PAYMENT_MODE=live` + `LIVE_PAYMENTS_APPROVED=true` + `NEXT_PUBLIC_DEMO_MODE=false` + `rzp_live_` keys (`src/lib/env.server.ts`).

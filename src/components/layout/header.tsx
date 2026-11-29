@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { useTranslations } from "next-intl";
-import { Menu, ShoppingBag, X } from "lucide-react";
+import { ArrowRight, Menu, MoonStar, ShoppingBag, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/navigation";
 import { useCart } from "@/components/cart/cart-provider";
 import { LanguageSwitcher } from "./language-switcher";
@@ -10,7 +10,6 @@ import { Logo } from "./logo";
 import { cn } from "@/lib/utils";
 
 const NAV = [
-  { href: "/discover", key: "discover" },
   { href: "/nakshatra", key: "trees" },
   { href: "/products/complete-nakshatra-tree-kit", key: "kit" },
   { href: "/family-order", key: "family" },
@@ -24,12 +23,12 @@ function CartLink() {
   return (
     <Link
       href="/cart"
-      className="relative inline-flex size-11 items-center justify-center rounded-full text-forest hover:bg-forest/5"
+      className="relative inline-flex size-11 items-center justify-center rounded-full text-forest transition-colors hover:bg-forest/8"
       aria-label={t("cartCount", { count: hydrated ? totalKits : 0 })}
     >
       <ShoppingBag className="size-5" aria-hidden />
       {hydrated && totalKits > 0 ? (
-        <span className="absolute -right-0.5 -top-0.5 flex min-w-5 items-center justify-center rounded-full bg-gold px-1 text-xs font-bold text-forest-900">
+        <span key={totalKits} className="anim-pop absolute right-0.5 top-0.5 flex min-w-5 items-center justify-center rounded-full bg-gold px-1 text-xs font-bold text-forest-900 shadow">
           {totalKits}
         </span>
       ) : null}
@@ -54,31 +53,51 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
   const t = useTranslations("nav");
   const tc = useTranslations("common");
   const [open, setOpen] = React.useState(false);
+  const [scrolled, setScrolled] = React.useState(false);
 
-  // Close the mobile menu on navigation.
-  // eslint-disable-next-line react-hooks/set-state-in-effect -- reset UI state when the route changes
+  // eslint-disable-next-line react-hooks/set-state-in-effect -- close the mobile menu when the route changes
   React.useEffect(() => setOpen(false), [pathname]);
+
+  React.useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  React.useEffect(() => {
+    document.documentElement.style.overflow = open ? "hidden" : "";
+    return () => {
+      document.documentElement.style.overflow = "";
+    };
+  }, [open]);
 
   const isActive = (href: string) => pathname !== null && (pathname === href || pathname.startsWith(`${href}/`));
 
   return (
-    <header className="sticky top-0 z-40 border-b border-line/70 bg-cream/90 backdrop-blur supports-[backdrop-filter]:bg-cream/80">
-      <div className="container-page flex h-16 items-center gap-3 sm:h-[4.5rem]">
-        <Link href="/" className="flex items-center gap-2.5 rounded-full" aria-label="Shree Nature — home">
+    <header className="sticky top-0 z-40 px-2 pt-2 sm:px-3 sm:pt-3">
+      <div
+        className={cn(
+          "glass-nav mx-auto flex h-16 max-w-[76rem] items-center gap-2 rounded-full border px-2 transition-all duration-500 sm:gap-3 sm:pl-3 sm:pr-2",
+          scrolled ? "border-line shadow-[0_10px_30px_-18px_rgb(23_61_45/0.45)]" : "border-line/60 shadow-none",
+        )}
+      >
+        <Link href="/" className="flex shrink-0 items-center gap-2.5 rounded-full pr-2" aria-label="Shree Nature — home">
           <Logo size={44} priority />
-          <span className="hidden font-serif text-lg font-semibold text-forest sm:inline sm:text-xl">Shree Nature</span>
+          <span className="whitespace-nowrap font-serif text-lg font-semibold tracking-tight text-forest">Shree Nature</span>
         </Link>
 
-        <nav aria-label="Main" className="ml-6 hidden lg:block">
-          <ul className="flex items-center gap-1">
+        <nav aria-label="Main" className="mx-auto hidden lg:block">
+          <ul className="flex items-center gap-0.5">
             {NAV.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={cn(
-                    "rounded-full px-3 py-2 text-[0.95rem] font-medium text-charcoal hover:bg-forest/5 hover:text-forest",
-                    isActive(item.href) && "bg-forest/5 text-forest",
+                    "relative rounded-full px-3.5 py-2 text-[0.95rem] font-medium text-charcoal/85 transition-colors hover:text-forest",
+                    "after:absolute after:inset-x-4 after:bottom-1 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100",
+                    isActive(item.href) && "text-forest after:scale-x-100",
                   )}
                 >
                   {t(item.key)}
@@ -88,12 +107,18 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center gap-1 sm:gap-2">
-          <LanguageSwitcher />
+        <div className="ml-auto flex items-center gap-1 lg:ml-0">
+          <LanguageSwitcher className="hidden sm:flex" />
           <CartLink />
+          <Link
+            href="/discover"
+            className="hidden items-center gap-2 rounded-full bg-forest px-4 py-2.5 text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-forest-700 md:inline-flex"
+          >
+            <MoonStar className="size-4 text-gold" aria-hidden /> {t("discover")}
+          </Link>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full text-forest hover:bg-forest/5 lg:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-full text-forest hover:bg-forest/8 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? tc("close") : tc("menu")}
@@ -104,25 +129,35 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
         </div>
       </div>
 
-      <div id="mobile-nav" hidden={!open} className="border-t border-line/70 bg-cream lg:hidden">
-        <nav aria-label="Mobile" className="container-page py-3">
+      {/* Mobile sheet */}
+      <div
+        id="mobile-nav"
+        hidden={!open}
+        className="absolute inset-x-2 top-full z-40 mt-2 max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] border border-line bg-cream-50 p-5 shadow-2xl sm:inset-x-3 lg:hidden"
+      >
+        <nav aria-label="Mobile">
           <ul className="grid gap-1">
-            {NAV.map((item) => (
-              <li key={item.href}>
+            {[{ href: "/discover", key: "discover" } as const, ...NAV].map((item, i) => (
+              <li key={item.href} className="anim-rise" style={{ "--d": `${i * 45}ms` } as React.CSSProperties}>
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={cn(
-                    "flex min-h-12 items-center rounded-xl px-3 text-lg font-medium text-charcoal hover:bg-forest/5",
-                    isActive(item.href) && "bg-forest/5 text-forest",
+                    "flex min-h-14 items-center justify-between rounded-2xl px-4 font-serif text-2xl text-forest hover:bg-forest/5",
+                    isActive(item.href) && "bg-forest/5",
                   )}
                 >
-                  {t(item.key)}
+                  {t(item.key)} <ArrowRight className="size-5 text-gold-700" aria-hidden />
                 </Link>
               </li>
             ))}
           </ul>
         </nav>
+        <div className="gold-rule my-5" />
+        <LanguageSwitcher />
+        <Link href="/discover" className="mt-5 flex min-h-14 items-center justify-center gap-2 rounded-full bg-forest text-lg font-semibold text-cream">
+          <MoonStar className="size-5 text-gold" aria-hidden /> {t("discover")}
+        </Link>
       </div>
     </header>
   );

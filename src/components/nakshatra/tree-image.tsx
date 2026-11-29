@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { cn } from "@/lib/utils";
+import { ConstellationArc, GrowingTree, Hills, StarField } from "@/components/art/illustrations";
 import type { Nakshatra } from "@/data/nakshatras";
 
 /**
@@ -42,28 +43,18 @@ export async function TreeImage({
   const treeName = locale === "mr" ? nakshatra.tree.mr : nakshatra.tree.en;
   return (
     <div
-      className={cn("relative overflow-hidden bg-forest text-cream", className)}
+      className={cn("bg-night relative overflow-hidden text-cream", className)}
       role="img"
       aria-label={`${t("photoPlaceholder")}: ${treeName}`}
     >
-      <div className="star-field absolute inset-0 opacity-70" aria-hidden />
-      <svg viewBox="0 0 200 140" className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMax slice" aria-hidden>
-        <path d="M0 118 Q50 92 100 108 T200 100 V140 H0Z" fill="#1f4d39" />
-        <path d="M0 128 Q60 112 120 124 T200 120 V140 H0Z" fill="#2a5f47" />
-        <g transform="translate(100 112)">
-          <rect x="-3" y="-34" width="6" height="34" rx="2" fill="#3b2f20" />
-          <circle cx="0" cy="-48" r="22" fill="#5f8f4e" />
-          <circle cx="-16" cy="-40" r="14" fill="#6fa25a" />
-          <circle cx="16" cy="-40" r="14" fill="#6fa25a" />
-          <circle cx="0" cy="-60" r="13" fill="#7fb466" />
-        </g>
-        <g fill="#B9A16B" opacity="0.9">
-          <circle cx="40" cy="26" r="1.6" />
-          <circle cx="62" cy="16" r="1.2" />
-          <circle cx="150" cy="22" r="1.6" />
-          <circle cx="170" cy="40" r="1.1" />
-        </g>
-      </svg>
+      <StarField count={28} seed={nakshatra.number * 7} />
+      <div className="absolute inset-x-0 top-[8%] flex justify-center opacity-50" aria-hidden>
+        <ConstellationArc className="w-1/2" glow={false} />
+      </div>
+      <div className="absolute inset-x-0 bottom-[6%] flex justify-center" aria-hidden>
+        <GrowingTree className={size === "hero" ? "w-1/2" : "w-[46%]"} glow />
+      </div>
+      <Hills base="#2a5f47" className="absolute inset-x-0 bottom-0 h-[22%]" />
       <span className="absolute left-3 top-3 rounded-full bg-cream/90 px-2.5 py-0.5 text-xs font-semibold text-forest">
         {t("photoPlaceholder")}
       </span>

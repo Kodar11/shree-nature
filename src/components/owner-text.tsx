@@ -7,6 +7,7 @@ import { businessIdentity, siteConfig } from "@/lib/config";
  * supplied the value yet. Nothing is ever invented.
  */
 const VALUES: Record<string, string | null> = {
+  ownerName: businessIdentity.ownerName,
   legalName: businessIdentity.legalName,
   address: businessIdentity.address,
   gstin: businessIdentity.gstin,

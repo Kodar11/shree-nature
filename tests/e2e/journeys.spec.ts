@@ -23,19 +23,20 @@ test("A: homepage → birth details → Nakshatra → tree page → product → 
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Discover the tree connected to your Nakshatra");
   await expect(page.getByTestId("demo-banner")).toBeVisible();
 
-  await page.getByRole("link", { name: "Discover my Nakshatra tree" }).click();
-  await expect(page).toHaveURL(/\/discover$/);
+  // The home page guides the visitor: hero → story → find your tree, in place.
+  await page.locator('main a[href="#find"]').click();
+  await expect(page.locator("#home-date")).toBeVisible();
 
   // Validated against Drik Panchang: 15 Jan 2024, 18:00 IST → Purva Bhadrapada (Mango).
-  await fillBirth(page, "calc", "2024-01-15", "18:00");
-  await page.getByRole("button", { name: "Find my Nakshatra" }).click();
+  await fillBirth(page, "home", "2024-01-15", "18:00");
+  await page.locator("#find").getByRole("button", { name: "Find my Nakshatra" }).click();
   await expect(page.getByRole("heading", { name: "Purva Bhadrapada" })).toBeVisible();
-  await expect(page.getByText("Mangifera indica").first()).toBeVisible();
+  await expect(page.locator("#find").getByText("Mangifera indica")).toBeVisible();
 
   // Birth details must never appear in the URL.
   expect(page.url()).not.toContain("2024");
 
-  await page.getByRole("link", { name: /Explore the full tree profile/ }).click();
+  await page.getByRole("link", { name: /^Discover Mango/ }).click();
   await expect(page).toHaveURL(/\/nakshatra\/purva-bhadrapada$/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Purva Bhadrapada");
   await expect(page.getByRole("heading", { name: /Sources & references/ })).toBeVisible();

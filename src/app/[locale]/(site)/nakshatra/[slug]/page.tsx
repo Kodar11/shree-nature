@@ -8,10 +8,12 @@ import { getNakshatra, getNakshatraByNumber, nakshatras } from "@/data/nakshatra
 import { getSource } from "@/data/sources";
 import { articlesForNakshatra } from "@/content/journal";
 import { TreeImage } from "@/components/nakshatra/tree-image";
+import { Hills, StarField } from "@/components/art/illustrations";
+import { Reveal } from "@/components/motion/reveal";
 import { FactList, TagBadge } from "@/components/nakshatra/fact-list";
 import { OrderTreeButton } from "@/components/nakshatra/order-tree-button";
 import { RichText } from "@/components/rich-text";
-import { Badge, Callout } from "@/components/ui/primitives";
+import { Callout } from "@/components/ui/primitives";
 import { buttonVariants } from "@/components/ui/button";
 import { absoluteUrl, jsonLd, localizedPath, pageMetadata } from "@/lib/seo";
 import { cn, localDigits, pick } from "@/lib/utils";
@@ -97,58 +99,60 @@ export default async function NakshatraPage({ params }: PageProps<"/[locale]/nak
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
 
       {/* Header */}
-      <header className="border-b border-line bg-white">
-        <div className="container-page grid gap-8 py-8 sm:py-12 lg:grid-cols-[1fr_1.05fr] lg:items-center">
+      <header className="bg-night relative -mt-[4.5rem] overflow-hidden pt-[4.5rem] text-cream sm:-mt-[4.75rem] sm:pt-[4.75rem]">
+        <StarField count={70} seed={n.number * 13} />
+        <div className="container-page relative grid gap-10 pb-8 pt-10 sm:pt-14 lg:grid-cols-[1fr_1.05fr] lg:items-center">
           <div>
-            <nav aria-label="Breadcrumb" className="mb-5 text-sm text-muted">
+            <nav aria-label="Breadcrumb" className="anim-rise mb-5 text-sm text-cream/60">
               <ol className="flex flex-wrap items-center gap-1.5">
-                <li><Link href="/" className="hover:text-forest hover:underline">{tc("home")}</Link></li>
+                <li><Link href="/" className="hover:text-cream hover:underline">{tc("home")}</Link></li>
                 <li aria-hidden>/</li>
-                <li><Link href="/nakshatra" className="hover:text-forest hover:underline">{t("indexTitle")}</Link></li>
+                <li><Link href="/nakshatra" className="hover:text-cream hover:underline">{t("indexTitle")}</Link></li>
               </ol>
             </nav>
-            <div className="mb-3 flex flex-wrap items-center gap-2">
-              <Badge tone="forest">{t("number", { number: localDigits(n.number, locale) })}</Badge>
-              <Badge tone="sage">{t("rashi")}: {pick(n.rashi, locale)}</Badge>
-              <Badge tone="sage">{t("deity")}: {pick(n.deity, locale)}</Badge>
-              {n.contentStatus === "needs-review" ? <Badge tone="gold">{t("statusReview")}</Badge> : null}
+            <div className="anim-rise mb-4 flex flex-wrap items-center gap-2" style={{ "--d": "80ms" } as React.CSSProperties}>
+              <span className="rounded-full bg-gold px-2.5 py-0.5 text-xs font-bold text-forest-900">{t("number", { number: localDigits(n.number, locale) })}</span>
+              <span className="rounded-full border border-white/20 px-2.5 py-0.5 text-xs text-cream/85">{t("rashi")}: {pick(n.rashi, locale)}</span>
+              <span className="rounded-full border border-white/20 px-2.5 py-0.5 text-xs text-cream/85">{t("deity")}: {pick(n.deity, locale)}</span>
+              {n.contentStatus === "needs-review" ? <span className="rounded-full bg-gold-100 px-2.5 py-0.5 text-xs font-semibold text-gold-700">{t("statusReview")}</span> : null}
             </div>
-            <h1 className="text-4xl sm:text-5xl">
+            <h1 className="anim-rise text-5xl text-cream sm:text-6xl" style={{ "--d": "160ms" } as React.CSSProperties}>
               {pick(n.name, locale)}
-              <span className="ml-3 align-middle font-sans text-xl font-normal text-muted" lang={locale === "mr" ? "en" : "mr"}>
+              <span className="ml-3 align-middle font-sans text-xl font-normal text-cream/55" lang={locale === "mr" ? "en" : "mr"}>
                 {locale === "mr" ? n.name.en : n.name.mr}
               </span>
             </h1>
-            <p className="mt-4 text-sm font-semibold uppercase tracking-[0.12em] text-gold-700">{t("summaryTree")}</p>
-            <p className="mt-1 font-serif text-2xl text-forest-600 sm:text-3xl">
+            <div className="gold-rule anim-rise my-6 w-28" style={{ "--d": "240ms" } as React.CSSProperties} />
+            <p className="anim-rise text-xs font-semibold uppercase tracking-[0.16em] text-gold" style={{ "--d": "320ms" } as React.CSSProperties}>{t("summaryTree")}</p>
+            <p className="anim-rise mt-1 font-serif text-3xl leading-tight text-cream sm:text-4xl" style={{ "--d": "400ms" } as React.CSSProperties}>
               <span lang="mr">{n.tree.mr}</span>
-              <span className="text-muted"> · </span>
-              <span lang="en">{n.tree.en}</span>
+              <span className="block text-xl text-cream/75 sm:text-2xl" lang="en">{n.tree.en}</span>
             </p>
-            <dl className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[0.97rem]">
-              <dt className="text-muted">{t("botanicalName")}</dt>
-              <dd className="italic">{n.tree.botanicalName}</dd>
-              <dt className="text-muted">{t("family")}</dt>
-              <dd>{n.tree.family}</dd>
-              <dt className="text-muted">{t("type")}</dt>
-              <dd>{n.tree.type.map((x) => pick(x, locale)).join(", ")}</dd>
+            <dl className="anim-rise mt-5 grid grid-cols-[auto_1fr] gap-x-5 gap-y-1 text-[0.97rem]" style={{ "--d": "480ms" } as React.CSSProperties}>
+              <dt className="text-cream/55">{t("botanicalName")}</dt>
+              <dd className="italic text-cream">{n.tree.botanicalName}</dd>
+              <dt className="text-cream/55">{t("family")}</dt>
+              <dd className="text-cream/90">{n.tree.family}</dd>
+              <dt className="text-cream/55">{t("type")}</dt>
+              <dd className="text-cream/90">{n.tree.type.map((x) => pick(x, locale)).join(", ")}</dd>
               {n.tree.sanskrit ? (
                 <>
-                  <dt className="text-muted">{t("sanskrit")}</dt>
-                  <dd lang="sa">{n.tree.sanskrit}</dd>
+                  <dt className="text-cream/55">{t("sanskrit")}</dt>
+                  <dd lang="sa" className="text-cream/90">{n.tree.sanskrit}</dd>
                 </>
               ) : null}
             </dl>
-            {n.tree.botanicalNote ? <p className="mt-3 text-sm text-muted"><RichText text={pick(n.tree.botanicalNote, locale)} /></p> : null}
-            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <OrderTreeButton slug={n.slug} label={t("ctaButton")} />
-              <Link href="/family-order" className={buttonVariants({ variant: "secondary", size: "lg" })}>
-                <Users aria-hidden /> {t("ctaFamily")}
+            {n.tree.botanicalNote ? <p className="mt-3 max-w-xl text-sm text-cream/60"><RichText text={pick(n.tree.botanicalNote, locale)} /></p> : null}
+            <div className="anim-rise mt-8 flex flex-col gap-3 sm:flex-row" style={{ "--d": "560ms" } as React.CSSProperties}>
+              <OrderTreeButton slug={n.slug} label={t("ctaButton")} variant="gold" />
+              <Link href="/family-order" className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-cream/30 px-7 font-semibold text-cream hover:bg-white/10">
+                <Users className="size-4" aria-hidden /> {t("ctaFamily")}
               </Link>
             </div>
           </div>
-          <TreeImage nakshatra={n} locale={locale} size="hero" priority className="aspect-[4/3] rounded-[1.5rem]" />
+          <TreeImage nakshatra={n} locale={locale} size="hero" priority className="aspect-[4/3] rounded-[1.75rem] border border-white/10 shadow-2xl" />
         </div>
+        <Hills base="#f5f2e8" className="relative h-12 sm:h-20" />
       </header>
 
       <div className="container-page py-10 sm:py-14">
@@ -168,12 +172,12 @@ export default async function NakshatraPage({ params }: PageProps<"/[locale]/nak
         <section aria-labelledby="summary">
           <h2 id="summary" className="mb-5 text-2xl sm:text-3xl">{t("summaryTitle")}</h2>
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {summary.map((s) => (
-              <div key={s.title} className="rounded-[var(--radius-card)] border border-line bg-white p-5 shadow-[var(--shadow-soft)]">
+            {summary.map((s, i) => (
+              <Reveal key={s.title} delay={i * 90} className="card-lift rounded-[var(--radius-card)] border border-line bg-white p-5 shadow-[var(--shadow-soft)]">
                 <s.icon className="size-6 text-gold-700" aria-hidden />
                 <h3 className="mt-3 text-lg">{s.title}</h3>
                 <p className="mt-1 text-[0.97rem] text-charcoal/90"><RichText text={s.text} /></p>
-              </div>
+              </Reveal>
             ))}
           </div>
         </section>
@@ -197,7 +201,7 @@ export default async function NakshatraPage({ params }: PageProps<"/[locale]/nak
             ) : null}
 
             {sections.map((s) => (
-              <section key={s.id} id={s.id} aria-labelledby={`${s.id}-h`} className="scroll-mt-28">
+              <Reveal as="section" key={s.id} id={s.id} aria-labelledby={`${s.id}-h`} className="scroll-mt-28">
                 <h2 id={`${s.id}-h`} className="mb-4 flex items-center gap-2.5 text-2xl">
                   <s.icon className="size-6 text-gold-700" aria-hidden /> {s.title}
                 </h2>
@@ -225,7 +229,7 @@ export default async function NakshatraPage({ params }: PageProps<"/[locale]/nak
                     ) : null}
                   </dl>
                 ) : null}
-              </section>
+              </Reveal>
             ))}
 
             {/* Sources */}
