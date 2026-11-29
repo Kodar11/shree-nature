@@ -23,7 +23,7 @@ function CartLink() {
   return (
     <Link
       href="/cart"
-      className="relative inline-flex size-11 items-center justify-center rounded-full text-forest transition-colors hover:bg-forest/8"
+      className="relative inline-flex size-11 items-center justify-center rounded-full text-cream/90 transition-colors hover:bg-white/10 hover:text-cream"
       aria-label={t("cartCount", { count: hydrated ? totalKits : 0 })}
     >
       <ShoppingBag className="size-5" aria-hidden />
@@ -78,13 +78,13 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
     <header className="sticky top-0 z-40 px-2 pt-2 sm:px-3 sm:pt-3">
       <div
         className={cn(
-          "glass-nav mx-auto flex h-16 max-w-[76rem] items-center gap-2 rounded-full border px-2 transition-all duration-500 sm:gap-3 sm:pl-3 sm:pr-2",
-          scrolled ? "border-line shadow-[0_10px_30px_-18px_rgb(23_61_45/0.45)]" : "border-line/60 shadow-none",
+          "glass-nav mx-auto flex h-16 max-w-[76rem] items-center gap-2 rounded-full border px-2 transition-all duration-500 sm:gap-3 sm:pl-2 sm:pr-2",
+          scrolled ? "is-scrolled border-gold/25 shadow-[0_14px_34px_-16px_rgb(15_42_31/0.6)]" : "border-white/10 shadow-none",
         )}
       >
-        <Link href="/" className="flex shrink-0 items-center gap-2.5 rounded-full pr-2" aria-label="Shree Nature — home">
-          <Logo size={44} priority />
-          <span className="whitespace-nowrap font-serif text-lg font-semibold tracking-tight text-forest">Shree Nature</span>
+        <Link href="/" className="group flex shrink-0 items-center gap-2.5 rounded-full pr-2" aria-label="Shree Nature — home">
+          <Logo size={48} priority className="ring-1 ring-gold/40 transition-transform duration-500 group-hover:rotate-6" />
+          <span className="whitespace-nowrap font-serif text-lg font-semibold tracking-tight text-cream">Shree Nature</span>
         </Link>
 
         <nav aria-label="Main" className="mx-auto hidden lg:block">
@@ -95,9 +95,9 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
                   className={cn(
-                    "relative rounded-full px-3.5 py-2 text-[0.95rem] font-medium text-charcoal/85 transition-colors hover:text-forest",
+                    "relative rounded-full px-3.5 py-2 text-[0.95rem] font-medium text-cream/75 transition-colors hover:text-cream",
                     "after:absolute after:inset-x-4 after:bottom-1 after:h-px after:origin-left after:scale-x-0 after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100",
-                    isActive(item.href) && "text-forest after:scale-x-100",
+                    isActive(item.href) && "text-cream after:scale-x-100",
                   )}
                 >
                   {t(item.key)}
@@ -108,17 +108,17 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
         </nav>
 
         <div className="ml-auto flex items-center gap-1 lg:ml-0">
-          <LanguageSwitcher className="hidden sm:flex" />
+          <LanguageSwitcher tone="dark" className="hidden sm:flex" />
           <CartLink />
           <Link
             href="/discover"
-            className="hidden items-center gap-2 rounded-full bg-forest px-4 py-2.5 text-sm font-semibold text-cream shadow-sm transition-colors hover:bg-forest-700 md:inline-flex"
+            className="hidden items-center gap-2 rounded-full bg-cream px-4 py-2.5 text-sm font-semibold text-forest shadow-sm transition-colors hover:bg-gold md:inline-flex"
           >
-            <MoonStar className="size-4 text-gold" aria-hidden /> {t("discover")}
+            <MoonStar className="size-4 text-gold-700" aria-hidden /> {t("discover")}
           </Link>
           <button
             type="button"
-            className="inline-flex size-11 items-center justify-center rounded-full text-forest hover:bg-forest/8 lg:hidden"
+            className="inline-flex size-11 items-center justify-center rounded-full text-cream hover:bg-white/10 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-nav"
             aria-label={open ? tc("close") : tc("menu")}

@@ -293,10 +293,15 @@
   .text-balance {
     text-wrap: balance;
   }
+  /* Deep forest glass: blends into the night/dawn heroes and reads as a
+     deliberate brand bar over cream pages. */
   .glass-nav {
-    background: rgb(251 250 245 / 0.78);
-    backdrop-filter: saturate(1.4) blur(14px);
-    -webkit-backdrop-filter: saturate(1.4) blur(14px);
+    background: rgb(15 42 31 / 0.55);
+    backdrop-filter: saturate(1.3) blur(16px);
+    -webkit-backdrop-filter: saturate(1.3) blur(16px);
+  }
+  .glass-nav.is-scrolled {
+    background: rgb(15 42 31 / 0.9);
   }
   .card-lift {
     transition:
