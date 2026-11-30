@@ -49,6 +49,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
   const locale = await rootLocale();
   if (!isLocale(locale)) notFound();
   const t = await getTranslations("common");
+  const tb = await getTranslations("brand");
 
   const organization = {
     "@context": "https://schema.org",
@@ -59,6 +60,9 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
         name: siteConfig.name,
         url: siteConfig.url,
         logo: `${siteConfig.url}/brand/logo-512.png`,
+        slogan: tb("tagline"),
+        description: tb("description"),
+        sameAs: [siteConfig.instagram.url],
         ...(siteConfig.supportEmail ? { email: siteConfig.supportEmail } : {}),
       },
       {
@@ -67,6 +71,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
         name: siteConfig.name,
         url: siteConfig.url,
         inLanguage: ["en-IN", "mr-IN"],
+        description: tb("description"),
         publisher: { "@id": `${siteConfig.url}/#organization` },
       },
     ],

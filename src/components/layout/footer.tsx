@@ -13,6 +13,8 @@ export async function SiteFooter() {
   const t = await getTranslations("footer");
   const tc = await getTranslations("closer");
   const tx = await getTranslations("footerExtra");
+  const tb = await getTranslations("brand");
+  const tf = await getTranslations("nav");
 
   const columns = [
     {
@@ -20,8 +22,9 @@ export async function SiteFooter() {
       links: [
         { href: "/discover", label: t("discover") },
         { href: "/nakshatra", label: t("trees") },
-        { href: "/products/complete-nakshatra-tree-kit", label: t("kit") },
         { href: "/journal", label: t("journal") },
+        { href: "/products/complete-nakshatra-tree-kit", label: t("kit") },
+        { href: "/family-order", label: tf("family") },
       ],
     },
     {
@@ -58,7 +61,7 @@ export async function SiteFooter() {
               <Link href="/discover" className="inline-flex h-12 items-center justify-center gap-2 rounded-full bg-gold px-7 font-semibold text-forest-900 transition-transform hover:-translate-y-0.5">
                 <MoonStar className="size-4" aria-hidden /> {tc("cta")}
               </Link>
-              <Link href="/products/complete-nakshatra-tree-kit" className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-cream/30 px-7 font-semibold text-cream hover:bg-white/10">
+              <Link href="/nakshatra" className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-cream/30 px-7 font-semibold text-cream hover:bg-white/10">
                 {tc("secondary")} <ArrowRight className="size-4" aria-hidden />
               </Link>
             </div>
@@ -77,7 +80,7 @@ export async function SiteFooter() {
               <Logo size={56} />
               <span className="font-serif text-xl font-semibold text-cream">Shree Nature</span>
             </Link>
-            <p className="mt-4 max-w-sm text-cream/75">{t("tagline")}</p>
+            <p className="mt-4 max-w-sm text-cream/75">{tb("description")}</p>
             <ul className="mt-6 space-y-2.5 text-sm">
               {siteConfig.supportEmail ? (
                 <li>

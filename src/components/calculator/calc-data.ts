@@ -7,8 +7,12 @@ export function getCalcNakshatras(): CalcNakshatra[] {
     slug: n.slug,
     number: n.number,
     name: n.name,
-    tree: { en: n.tree.en, mr: n.tree.mr, botanicalName: n.tree.botanicalName },
-    summary: { tree: n.summary.tree, tradition: n.summary.tradition, ecology: n.summary.ecology },
+    rashi: n.rashi,
+    deity: n.deity,
+    tree: { en: n.tree.en, mr: n.tree.mr, sanskrit: n.tree.sanskrit, botanicalName: n.tree.botanicalName, family: n.tree.family },
+    summary: n.summary,
     conflicting: n.sourceVerification === "conflicting",
+    sourceComparison: n.sourceVerification === "conflicting" ? n.sourceComparison : undefined,
+    safety: n.safety,
   }));
 }

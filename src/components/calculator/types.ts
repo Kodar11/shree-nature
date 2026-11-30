@@ -1,11 +1,18 @@
+type L = { en: string; mr: string };
+
 /** Client-safe subset of Nakshatra data passed from server components. */
 export interface CalcNakshatra {
   slug: string;
   number: number;
-  name: { en: string; mr: string };
-  tree: { en: string; mr: string; botanicalName: string };
-  summary: { tree: { en: string; mr: string }; tradition: { en: string; mr: string }; ecology: { en: string; mr: string } };
+  name: L;
+  rashi: L;
+  deity: L;
+  tree: { en: string; mr: string; sanskrit?: string; botanicalName: string; family: string };
+  summary: { intro: L; tree: L; tradition: L; ecology: L };
   conflicting: boolean;
+  /** Only set for Nakshatras whose sources disagree. */
+  sourceComparison?: L;
+  safety?: L;
 }
 
 export type CalcOutcome =

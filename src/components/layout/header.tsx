@@ -9,12 +9,27 @@ import { LanguageSwitcher } from "./language-switcher";
 import { Logo } from "./logo";
 import { cn } from "@/lib/utils";
 
+/** Main navigation: the discovery journey first; product links stay reachable but quieter. */
 const NAV = [
+  { href: "/", key: "home" },
   { href: "/nakshatra", key: "trees" },
+  { href: "/about", key: "about" },
+  { href: "/journal", key: "journal" },
+  { href: "/products/complete-nakshatra-tree-kit", key: "kit" },
+] as const;
+
+/** Mobile menu: big primary links, then a compact secondary group. */
+const MOBILE_PRIMARY = [
+  { href: "/", key: "home" },
+  { href: "/nakshatra", key: "trees" },
+  { href: "/about", key: "about" },
+] as const;
+const MOBILE_SECONDARY = [
+  { href: "/journal", key: "journal" },
   { href: "/products/complete-nakshatra-tree-kit", key: "kit" },
   { href: "/family-order", key: "family" },
-  { href: "/journal", key: "journal" },
-  { href: "/about", key: "about" },
+  { href: "/faq", key: "faq" },
+  { href: "/contact", key: "contact" },
 ] as const;
 
 function CartLink() {
@@ -72,7 +87,8 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
     };
   }, [open]);
 
-  const isActive = (href: string) => pathname !== null && (pathname === href || pathname.startsWith(`${href}/`));
+  const isActive = (href: string) =>
+    pathname !== null && (href === "/" ? pathname === "/" : pathname === href || pathname.startsWith(`${href}/`));
 
   return (
     <header className="sticky top-0 z-40 px-2 pt-2 sm:px-3 sm:pt-3">
@@ -112,9 +128,9 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
           <CartLink />
           <Link
             href="/discover"
-            className="hidden items-center gap-2 rounded-full bg-cream px-4 py-2.5 text-sm font-semibold text-forest shadow-sm transition-colors hover:bg-gold md:inline-flex"
+            className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-gold px-4 py-2.5 text-sm font-semibold text-forest-900 shadow-sm transition-colors hover:bg-cream md:inline-flex"
           >
-            <MoonStar className="size-4 text-gold-700" aria-hidden /> {t("discover")}
+            <MoonStar className="size-4" aria-hidden /> {t("discover")}
           </Link>
           <button
             type="button"
@@ -135,9 +151,12 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
         hidden={!open}
         className="absolute inset-x-2 top-full z-40 mt-2 max-h-[calc(100dvh-6.5rem)] overflow-y-auto rounded-[1.75rem] border border-line bg-cream-50 p-5 shadow-2xl sm:inset-x-3 lg:hidden"
       >
-        <nav aria-label="Mobile">
+        <Link href="/discover" className="flex min-h-14 items-center justify-center gap-2 rounded-full bg-forest text-lg font-semibold text-cream">
+          <MoonStar className="size-5 text-gold" aria-hidden /> {t("discover")}
+        </Link>
+        <nav aria-label="Mobile" className="mt-4">
           <ul className="grid gap-1">
-            {[{ href: "/discover", key: "discover" } as const, ...NAV].map((item, i) => (
+            {MOBILE_PRIMARY.map((item, i) => (
               <li key={item.href} className="anim-rise" style={{ "--d": `${i * 45}ms` } as React.CSSProperties}>
                 <Link
                   href={item.href}
@@ -152,12 +171,23 @@ function SiteHeaderShell({ pathname }: { pathname: string | null }) {
               </li>
             ))}
           </ul>
+          <div className="gold-rule my-4" />
+          <ul className="grid grid-cols-2 gap-1">
+            {MOBILE_SECONDARY.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  aria-current={isActive(item.href) ? "page" : undefined}
+                  className={cn("flex min-h-11 items-center rounded-xl px-4 text-[0.97rem] font-medium text-charcoal hover:bg-forest/5", isActive(item.href) && "bg-forest/5 text-forest")}
+                >
+                  {t(item.key)}
+                </Link>
+              </li>
+            ))}
+          </ul>
         </nav>
-        <div className="gold-rule my-5" />
+        <div className="gold-rule my-4" />
         <LanguageSwitcher />
-        <Link href="/discover" className="mt-5 flex min-h-14 items-center justify-center gap-2 rounded-full bg-forest text-lg font-semibold text-cream">
-          <MoonStar className="size-5 text-gold" aria-hidden /> {t("discover")}
-        </Link>
       </div>
     </header>
   );

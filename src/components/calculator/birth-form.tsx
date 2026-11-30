@@ -83,6 +83,7 @@ export function BirthForm({
           <Input id={`${idPrefix}-time`} type="time" value={time} disabled={unknownTime} onChange={(e) => setTime(e.target.value)} />
         </Field>
       </div>
+      <p className="-mt-2 text-sm text-muted">{t("timeWhy")}</p>
       <label className="flex min-h-11 cursor-pointer items-center gap-3 text-[0.97rem]">
         <input type="checkbox" className="size-5 accent-[var(--color-forest)]" checked={unknownTime} onChange={(e) => setUnknownTime(e.target.checked)} />
         {t("timeUnknown")}

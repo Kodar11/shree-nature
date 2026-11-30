@@ -20,10 +20,10 @@ async function fillBirth(page: Page, prefix: string, date: string, time?: string
 
 test("A: homepage → birth details → Nakshatra → tree page → product → cart → checkout", async ({ page }) => {
   await goto(page, "/");
-  await expect(page.getByRole("heading", { level: 1 })).toContainText("Discover the tree connected to your Nakshatra");
+  await expect(page.getByRole("heading", { level: 1 })).toContainText("Explore India's Rich Tradition of Nakshatra Trees");
   await expect(page.getByTestId("demo-banner")).toBeVisible();
 
-  // The home page guides the visitor: hero → story → find your tree, in place.
+  // The calculator sits directly below the hero.
   await page.locator('main a[href="#find"]').click();
   await expect(page.locator("#home-date")).toBeVisible();
 
@@ -36,10 +36,14 @@ test("A: homepage → birth details → Nakshatra → tree page → product → 
   // Birth details must never appear in the URL.
   expect(page.url()).not.toContain("2024");
 
-  await page.getByRole("link", { name: /^Discover Mango/ }).click();
+  // The result tells a short story before linking to the full page.
+  await page.locator("#find").getByRole("button", { name: "Next" }).click();
+  await expect(page.locator("#find").getByText("Meet its tree").first()).toBeVisible();
+  await page.getByRole("link", { name: "Explore Your Nakshatra's Story" }).click();
   await expect(page).toHaveURL(/\/nakshatra\/purva-bhadrapada$/);
   await expect(page.getByRole("heading", { level: 1 })).toContainText("Purva Bhadrapada");
   await expect(page.getByRole("heading", { name: /Sources & references/ })).toBeVisible();
+  await expect(page.getByRole("heading", { level: 2, name: "The tree connection" })).toBeVisible();
 
   await page.getByRole("button", { name: "Order this kit" }).first().click();
   await goto(page, "/cart");
@@ -59,8 +63,8 @@ test("A2: unknown birth time on a day the Nakshatra changes shows both options",
   await fillBirth(page, "calc", "2024-01-15");
   await page.getByRole("button", { name: "Find my Nakshatra" }).click();
   await expect(page.getByRole("heading", { name: "Your Nakshatra depends on your birth time" })).toBeVisible();
-  await expect(page.locator("p", { hasText: "Shatabhisha — " })).toBeVisible();
-  await expect(page.locator("p", { hasText: "Purva Bhadrapada — " })).toBeVisible();
+  await expect(page.getByRole("button", { name: /Shatabhisha — / })).toBeVisible();
+  await expect(page.getByRole("button", { name: /Purva Bhadrapada — / })).toBeVisible();
 });
 
 test("B: explore all 27 → choose a tree → product → checkout", async ({ page }) => {

@@ -7,7 +7,9 @@ import { buttonVariants } from "@/components/ui/button";
 import { PageHero } from "@/components/layout/page-hero";
 import { NakshatraBrowser } from "@/components/nakshatra/nakshatra-browser";
 import { buildBrowserEntries } from "@/components/nakshatra/browser-entries";
-import { pageMetadata } from "@/lib/seo";
+import { nakshatras } from "@/data/nakshatras";
+import { absoluteUrl, jsonLd, localizedPath, pageMetadata } from "@/lib/seo";
+import { pick } from "@/lib/utils";
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await rootLocale();
@@ -18,13 +20,32 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function NakshatraIndexPage() {
   const locale = await rootLocale();
   const t = await getTranslations("nakshatra");
-  const tc = await getTranslations("calculator");
   const th = await getTranslations("pageHero");
+  const ts = await getTranslations("story");
+  const structured = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: t("indexTitle"),
+    description: t("indexDescription"),
+    url: absoluteUrl(localizedPath(locale, "/nakshatra")),
+    inLanguage: locale === "mr" ? "mr-IN" : "en-IN",
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: nakshatras.length,
+      itemListElement: nakshatras.map((n) => ({
+        "@type": "ListItem",
+        position: n.number,
+        name: `${pick(n.name, locale)} — ${pick(n.tree, locale)}`,
+        url: absoluteUrl(localizedPath(locale, `/nakshatra/${n.slug}`)),
+      })),
+    },
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(structured)} />
       <PageHero eyebrow={th("nakshatraEyebrow")} title={t("indexTitle")} intro={t("indexIntro")}>
         <Link href="/discover" className={buttonVariants({ variant: "gold", size: "lg" })}>
-          <MoonStar aria-hidden /> {tc("submit")}
+          <MoonStar aria-hidden /> {ts("heroPrimary")}
         </Link>
       </PageHero>
       <div className="container-page py-12 sm:py-16">
